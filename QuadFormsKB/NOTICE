@@ -1,0 +1,10 @@
+QuadFormsKB
+Copyright 2026 Jonathan Hanke
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This distribution contains a trimmed slice of QuadFormsKB for the local-density
+and mass-formula formalization. Unused declarations have been removed; original
+module paths and license attributions have been retained. Upstream: https://github.com/jonhanke/quadratic-forms-lean,
+commit 43bd01803a1f5ab5de0549a703544776b1cb978c. The bibliography keys in
+`@[kb ...]` citation tags refer to references.bib in that repository.

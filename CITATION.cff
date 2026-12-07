@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below."
+title: "Formalization of local density formulas for quadratic lattices and the Smith–Minkowski–Siegel mass formula"
+type: software
+authors:
+  - given-names: Chul-hee
+    family-names: Lee
+repository-code: "https://github.com/chlee-0/formalization-local-density-and-mass-formulas"
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - Mathlib
+  - quadratic forms
+  - local densities
+  - mass formula
+references:
+  - type: article
+    title: "A uniform closed formula for local densities of dyadic quadratic lattices"
+    authors:
+      - given-names: Sungmun
+        family-names: Cho
+      - given-names: Chul-hee
+        family-names: Lee
+      - given-names: Jungin
+        family-names: Lee

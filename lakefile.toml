@@ -1,0 +1,24 @@
+name = "LocalDensityMass"
+defaultTargets = ["LocalDensityMass", "MainResults"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "aa3cfad1274c06cff25f2b58848498b3c3f68d0f"
+
+[[lean_lib]]
+name = "LocalDensityMass"
+
+# Slice of the Hanke quadratic forms library (Apache-2.0; see QuadFormsKB/NOTICE).
+[[lean_lib]]
+name = "QuadFormsKB"
+globs = ["QuadFormsKB.+"]
+leanOptions = { pp.unicode.fun = true, autoImplicit = false }
+
+[[lean_lib]]
+name = "MainResults"
