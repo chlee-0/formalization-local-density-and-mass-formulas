@@ -3,7 +3,11 @@ message: "If you use this formalization, please cite it as below."
 title: "Formalization of local density formulas for quadratic lattices and the Smith–Minkowski–Siegel mass formula"
 type: software
 authors:
+  - given-names: Sungmun
+    family-names: Cho
   - given-names: Chul-hee
+    family-names: Lee
+  - given-names: Jungin
     family-names: Lee
 repository-code: "https://github.com/chlee-0/formalization-local-density-and-mass-formulas"
 license: Apache-2.0
@@ -23,3 +27,10 @@ references:
         family-names: Lee
       - given-names: Jungin
         family-names: Lee
+    year: 2026
+    url: "https://arxiv.org/abs/2612.10202"
+    identifiers:
+      - type: doi
+        value: "10.48550/arXiv.2612.10202"
+      - type: other
+        value: "arXiv:2612.10202"
