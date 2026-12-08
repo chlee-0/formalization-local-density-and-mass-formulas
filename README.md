@@ -1,8 +1,8 @@
 # Local density formulas for quadratic lattices and the Smith–Minkowski–Siegel mass formula
 
-A Lean 4 formalization of the main results of *A uniform closed formula for
-local densities of dyadic quadratic lattices* by Sungmun Cho, Chul-hee Lee,
-and Jungin Lee. It also
+A Lean 4 formalization of the main results of
+[*A uniform closed formula for local densities of dyadic quadratic lattices*](https://arxiv.org/abs/2612.10202)
+by Sungmun Cho, Chul-hee Lee, and Jungin Lee (arXiv:2612.10202). It also
 formalizes the orthogonal case of Gan–Yu's local density formula in the
 non-dyadic case (Theorem 7.3) and of the Smith–Minkowski–Siegel mass formula
 (Theorem 10.20) for totally positive definite lattices of rank at least 3
@@ -95,8 +95,9 @@ lake build
 
 ## License and citation
 
-[Apache-2.0](LICENSE). For the mathematics, cite the paper. For the
-formalization, use [CITATION.cff](CITATION.cff) ("Cite this repository" on GitHub).
+[Apache-2.0](LICENSE). For the mathematics, cite the paper
+([arXiv:2612.10202](https://arxiv.org/abs/2612.10202)). For the formalization, use
+[CITATION.cff](CITATION.cff) ("Cite this repository" on GitHub).
 
 ## Related project
 
