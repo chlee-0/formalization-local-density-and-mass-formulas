@@ -1,6 +1,4 @@
 import LocalDensityMass.Lattice.HyperbolicNormAction
-import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticTensorActionBasic
-import LocalDensityMass.Foundations.Representations.TensorActionScalarNaturalityBasic
 
 /-! Scalar change of the two norm-summand actions used in the
 canonical quotient comparison of `lem:beta-hyperbolic-extension`. -/

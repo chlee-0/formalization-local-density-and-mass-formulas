@@ -1,5 +1,6 @@
-import LocalDensityMass.Foundations.FlagVarieties.Orbits.FlagOrbitFiniteClosure
 import Mathlib.RingTheory.Ideal.HasGoingUp
+import Mathlib.RingTheory.KrullDimension.Field
+import Mathlib.RingTheory.KrullDimension.Polynomial
 
 /-! Dimension comparison for integral extensions in the finite-type dense-open argument. -/
 noncomputable section

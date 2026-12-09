@@ -1,8 +1,6 @@
-import LocalDensityMass.Foundations.GroupSchemes.BaseRealization
 import LocalDensityMass.LocalDensity.Dyadic.Density
 import LocalDensityMass.LocalDensity.Odd.GanYuDensityFormula
 import LocalDensityMass.Manuscript.Section06.PhysicalLatticeLength
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.WholeRhoFibre
 
 /-! The odd and dyadic density values on a finite-place Gram. -/
 

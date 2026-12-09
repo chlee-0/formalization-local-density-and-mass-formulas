@@ -12,6 +12,7 @@
 See Weil 1982, §3.7, pp. 64–65 [unverified]; §1.3 [unverified].
 -/
 import QuadFormsKB.Tamagawa.Measure.Weil.GnatNSMaps
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqGlobal
 
 open Matrix Quaternion NumberField NumberField.InfinitePlace NumberField.mixedEmbedding IsDedekindDomain Topology
   Filter

@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisMorphism
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentResidueTestCoordinates
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisMorphismCore
 
 /-! Whole base-field component comparison equations from label maps and all invariant coefficients. No group-compatibility certificate. -/
 noncomputable section

@@ -1,4 +1,4 @@
-import LocalDensityMass.Lattice.RepresentationCharacterWeights
+import Mathlib.FieldTheory.IsAlgClosed.Basic
 
 /-! Finite-order coordinate characters on an integral group.
 The positive exponent is retained. The constant is fixed by the counit. -/

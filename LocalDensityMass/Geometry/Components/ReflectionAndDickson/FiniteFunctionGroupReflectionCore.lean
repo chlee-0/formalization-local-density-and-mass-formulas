@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.FlatDescent.ScalarFiberTestPoints
 import LocalDensityMass.Geometry.Components.ComponentSchemes.FiniteFunctionComponentGroupCore
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentPointGroup
 
 /-! Literal field coordinates and complete finite-function evaluation reflect
 whole scheme group diagrams. No algebraic closedness or reducedness input. -/

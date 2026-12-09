@@ -1,4 +1,6 @@
-import LocalDensityMass.Foundations.FiniteGroups.FiniteCoordinateSubcomodule
+import LocalDensityMass.Foundations.FlatDescent.TensorFunctionalSlice
+import Mathlib.LinearAlgebra.Basis.VectorSpace
+import Mathlib.LinearAlgebra.TensorProduct.Basis
 
 /-! Milne 12.12(a)→(b): coefficient slices of a coaction over a
 coalgebra with a group-like basis produce the weight decomposition and an

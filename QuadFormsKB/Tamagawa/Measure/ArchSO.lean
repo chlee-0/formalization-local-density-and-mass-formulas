@@ -1,4 +1,5 @@
-import QuadFormsKB.Tamagawa.ArchVolume
+import QuadFormsKB.Siegel.ArchimedeanNF
+import QuadFormsKB.Tamagawa.MassFormula
 
 /-!
 # The compact group $SO(Q_\sigma)(\mathbb R)$ at a real place

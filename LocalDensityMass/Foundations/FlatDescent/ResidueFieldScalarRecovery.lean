@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.FlatDescent.FiniteFieldTensorVectors
+import LocalDensityMass.Foundations.LocalFields.MonicResidueEtaleLift
+import LocalDensityMass.Geometry.Residual.UnramifiedResidualQuotient
 
 /-! A surjective finite étale reduction identifies its residue field
 with the receiving field as a kappa-algebra, retaining the whole reduction. -/

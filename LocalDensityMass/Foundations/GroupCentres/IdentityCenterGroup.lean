@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterGroup
 import LocalDensityMass.Foundations.GroupCentres.IdentityCenter
-import LocalDensityMass.Foundations.GroupCentres.AffineGroupCenterGroup
 
 /-! Group and all-scheme universal centrality of the U⁰ centre.
 No reducedness,smoothness,positive dimension or central Ga is asserted. -/

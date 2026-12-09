@@ -1,6 +1,4 @@
 import LocalDensityMass.Invariants.FiniteExtensionGlobalSampling
-import LocalDensityMass.Invariants.StageCylinderTransport
-import LocalDensityMass.Foundations.Smoothness.AffineEtaleReduction
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-! Left translation of the whole Cho sampling sums and their continuous limits. -/

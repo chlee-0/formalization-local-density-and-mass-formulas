@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryVerschiebung
 import LocalDensityMass.Geometry.Smoothening.IdentityCentralGammaHopf
-import LocalDensityMass.Foundations.Unipotence.AffineCoordinateVerschiebung
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry

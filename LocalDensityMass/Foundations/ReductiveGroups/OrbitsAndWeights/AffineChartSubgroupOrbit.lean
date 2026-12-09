@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.FiniteGroups.AffineGlobalFiniteType
 import LocalDensityMass.Foundations.ReductiveGroups.OrbitsAndWeights.AffineChartRightCoaction
 import LocalDensityMass.Foundations.ReductiveGroups.OrbitsAndWeights.AffineUnipotentOrbitClosed
 import LocalDensityMass.Foundations.ReductiveGroups.OrbitsAndWeights.RetainedSubgroupOrbitChartAction

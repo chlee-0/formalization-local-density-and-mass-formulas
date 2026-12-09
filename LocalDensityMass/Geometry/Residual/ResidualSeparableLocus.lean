@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.PolynomialSeparableOpen
+import LocalDensityMass.Geometry.Residual.ResidualSeparableSquare
 
 /-! H0 universal residual matrices and coefficient squares.
 A fixed ordinary open is constructed; its nonemptiness reduces to ONE separable point, whose existence is not supplied or proved here. -/

@@ -1,4 +1,6 @@
-import LocalDensityMass.Foundations.AffineGeometry.Coordinates.SpecialCompletedCoordinates
+import Mathlib.Algebra.MvPolynomial.Basic
+import Mathlib.RingTheory.Ideal.BigOperators
+import Mathlib.RingTheory.Ideal.Operations
 
 /-! Literal variable-ideal powers are exactly low-degree coefficient vanishing.
 No formal power-series model or domain hypothesis is used. -/

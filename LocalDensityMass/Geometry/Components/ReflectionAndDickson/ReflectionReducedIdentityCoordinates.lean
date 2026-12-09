@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionIdentityCoordinates
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionUniversalUnitTriangle
 import LocalDensityMass.Foundations.FlatDescent.TensorFixedScalarDescent
 
 noncomputable section

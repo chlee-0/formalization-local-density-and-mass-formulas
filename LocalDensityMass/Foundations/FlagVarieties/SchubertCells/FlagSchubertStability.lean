@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertCell
+import LocalDensityMass.Foundations.FlagVarieties.Families.FlagAffineSlice
+import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertChartIndex
 
 /-! Rational stability of the whole rank receivers under same chosen Borel.
 No cell cover, filtration or invariant slice is inferred. -/

@@ -16,7 +16,7 @@ $\det B \sim \det R = \det(x\mapsto x\alpha) = \operatorname{nrd}(\alpha)^2$ (`d
 See Voight, *Quaternion Algebras* (2021), Lemma 16.4.? / Prop. 16.4.3 and (16.4.10) ($[\mathcal O : J]_{\mathcal O_F} = \operatorname{nrd}(J)^2$ for
 invertible $J$; there via $\operatorname{disc}$ and local principality); locators checked in the author's PDF.
 -/
-import QuadFormsKB.Tamagawa.QuatLocalPrincipal
+import QuadFormsKB.Tamagawa.QuatUnitsFinite
 
 open NumberField IsDedekindDomain Quaternion IsLocalization
 

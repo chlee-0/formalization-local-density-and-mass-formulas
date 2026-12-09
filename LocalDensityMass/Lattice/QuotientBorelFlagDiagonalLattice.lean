@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.FlagVarieties.Families.FlagDiagonalGroupAlgebra
-import LocalDensityMass.Lattice.NormGroupReduction
 
 /-! A finite integer lattice for the same diagonal image. -/
 noncomputable section

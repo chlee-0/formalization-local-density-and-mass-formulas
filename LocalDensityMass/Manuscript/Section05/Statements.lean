@@ -1,8 +1,6 @@
 import LocalDensityMass.Manuscript.Section05.ComponentGroupStructure
 import LocalDensityMass.Manuscript.Section05.ComponentKernelComparison
 import LocalDensityMass.Manuscript.Section05.ReducedKernelUnipotence
-import LocalDensityMass.Manuscript.Section05.ReflectionImages
-import LocalDensityMass.Manuscript.Section05.ResidualProductMap
 
 /-! # Statements of §5 -/
 

@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.RightInvariantAffineGroupFactor
 import LocalDensityMass.Geometry.Kernel.Quotients.KernelIdentityInvariantComultiplication
+import LocalDensityMass.Geometry.Kernel.Quotients.KernelIdentityInvariantInverse
 
 /-! Same residue field invariant algebra now has whole Hopf laws and a represented group, without receiving operation or quotient certificates. -/
 noncomputable section

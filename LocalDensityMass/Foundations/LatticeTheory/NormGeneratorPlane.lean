@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.BinaryNormalForm
+import LocalDensityMass.Foundations.OrthogonalGroups.IntrinsicRadical
 
 /-! A binary unimodular summand containing a represented norm generator
 in every even-rank source constituent. The companion comes from the odd-dimensional norm image, not a supplied normal-form or splitting certificate. -/

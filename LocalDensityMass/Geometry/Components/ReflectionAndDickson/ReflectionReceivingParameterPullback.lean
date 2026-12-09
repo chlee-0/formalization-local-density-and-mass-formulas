@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionRawPullback
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionRawParameterIso
+import LocalDensityMass.Foundations.Unipotence.AffineAdditiveTorsorScheme
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionRawParameter
 
 /-! Receiving parameter pullback comparison on the same rings. -/
 noncomputable section

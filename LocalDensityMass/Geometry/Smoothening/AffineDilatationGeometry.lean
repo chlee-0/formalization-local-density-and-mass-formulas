@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Smoothening.AffineDilatation
-import LocalDensityMass.Foundations.OrthogonalGroups.FlatOrthogonalClosure
+import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
+import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-! Affine dilatation schemes. Centers and flat affine-test factorization
 are literal. No smoothening center, iteration or termination is assumed. -/

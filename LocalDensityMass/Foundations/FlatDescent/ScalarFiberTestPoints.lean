@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGeometricPointDetection
+import LocalDensityMass.Foundations.FlatDescent.ScalarFiberPointGroup
 
 /-! Pullback point groups on arbitrary base tests, with both entire
 projections. This extends the retained terminal-test formulation without changing it. -/

@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.ReductiveGroups.CentresAndRadicals.CentreGeometricGroupLikeBasis
-import LocalDensityMass.Foundations.FiniteGroups.AffineGlobalFiniteType
 
 /-! # `Criterion` from the self-centralizing premise for reductive groups
 

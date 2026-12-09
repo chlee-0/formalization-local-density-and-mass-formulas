@@ -10,8 +10,9 @@
 
 See Weil 1982, §2.2 [unverified page].
 -/
-import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqSOLocal
 import QuadFormsKB.Tamagawa.Measure.Weil.PDTamagawa
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatComparison
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqCount
 
 open MeasureTheory Set NumberField NumberField.InfinitePlace
 open scoped ENNReal ComplexOrder

@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.Representations.AffineRegularPointRepresentation
 import LocalDensityMass.Foundations.Representations.CharacteristicTwoUnipotence
+import LocalDensityMass.Foundations.FiniteGroups.CyclicPrimeExclusion
 
 /-! Finite-dimensional faithful representations of geometric
 point groups and nilpotence in every characteristic-two representation.

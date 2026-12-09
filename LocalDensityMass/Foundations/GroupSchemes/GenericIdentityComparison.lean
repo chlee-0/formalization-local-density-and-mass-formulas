@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.GenericIdentityLocalization
+import LocalDensityMass.Geometry.Smoothening.AffineDilatationGenericFiber
 
 /-! The same selected chart compared at its rational identity.
 Local ring maps are surjective; cotangent maps are bijective at zero defect.

@@ -1,5 +1,5 @@
-import QuadFormsKB.Tamagawa.Measure.Weil.GnatQuat
 import QuadFormsKB.Tamagawa.Measure.Weil.SplitSL1Final
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatAbstract
 
 /-!
 # Square discriminant:

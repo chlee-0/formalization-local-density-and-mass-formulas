@@ -1,5 +1,7 @@
 import LocalDensityMass.Foundations.Representations.RepresentationFieldAction
 import LocalDensityMass.Foundations.GroupSchemes.CommutatorConjugationAutomorphism
+import LocalDensityMass.Foundations.Representations.RepresentationRestriction
+import LocalDensityMass.Lattice.RepresentationCharacterWeights
 
 /-! Milne16.30:normal-conjugation transport on same derived quotient. -/
 noncomputable section

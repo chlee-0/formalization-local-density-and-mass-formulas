@@ -1,4 +1,3 @@
-import LocalDensityMass.Geometry.Components.OddComponents.TwistDescendedScheme
 import LocalDensityMass.Geometry.Components.OddComponents.TwistFixedBaseChange
 import LocalDensityMass.Geometry.Components.OddComponents.TwistResidueCoordinateBaseChange
 

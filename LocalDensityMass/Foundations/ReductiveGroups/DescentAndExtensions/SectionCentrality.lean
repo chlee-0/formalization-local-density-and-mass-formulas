@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelTorusComparison
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.ReferenceTorusCentrality
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelBasic
 
 /-! # The reference section is central on `K`-points (background for Milne 17.61(a))
 

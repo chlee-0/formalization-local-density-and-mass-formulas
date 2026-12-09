@@ -19,7 +19,7 @@ translate exist). Finally $\#\ker_{d+1}\cdot q^{|\kappa|} = \#\{\vec y \bmod \pi
 uniform fibres when $d > 0$. No restriction on the residue characteristic: dyadic primes are included.
 **Depends on** `FormDensity.lean`.
 -/
-import QuadFormsKB.LocalDensity.FormDensity
+import QuadFormsKB.LocalDensity.DVRGeneral
 
 namespace QuadFormsKB.LocalDensity.DVR
 

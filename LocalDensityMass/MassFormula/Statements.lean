@@ -1,6 +1,4 @@
 import LocalDensityMass.MassFormula.CompletedMassFormula
-import LocalDensityMass.MassFormula.GanYuMassFormula
-import LocalDensityMass.MassFormula.LocalDensityBridge
 
 /-! # Gan–Yu's formula -/
 

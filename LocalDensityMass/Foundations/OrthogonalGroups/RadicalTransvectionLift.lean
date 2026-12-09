@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Residual.GeometricResidualSymmetryImage
+import LocalDensityMass.Foundations.OrthogonalGroups.CharacteristicTwoSymmetry
 
 /-! The odd-case symmetry lift retains the polar radical line,
 full quadratic isometry and quotient transvection, without assuming

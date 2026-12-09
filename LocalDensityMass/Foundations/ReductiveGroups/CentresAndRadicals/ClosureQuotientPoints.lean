@@ -1,7 +1,6 @@
 import LocalDensityMass.Foundations.ReductiveGroups.CentresAndRadicals.AffinePointsConvolution
 import LocalDensityMass.Foundations.ReductiveGroups.CentresAndRadicals.ClosureQuotientInclusion
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Points.Basic
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelBasic
 
 /-! # Points of the closure fibre and of the quotient as TauCeti points
 

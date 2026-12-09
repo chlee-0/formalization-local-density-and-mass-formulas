@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.OddRadicalStabilizerGroup
+import LocalDensityMass.Foundations.Smoothness.AffineEtaleReduction
 
 noncomputable section
 open Module Matrix CategoryTheory AlgebraicGeometry Opposite

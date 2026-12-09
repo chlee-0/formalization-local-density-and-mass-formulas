@@ -22,6 +22,7 @@ See Voight, *Quaternion Algebras* (2021), §17.4 (classes of invertible lattices
 Thm. 26.5.4, (26.5.6)–(26.5.8) (there with right ideals and $\alpha J$); Weil 1982 §3.1, pp. 39–40 (the additive calculation:
 $D^\times$ acts simply transitively on $D\setminus 0$). Locators checked in the author's PDF.
 -/
+import QuadFormsKB.Tamagawa.Quaternion
 import QuadFormsKB.Tamagawa.QuatZetaEuler
 
 open Quaternion

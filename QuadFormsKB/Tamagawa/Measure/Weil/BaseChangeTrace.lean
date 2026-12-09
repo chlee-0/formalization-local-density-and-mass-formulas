@@ -1,5 +1,4 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.BaseChangeLocal
-import QuadFormsKB.Analysis.TraceLocalGlobal
 
 /-!
 # Local traces $\operatorname{Tr}_{K_w/k_v}$ and $\psi_{K,w}=\psi_{k,v}\circ\operatorname{Tr}_{K_w/k_v}$

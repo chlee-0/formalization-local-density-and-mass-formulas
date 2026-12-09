@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentInvariantAlgebraCore
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisActionCore
 
 /-! Finite scalar support and a finite normal-field factor of the
 same component action. All data come from coordinates. -/

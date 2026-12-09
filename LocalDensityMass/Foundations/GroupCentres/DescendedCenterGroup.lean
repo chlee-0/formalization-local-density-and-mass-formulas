@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.GroupCentres.EtaleCenterEffectiveDescent
+import LocalDensityMass.Foundations.GroupCentres.EtaleCenterGroup
 
 /-! Group coordinates on the geometric ideal's residue contraction.
 Faithful scalar extension reflects equations; residue-valued points are not

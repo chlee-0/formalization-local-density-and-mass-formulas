@@ -1,4 +1,3 @@
-import LocalDensityMass.Geometry.WallForm.WallBlock
 import LocalDensityMass.Geometry.WallForm.WallBlockRanks
 import LocalDensityMass.Geometry.WallForm.WallForm
 

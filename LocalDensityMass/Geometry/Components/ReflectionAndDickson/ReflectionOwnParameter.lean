@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionOwnStageBindings
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionOwnMapBindings
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionParameter
 
 /-! One whole parameter lift retains the complete point identity
 and its transport through the same sigma. No field action is asserted. -/

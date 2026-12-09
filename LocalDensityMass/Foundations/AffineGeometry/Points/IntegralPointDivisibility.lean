@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Smoothening.SmoothIntegralPointDivisibility
-import LocalDensityMass.Geometry.Smoothening.SmootheningGroup
 
 /-! Terminal source coefficient and unsaturated matrix-image detection.
 The residue finiteness and terminal Smooth are derived from L and D.

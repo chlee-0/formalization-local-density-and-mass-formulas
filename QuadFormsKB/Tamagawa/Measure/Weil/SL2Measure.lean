@@ -1,5 +1,6 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.SL2Prim
 import QuadFormsKB.Weil.SL2Cells
+import QuadFormsKB.Tamagawa.Measure.Weil.GLScaling
 import Mathlib.MeasureTheory.Group.ModularCharacter
 
 /-!

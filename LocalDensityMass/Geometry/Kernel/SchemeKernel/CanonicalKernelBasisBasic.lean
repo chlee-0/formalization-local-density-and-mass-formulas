@@ -1,6 +1,4 @@
-import LocalDensityMass.Invariants.CanonicalSubmoduleBasisMatrixBasic
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.QuadraticKernelAmbientBasic
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionOpen
 
 /-! Full-rank bases and tensor-image matrices of the same canonical
 norm and quadratic-kernel lattices. No saturation or receiving basis is used. -/

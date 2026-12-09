@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.HopfAlgebras.AffineFiniteCoordinateCoaction
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateIdentity
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 /-! Entire involution and opposite-coproduct laws from the group inverse,
 without finite type, reducedness or field-point detection. -/

@@ -1,7 +1,5 @@
 import LocalDensityMass.Foundations.GroupSchemes.CommutatorClosureMinimality
 import LocalDensityMass.Foundations.FlagVarieties.Families.WordClosure
-import LocalDensityMass.Foundations.FlagVarieties.Families.Existence
-import LocalDensityMass.Geometry.Kernel.Quotients.QuotientKernelCentrality
 
 /-! Closed normal Smooth connected commutator-generated group on the
 same Borel word quotient. Full inputs are retained. -/

@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.HopfAlgebras.RightInvariantAffineComultiplication
-import LocalDensityMass.Geometry.Kernel.Quotients.KernelIdentityInvariantInverse
+import LocalDensityMass.Geometry.Kernel.IdentityComponent.KernelIdentityNormality
+import LocalDensityMass.Geometry.Kernel.Quotients.KernelIdentityInvariantQuotient
 
 /-! Entire residue field coproduct of same right-U⁰-invariant B, with
 true both-factor inclusion and same source-product coordinates. -/

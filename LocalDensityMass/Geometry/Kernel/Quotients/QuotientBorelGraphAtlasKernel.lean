@@ -1,5 +1,6 @@
-import LocalDensityMass.Foundations.FlagVarieties.Charts.GraphSheafTransition
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.GraphAtlasKernel
+import LocalDensityMass.Foundations.FlagVarieties.Charts.GraphAtlasTriple
+import LocalDensityMass.Foundations.FlagVarieties.Charts.GraphSheaf
 
 /-! Global atlas kernels and whole local lift criteria. -/
 noncomputable section

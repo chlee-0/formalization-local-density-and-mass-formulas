@@ -1,4 +1,6 @@
 import LocalDensityMass.Geometry.Residual.SymplecticNormalFixedSpace
+import LocalDensityMass.Foundations.Unipotence.UnitriangularTwoPower
+import LocalDensityMass.Geometry.Residual.LinearAlgebraOddSymplecticComparison
 
 /-! Odd residual factors kill normal images of unitriangular
 groups. Whole base-field scheme maps are detected through reduced sources.

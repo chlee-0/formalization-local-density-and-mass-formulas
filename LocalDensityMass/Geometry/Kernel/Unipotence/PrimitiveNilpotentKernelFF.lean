@@ -1,7 +1,5 @@
 import LocalDensityMass.Geometry.Kernel.Unipotence.AffineNilpotentKernelMap
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.PrimitiveMixedKernelInjection
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.PrimitiveMixedKernelTensor
-import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveReducedPowerProjection
 
 /-! Whole-kernel map FF from power-image augmentation nilpotence
 and injection. No source-kernel nilpotence or FF certificate. -/

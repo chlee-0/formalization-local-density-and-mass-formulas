@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Families.FiniteFlagStabilizer
 import LocalDensityMass.Foundations.FiniteGroups.FiniteSchemeProductBase
+import LocalDensityMass.Foundations.FlagVarieties.Families.FiniteFlag
 import Mathlib.AlgebraicGeometry.Noetherian
 import Mathlib.AlgebraicGeometry.Morphisms.QuasiSeparated
 

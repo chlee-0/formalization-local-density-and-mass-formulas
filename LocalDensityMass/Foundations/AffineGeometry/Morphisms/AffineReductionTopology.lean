@@ -1,5 +1,8 @@
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.GroupGammaUnitFibre
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalIsoBasic
 import Mathlib.RingTheory.Spectrum.Prime.Topology
+import Mathlib.AlgebraicGeometry.Morphisms.Immersion
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
+import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 
 /-! The nilradical reduction inclusion preserves dimension.
 Existing coordinate and whole-scheme topology declarations are moved unchanged;

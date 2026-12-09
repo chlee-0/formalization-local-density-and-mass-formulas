@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Smoothening.AdditiveGroupScheme
-import LocalDensityMass.Foundations.AffineGeometry.Coordinates.PolynomialPointDimension
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGroupUnitDimension
 
 /-! Every rational point of the polynomial additive group has height one.

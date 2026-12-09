@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGraphClassification
-import LocalDensityMass.Foundations.AffineGeometry.Points.AffineGraphTestChange
 
 /-! Affine universal presentations agree across OLD charts in the same glued Scheme.
 No open pivot cover or nonaffine classification is asserted. -/

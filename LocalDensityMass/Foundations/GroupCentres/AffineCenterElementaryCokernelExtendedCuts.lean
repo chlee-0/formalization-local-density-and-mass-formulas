@@ -2,7 +2,6 @@ import LocalDensityMass.Foundations.FlatDescent.TensorFiniteCoefficientFamily
 import LocalDensityMass.Foundations.HopfAlgebras.FiniteCoalgebraScalarCuts
 import LocalDensityMass.Foundations.HopfAlgebras.AffineCocommutativeCoalgebra
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryCokernelPrimitiveBaseChange
-import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryCokernelDualNumbers
 
 /-! Every scalar finite coefficient family supplies finite coalgebra embedding and its finite Artinian commutative convolution dual. -/
 noncomputable section

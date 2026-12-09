@@ -1,7 +1,7 @@
-import QuadFormsKB.Tamagawa.Measure.Weil.QuatVolumeConstant
-import QuadFormsKB.Tamagawa.ZetaResidue
 import QuadFormsKB.Tamagawa.QuaternionZeta
 import QuadFormsKB.Weil.ProductFormulas
+import QuadFormsKB.Tamagawa.LocalZeta
+import QuadFormsKB.Tamagawa.Measure.Weil.QuatLocalVolume
 
 /-!
 # The local zeta integrals of $\mathbb H[F,a,b]$ at the finite places

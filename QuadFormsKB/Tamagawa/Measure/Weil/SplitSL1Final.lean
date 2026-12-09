@@ -1,5 +1,6 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.SplitSL1Const
 import QuadFormsKB.Tamagawa.Measure.Weil.PDSplitReduction
+import QuadFormsKB.Tamagawa.Measure.Weil.SplitSL1Finite
 
 /-!
 # $\tau(\mathrm{SL}_1(D)) = 1$ for split $D$

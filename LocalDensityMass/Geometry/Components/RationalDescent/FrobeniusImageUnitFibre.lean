@@ -1,7 +1,8 @@
-import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveImageScheme
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.AffineKernelResidueScalars
 import LocalDensityMass.Foundations.LocalFields.MonogenicAugmentation
 import LocalDensityMass.Geometry.Components.RationalDescent.PrimitiveFrobeniusCoordinates
+import LocalDensityMass.Foundations.FlatDescent.AffineFieldFlatness
+import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveImageAlgebra
 
 /-! The whole unit fibre of a Frobenius-power primitive image owns a
 nilpotent augmentation. This does not assert that the image is reduced or that

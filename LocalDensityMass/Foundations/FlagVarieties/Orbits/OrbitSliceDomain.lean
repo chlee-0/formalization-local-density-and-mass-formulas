@@ -1,6 +1,8 @@
 import LocalDensityMass.Foundations.FlagVarieties.Orbits.OrbitSlice
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ProjectiveOrbitSliceDomain
 import LocalDensityMass.Geometry.Kernel.Quotients.QuotientBorelChartKernelPair
+import LocalDensityMass.Foundations.FlagVarieties.Orbits.ConeChartRecovery
+import LocalDensityMass.Foundations.FlagVarieties.Orbits.SaturatedPair
 
 /-! Same chart is the whole corrected fppf pullback. -/
 noncomputable section

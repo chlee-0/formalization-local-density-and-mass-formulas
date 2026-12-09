@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentAffineSchemeCoordinates
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentSchemeGroup
 
 /-! Same target GrpObj operations agree with retained unit/inverse/product. -/
 noncomputable section

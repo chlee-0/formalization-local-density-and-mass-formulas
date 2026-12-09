@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Residual.HyperbolicResidualProductSquare
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.ResidualReducedKernelGroup
 
 /-! The restriction of the one-plane extension to the reduced kernels. -/
 

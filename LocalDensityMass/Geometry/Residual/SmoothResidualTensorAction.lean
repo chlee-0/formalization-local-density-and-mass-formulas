@@ -1,6 +1,5 @@
 import LocalDensityMass.Geometry.Residual.ResidualTensorQuotientBasic
 import LocalDensityMass.Geometry.Kernel.Quotients.IntrinsicKernelTensorAction
-import LocalDensityMass.Geometry.Residual.TensorResidualProjectionBasic
 
 /-! Quotient descent of the same norm tensor action. The
 intrinsic kernel range, both inverses and every quotient coefficient are actual;

@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.GroupSchemes.DyadicResidueIdentificationBasic
-import LocalDensityMass.Geometry.Components.ComponentSchemes.IntegralComponentGeneration
-import LocalDensityMass.Geometry.Smoothening.SmoothFiniteResiduePointLifting
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentFiniteSupport
 
 /-! Whole finite-field descent and local finite étale integral lifts of
 geometric points. Unramified Wall/canonical-lattice comparison

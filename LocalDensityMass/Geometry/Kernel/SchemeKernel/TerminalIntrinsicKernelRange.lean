@@ -1,5 +1,5 @@
-import LocalDensityMass.Geometry.Kernel.Quotients.TerminalKernelNormAction
 import LocalDensityMass.Geometry.Residual.ScalarResidualQuotientBasic
+import LocalDensityMass.Geometry.Kernel.Quotients.LocalEtaleKernelNormAction
 
 /-! The same intrinsic quotient, exact tensor inclusion range, and both
 terminal norm-action projection squares. -/

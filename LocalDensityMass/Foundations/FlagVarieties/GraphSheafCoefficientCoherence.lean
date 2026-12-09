@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FlagVarieties.GraphSheafTransitionTestChange
+import LocalDensityMass.Foundations.FlagVarieties.GraphSheafTestChange
 
 /-! Unit and composition normalization for the OLD test-change coefficient Isos. -/
 noncomputable section

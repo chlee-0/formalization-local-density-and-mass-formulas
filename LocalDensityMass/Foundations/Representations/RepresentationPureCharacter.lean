@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.Representations.RepresentationFieldAction
+import LocalDensityMass.Lattice.RepresentationCharacterWeights
 
 /-! Whole character coefficient DERIVED from a genuine nonzero pure coaction. -/
 noncomputable section

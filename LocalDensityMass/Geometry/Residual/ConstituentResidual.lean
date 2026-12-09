@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.LatticeTheory.ModularNormalization
+import LocalDensityMass.Foundations.LatticeTheory.StrictNormImage
 
 /-! Selected-constituent residual transport. The ambient form remains
 h and Q=h(x,x); no normal-form or classification certificate is used. -/

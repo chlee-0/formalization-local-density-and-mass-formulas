@@ -1,6 +1,4 @@
 import LocalDensityMass.Geometry.Kernel.Unipotence.TriangularLeadingRestrictedKernel
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupKernelPair
-import LocalDensityMass.Foundations.FlatDescent.AffineCoverMorphismDescent
 
 noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MonoidalCategory CartesianMonoidalCategory

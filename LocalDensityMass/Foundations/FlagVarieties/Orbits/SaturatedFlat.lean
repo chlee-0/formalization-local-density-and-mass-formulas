@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.FlagVarieties.Orbits.SaturatedAction
 import LocalDensityMass.Foundations.FlatDescent.AffineMorphismFlatOpen
+import LocalDensityMass.Foundations.FlatDescent.HomogeneousOrbitFlatOpen
 
 /-! Saturated map: whole-preimage flat open, flatness and
 fppf local lifts. The target has no group law. No quotient certificate is used. -/

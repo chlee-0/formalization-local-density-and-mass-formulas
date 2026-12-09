@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionComponents
+import LocalDensityMass.Foundations.GroupSchemes.ConnectedFamilies
 
 /-! Geometric field points modulo scheme connected components.
 Separate left/right schematic translations prove the congruence. No topology

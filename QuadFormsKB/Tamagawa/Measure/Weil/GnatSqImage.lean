@@ -20,6 +20,8 @@ See Weil 1982, §3.7, p. 65 [unverified page].
 import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqCongLocal
 import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqFibration
 import QuadFormsKB.Tamagawa.Measure.Weil.PDFinRatio
+import QuadFormsKB.Tamagawa.Measure.ProductSO
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqGlobal
 
 open Matrix NumberField NumberField.InfinitePlace IsDedekindDomain WithZero MeasureTheory Set Filter Function
 open scoped ENNReal Quaternion

@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.LocalizedGenericEmbedding
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.IntegralAffineTargetCharts
 
 /-! Nonzero denominator for the same residual phi whole-preimage algebra.
 Target/source basic opens and all section maps are retained. No Flat claim. -/

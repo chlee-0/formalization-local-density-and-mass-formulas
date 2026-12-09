@@ -1,12 +1,9 @@
 import LocalDensityMass.Foundations.HopfAlgebras.FiniteCoalgebraGroupLike
 import LocalDensityMass.Foundations.FiniteGroups.FiniteArtinianSplitDual
-import LocalDensityMass.Foundations.FiniteGroups.FiniteArtinianLocalFactors
-import LocalDensityMass.Foundations.GroupSchemes.IdentityCentralCokernelExtendedCuts
 import LocalDensityMass.Foundations.FlatDescent.TensorFiniteCoefficientFamily
 import LocalDensityMass.Foundations.HopfAlgebras.FiniteCoalgebraScalarCuts
 import LocalDensityMass.Foundations.HopfAlgebras.AffineCocommutativeCoalgebra
-import LocalDensityMass.Foundations.HopfAlgebras.IdentityCentralCokernelPrimitiveBaseChange
-import LocalDensityMass.Foundations.GroupSchemes.IdentityCentralCokernelDualNumbers
+import LocalDensityMass.Foundations.Unipotence.WittTwoAdditiveSubgroup
 
 /-! An affine comparison isolates finite-cut construction from manuscript type reduction. The finite-embedding obstruction is explicit here
 and internally discharged by the source application. -/

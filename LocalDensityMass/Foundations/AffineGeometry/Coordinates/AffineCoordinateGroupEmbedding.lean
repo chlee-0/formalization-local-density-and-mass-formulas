@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateClosedEmbedding
+import LocalDensityMass.Foundations.FiniteGroups.IntegralCyclicScheme
 
 /-! The represented closed immersion preserves the scheme group laws. -/
 noncomputable section

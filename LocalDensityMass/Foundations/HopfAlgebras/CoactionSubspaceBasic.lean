@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.Representations.RationalQuotientRepresentation
+import LocalDensityMass.Foundations.HopfAlgebras.CoactionStableQuotientBasic
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness
 
 /-! Whole coaction on the same stable subspace. Tensor exactness and injection

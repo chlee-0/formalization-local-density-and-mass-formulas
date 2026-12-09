@@ -1,4 +1,6 @@
 import LocalDensityMass.Foundations.LocalFields.AdicCompletionCoordinateEquiv
+import LocalDensityMass.Foundations.LocalFields.AdicQuotientAutomorphism
+import LocalDensityMass.Foundations.LocalFields.SpecialLiftedAdic
 
 /-! All-power coordinate equivalences and a corrected true completion inverse.
 Domain and source H1/smoothness remain separate. -/

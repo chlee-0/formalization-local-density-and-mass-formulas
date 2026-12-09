@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticCoordinatesBasic
-import LocalDensityMass.Foundations.OrthogonalGroups.TerminalQuadraticPoint
 
 /-! Represented coordinate test through the exact scalar hom and whole action. -/
 noncomputable section

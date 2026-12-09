@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.FiniteGroups.SemilinearPointFamilies
+import LocalDensityMass.Foundations.FiniteGroups.SemilinearPointFamiliesCore
+import LocalDensityMass.Foundations.FiniteGroups.SemilinearTowerPointsScheme
 
 /-! Identity/composition/left action on same point groups,
 with whole coordinates and equivariant component projection. -/

@@ -1,8 +1,6 @@
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterPositivity
-import LocalDensityMass.Foundations.GroupCentres.IdentityCenterScalar
-import LocalDensityMass.Foundations.GroupCentres.CenterScalarDimension
-import LocalDensityMass.Foundations.GroupCentres.ZeroCenterCommutator
-import LocalDensityMass.Foundations.Unipotence.IdentityUniformNilpotence
+import LocalDensityMass.Foundations.GroupCentres.IdentityCenterReduction
+import LocalDensityMass.Foundations.GroupCentres.IdentityGeometricCenterFactor
 
 /-! Closure-field commutator constancy in the whole-centre dimension-zero branch. -/
 noncomputable section

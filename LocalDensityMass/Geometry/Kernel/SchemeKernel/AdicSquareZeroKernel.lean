@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FiniteGroups.SquareZeroCyclicLift
+import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! Positive adic successor reduction kernels are square-zero and killed
 by2 when2 is in the old ideal. Entire quotient scalars/kernels are retained. -/

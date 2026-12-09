@@ -1,4 +1,6 @@
-import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineExtensionCoordinates
+import LocalDensityMass.Geometry.Smoothening.AdditiveGroupScheme
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-! Transport the lower unit fibre and canonical Gamma cover through
 the target group isomorphism. No replacement kernel is supplied. -/

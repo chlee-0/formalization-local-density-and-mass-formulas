@@ -1,4 +1,5 @@
 import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.ChartJet
+import LocalDensityMass.LocalDensity.Dyadic.RelativeCoverSlice
 
 /-! The shear fixes the zero slice and has determinant one. -/
 

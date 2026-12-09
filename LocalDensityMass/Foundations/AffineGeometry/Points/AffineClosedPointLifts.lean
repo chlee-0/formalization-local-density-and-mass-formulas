@@ -1,7 +1,7 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalIsoBasic
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ConstructibleSurjectivity
 import LocalDensityMass.Foundations.FiniteGroups.AffineGlobalFiniteType
 import LocalDensityMass.Foundations.AffineGeometry.Points.GeometricImagePointsBasic
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 /-! Closed points of an affine finite-type κ-scheme lift to κbar field
 points through the same global ring and base-map. -/

@@ -162,26 +162,42 @@ attribute [local instance] Algebra.TensorProduct.rightAlgebra
 variable {N s : ℕ} (G : Algebra.Generators A B (Fin N))
   (a : Fin s ↪ Fin (equations G).1) (c : Fin s ↪ Fin N)
 variable (k : Type u) [Field k] [Algebra A k]
-local instance coordinateClosureAlgebra : Algebra A (AlgebraicClosure k) :=
-  ((algebraMap k (AlgebraicClosure k)).comp (algebraMap A k)).toAlgebra
-local instance coordinateClosureAlgebraK : Algebra k (AlgebraicClosure k) := AlgebraicClosure.instAlgebra k
-local instance coordinateClosureSMulA : SMul A (AlgebraicClosure k) := Algebra.toSMul
-local instance coordinateClosureSMulk : SMul k (AlgebraicClosure k) := Algebra.toSMul
+@[reducible] def coordinateClosureAlgebra : Algebra A (AlgebraicClosure k) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebra k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebra
+@[reducible] def coordinateClosureAlgebraK : Algebra k (AlgebraicClosure k) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebraK k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebraK
+@[reducible] def coordinateClosureSMulA : SMul A (AlgebraicClosure k) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulA k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulA
+@[reducible] def coordinateClosureSMulk : SMul k (AlgebraicClosure k) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulk k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulk
 local instance coordinateClosureTower : IsScalarTower A k (AlgebraicClosure k) :=
   IsScalarTower.of_algebraMap_eq (fun _ => rfl)
-local instance coordinateQuotientCommRing : CommRing (Quotient G a) := Ideal.Quotient.commRing _
-local instance coordinateAmbientCommRing : CommRing (Ambient G a c) :=
-  inferInstanceAs (CommRing (Localization.Away (minorImage G a c)))
-local instance coordinateCenterCommRing : CommRing (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) :=
-  Ideal.Quotient.commRing _
-local instance coordinateCenterSMul : SMul (DescendedCenterRing (A := A) B k (AlgebraicClosure k))
-    (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) := ⟨(· * ·)⟩
-local instance coordinateCenterDistrib : DistribMulAction
+@[reducible] def coordinateQuotientCommRing : CommRing (Quotient G a) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.quotientCommRing G a
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.quotientCommRing
+@[reducible] def coordinateAmbientCommRing : CommRing (Ambient G a c) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.ambientCommRing G a c
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.ambientCommRing
+@[reducible] def coordinateCenterCommRing : CommRing (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.centerCommRing B k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.centerCommRing
+@[reducible] def coordinateCenterSMul : SMul (DescendedCenterRing (A := A) B k (AlgebraicClosure k))
+    (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.centerSMul B k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.centerSMul
+@[reducible] def coordinateCenterDistrib : DistribMulAction
     (DescendedCenterRing (A := A) B k (AlgebraicClosure k))
     (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) :=
-  (Semiring.toModule : Module _ _).toDistribMulAction
-local instance coordinateCenterModule : Module (DescendedCenterRing (A := A) B k (AlgebraicClosure k))
-    (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) := Semiring.toModule
+  LocalDensityMass.IdentityJacobianChart.Canonical.centerDistrib B k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.centerDistrib
+@[reducible] def coordinateCenterModule : Module (DescendedCenterRing (A := A) B k (AlgebraicClosure k))
+    (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.centerModule B k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.centerModule
 
 /-- Coordinates lift the new center-localizing element to the same integral chart. -/
 theorem ambientCoordinates_surjective (hk : Function.Surjective (algebraMap A k)) :
@@ -195,6 +211,23 @@ theorem centerGenerator_mem (i : Fin (centerGeneratorCount G a c k)) :
   exact Ideal.subset_span ⟨i, rfl⟩
 
 abbrev CoordinateAmbient (u : Ambient G a c) := Localization.Away u
+
+section CanonicalCoordinate
+/-- Canonical ring structure of a coordinate localization (as in `IdentityJacobianChart.Canonical`). -/
+@[reducible] def canonicalCoordinateRing (u : Ambient G a c) :
+    CommRing (CoordinateAmbient G a c u) :=
+  inferInstanceAs (CommRing (Localization.Away u))
+attribute [local instance] canonicalCoordinateRing
+/-- Canonical ambient algebra structure of a coordinate localization. -/
+@[reducible] def canonicalCoordinateAmbientAlgebra (u : Ambient G a c) :
+    Algebra (Ambient G a c) (CoordinateAmbient G a c u) :=
+  inferInstanceAs (Algebra (Ambient G a c) (Localization.Away u))
+attribute [local instance] canonicalCoordinateAmbientAlgebra
+/-- Canonical base algebra structure of a coordinate localization. -/
+@[reducible] def canonicalCoordinateAlgebra (u : Ambient G a c) :
+    Algebra A (CoordinateAmbient G a c u) :=
+  inferInstanceAs (Algebra A (Localization.Away u))
+end CanonicalCoordinate
 abbrev CoordinateCenter (u : Ambient G a c) :=
   Localization.Away (ambientCoordinates G a c k (AlgebraicClosure k) u)
 

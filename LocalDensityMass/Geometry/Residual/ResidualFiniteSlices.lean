@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FiniteGroups.FiniteCoordinateGenericFree
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.IntegralAffineTargetCharts
 
 /-! Free finite-coordinate slices of the same base-field phi preimage.
 Denominators depend on the finite slice; whole-algebra freeness is not asserted. -/

@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.NonsplitBinaryNormOrbit
-import LocalDensityMass.Foundations.OrthogonalGroups.GeometricRegularOrthogonal
 
 /-! The norm-one vector stabilizer of a binary characteristic-two Q.
 This closes the nonsplit binary full-group base. All-r order assembly is separate. -/

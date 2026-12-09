@@ -19,6 +19,7 @@ The structure follows the $\mathbb{Q}$ proof (Serre IV §3), except for $n \ge 5
 
 -/
 import QuadFormsKB.Literature.LocalGlobal.NumberFieldLocal
+import QuadFormsKB.Literature.LocalGlobal.NumberFieldInputs
 import Mathlib.Algebra.Polynomial.SpecificDegree
 import Mathlib.NumberTheory.NumberField.Completion.LiesOverInstances
 

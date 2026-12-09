@@ -1,9 +1,5 @@
 import LocalDensityMass.Lattice.CommutatorWeightAction
 import LocalDensityMass.Lattice.QuotientBorelDerivedWeights
-import LocalDensityMass.Foundations.FlagVarieties.Families.DerivedGroup
-import LocalDensityMass.Foundations.FlagVarieties.Families.WordClosure
-import LocalDensityMass.Foundations.FlagVarieties.Families.Existence
-import LocalDensityMass.Geometry.Kernel.Quotients.QuotientKernelCentrality
 
 /-! Normal-conjugation transport on same chosen Borel commutator quotient. -/
 noncomputable section

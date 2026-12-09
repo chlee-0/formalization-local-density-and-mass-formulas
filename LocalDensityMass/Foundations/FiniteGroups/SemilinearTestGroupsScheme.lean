@@ -1,4 +1,6 @@
 import LocalDensityMass.Foundations.FiniteGroups.SemilinearTestGroups
+import LocalDensityMass.Foundations.AffineGeometry.Points.FixedIntegralPoints
+import LocalDensityMass.Foundations.FiniteGroups.FiniteActorSchemes
 
 /-! Whole source and target scalar point maps on all scheme tests.
 Field structures, recovery groups, Pi and finite actors retained. -/

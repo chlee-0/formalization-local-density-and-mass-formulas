@@ -16,6 +16,7 @@ forms) on the other. No local computation is needed: this is how the archimedean
 See Weil 1982, Thm 3.2.1, p. 43; Thm 2.3.1 [unverified page].
 -/
 import QuadFormsKB.Tamagawa.Measure.Weil.GnatMeasureHaar
+import QuadFormsKB.Tamagawa.Measure.Weil.MuTamSOCorollaries
 
 open MeasureTheory Measure Set Function Topology NumberField
 open scoped ENNReal NNReal Quaternion

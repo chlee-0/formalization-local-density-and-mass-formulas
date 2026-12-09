@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.Unipotence.ClosedSubgroupSolvableSeries
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineExtensionCoordinates
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelLift
 import Mathlib.AlgebraicGeometry.Morphisms.Affine
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic
 

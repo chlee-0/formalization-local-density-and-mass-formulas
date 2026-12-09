@@ -1,6 +1,6 @@
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryCharacterInvariant
-import LocalDensityMass.Foundations.Representations.CharacterExtensionInvariant
-import LocalDensityMass.Foundations.GroupSchemes.IdentityCentralFirstImageExtension
+import LocalDensityMass.Foundations.GroupSchemes.IdentityCentralPowerReduction
+import LocalDensityMass.Geometry.Kernel.Unipotence.IdentityKernelUnipotenceBasic
 
 /-! Whole finite character intersections inside same E their
 closed group geometry and feed the first-image extension producer. -/

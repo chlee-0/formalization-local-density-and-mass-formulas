@@ -1,6 +1,5 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.FrobeniusEnvelopingGroup
-import LocalDensityMass.Geometry.Components.RationalDescent.PrimitiveFrobeniusCoordinates
-import LocalDensityMass.Foundations.FlatDescent.AffineRegularFunctionDescent
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentAffineGroupMorphismBasic
 
 /-! Canonical evaluation on the same primitive module.
 Coordinate generation supplies surjectivity, not injectivity or finite generation. -/

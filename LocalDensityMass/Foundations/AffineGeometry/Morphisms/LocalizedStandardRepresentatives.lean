@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.LatticeTheory.UnitLeadingNormalForms
+import LocalDensityMass.Foundations.GroupSchemes.SpreadLeadingRelations
 
 /-! Unit reduction and receiving polynomial surjectivity on the entire
 localization, with unique standard representatives over the same base. -/

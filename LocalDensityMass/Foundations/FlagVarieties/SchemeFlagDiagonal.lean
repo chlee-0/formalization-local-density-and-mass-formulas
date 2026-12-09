@@ -1,7 +1,5 @@
 import LocalDensityMass.Foundations.FlagVarieties.SchemeFlagGroup
 import LocalDensityMass.Lattice.CompleteFlagBasis
-import LocalDensityMass.Foundations.Representations.ProjectiveRegularScalarAction
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelLift
 
 /-! Regular diagonal characters of a triangular representation, and
 their entire unit fibres. Characters retain both arrays after

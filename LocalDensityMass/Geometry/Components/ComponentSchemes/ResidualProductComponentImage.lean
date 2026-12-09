@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ResidualComponentDicksonPoints
-import LocalDensityMass.Geometry.Residual.GeometricResidualSymmetryImage
 
 /-! Supported symmetries cover the target component group.
 Only component classes are generated here; full target point generation is not used. -/

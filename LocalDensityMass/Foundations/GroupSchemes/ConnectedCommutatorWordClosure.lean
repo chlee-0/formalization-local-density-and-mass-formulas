@@ -1,6 +1,8 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineCommutatorWords
 import LocalDensityMass.Foundations.FlatDescent.ClosedFieldTensorDomain
-import LocalDensityMass.Foundations.FlagVarieties.AffineBorelExistence
+import LocalDensityMass.Foundations.GroupSchemes.ConnectedGroupIrreducibleCore
+import LocalDensityMass.Geometry.Smoothening.AffineReducedFieldSmooth
+import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 
 /-! Milne6.20(a):finite stabilization of the whole commutator
 word kernels. No descending-chain assertion for arbitrary ideals is used. -/

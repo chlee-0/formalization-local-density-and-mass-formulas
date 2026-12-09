@@ -1,4 +1,7 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.ReducedKernelAdicHomLift
+import LocalDensityMass.Foundations.FiniteGroups.CyclicPointCoordinates
+import LocalDensityMass.Foundations.LocalFields.AdicCyclicFamily
+import LocalDensityMass.Geometry.Kernel.Unipotence.ReducedKernelCyclicHom
 
 /-! A prescribed homomorphism of split cyclic labels lifts through every
 adic quotient and then through the complete ring. The arbitrary prescribed

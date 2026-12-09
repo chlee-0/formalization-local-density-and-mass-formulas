@@ -1,4 +1,6 @@
 import LocalDensityMass.Foundations.FlatDescent.ResidueFieldScalarRecovery
+import LocalDensityMass.Foundations.FlatDescent.FiniteFieldTensorVectors
+import LocalDensityMass.Foundations.OrthogonalGroups.SymmetryScalarNaturality
 
 /-! Whole algebraic tensor directions are realized in finite local
 étale residue fields, preserving the receiving scalar map and normalized Q. -/

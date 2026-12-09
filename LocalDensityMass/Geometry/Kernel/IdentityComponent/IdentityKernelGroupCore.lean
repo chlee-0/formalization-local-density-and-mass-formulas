@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Kernel.IdentityComponent.IdentityKernelBaseChangeCore
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGroupMorphism
 
 /-! All-scheme group kernel represented by the same quotient.
 Inclusion and all test group laws are derived internally. -/

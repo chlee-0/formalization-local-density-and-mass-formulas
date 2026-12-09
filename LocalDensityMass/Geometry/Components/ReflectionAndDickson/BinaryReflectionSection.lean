@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FiniteGroups.FiniteConstantGroupMap
+import Mathlib.Algebra.Field.ZMod
 
 /-! Binary products of commuting involutions, including empty indices. -/
 noncomputable section

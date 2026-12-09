@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Residual.ResidualProductGeometry
+import Mathlib.Topology.Constructible
+import Mathlib.Topology.JacobsonSpace
 
 /-! Closed-point coverage of a constructible image in a Jacobson space detects
 its entire complement. Density alone is not used as a surjectivity certificate. -/

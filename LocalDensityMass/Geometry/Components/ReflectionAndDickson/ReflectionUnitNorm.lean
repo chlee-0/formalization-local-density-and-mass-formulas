@@ -1,6 +1,6 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.UnitQuadraticSymmetryBasic
 import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticProjectionBasic
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.NaiveReflection
+import LocalDensityMass.Geometry.Residual.ResidualQuadraticTargetCoordinates
 
 /-! The full residual vector and inverse norm of a tensor
 reflection point, over every receiving algebra, including nonreduced tests. -/

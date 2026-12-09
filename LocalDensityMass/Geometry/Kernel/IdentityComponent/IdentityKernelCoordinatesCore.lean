@@ -1,6 +1,9 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentResidueSmoothBasic
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.AugmentedIdempotentKernelCore
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGroupMorphism
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentAffineGroupMorphismBasic
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentResidueGroup
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentResidueTestCoordinates
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentSchemeOperations
 
 /-! Residue field identity kernel coordinates and terminal smoothness.
 Entire augmentation ideals and every algebra test are retained. -/

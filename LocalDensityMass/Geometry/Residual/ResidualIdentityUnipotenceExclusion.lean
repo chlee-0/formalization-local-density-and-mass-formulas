@@ -1,5 +1,5 @@
-import LocalDensityMass.Geometry.Kernel.Unipotence.UnipotentUnitriangularEmbedding
 import LocalDensityMass.Geometry.Residual.GeometricResidualIdentityExclusion
+import LocalDensityMass.Geometry.Kernel.Unipotence.UnipotentClosedEmbeddingBasic
 
 /-! Same H0 excludes universally rational-unipotent normal images,
 including geometric test groups defined only over the receiving closed field.

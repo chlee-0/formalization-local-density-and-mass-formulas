@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FlagVarieties.Orbits.FlagOrbitPrincipalOpen
+import LocalDensityMass.Foundations.FlagVarieties.Orbits.FlagOrbitFiniteClosure
 
 /-! Nonaffine dense-open assembly from explicit affine normalizations.
 The chart embeddings remain a hypothesis, not a proved normalization theorem. -/

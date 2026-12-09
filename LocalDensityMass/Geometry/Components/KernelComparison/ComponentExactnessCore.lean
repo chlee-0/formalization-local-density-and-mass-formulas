@@ -1,4 +1,7 @@
 import LocalDensityMass.Geometry.Components.KernelComparison.ResidualComponentSequenceCore
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineClosedSubgroupCoordinates
+import LocalDensityMass.Geometry.Residual.ResidualIdentityFactor
+import LocalDensityMass.Geometry.Residual.SymplecticNormalFixedSpace
 
 noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MonoidalCategory Topology

@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.ReductiveGroups.OrbitsAndWeights.RetainedSubgroupOrbitDescent
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelQuotientGeometry
-import LocalDensityMass.Foundations.GroupSchemes.ProjectiveConeCoherence
 import Mathlib.AlgebraicGeometry.Group.Affine
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic
 

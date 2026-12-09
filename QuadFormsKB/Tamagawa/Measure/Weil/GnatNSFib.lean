@@ -15,7 +15,8 @@ $D' = (\alpha,\beta)_K$ totally definite), $G^\natural$ = `gnatBCO`, $H_S$ = `HS
 See Weil 1982, §2.4, Thm 2.4.4; §3.7, pp. 64-65 [unverified page].
 -/
 import QuadFormsKB.Tamagawa.Measure.Weil.GnatNSSL1
-import QuadFormsKB.Tamagawa.Measure.Weil.BaseChangeLocalConst
+import QuadFormsKB.Tamagawa.Measure.Weil.BaseChangeIntegral
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatNSHaar
 
 open MeasureTheory Measure Set Function Topology NumberField NumberField.InfinitePlace IsDedekindDomain
 open scoped ENNReal NNReal Quaternion

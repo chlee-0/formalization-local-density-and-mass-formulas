@@ -1,8 +1,6 @@
 import LocalDensityMass.Foundations.FlatDescent.ProjectiveScalarGeometry
 import LocalDensityMass.Foundations.GroupSchemes.ReducedOrbitClosure
-import LocalDensityMass.Foundations.FlagVarieties.Families.SymmetricActionGrading
 import LocalDensityMass.Foundations.FlagVarieties.Orbits.SaturatedOrbit
-import LocalDensityMass.Foundations.FlagVarieties.Families.LineCharacter
 
 /-! Derived smooth/reduced geometry of the same scalar-product source
 and whole factorization of its honest saturated orbit into its closure. -/

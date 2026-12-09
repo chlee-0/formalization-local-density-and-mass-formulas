@@ -1,6 +1,5 @@
-import LocalDensityMass.Foundations.FiniteGroups.FiniteSchemeGlobalFinite
-import LocalDensityMass.Foundations.Smoothness.FiniteEtaleGroupQuotient
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalIsoBasic
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
+import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
 
 /-! Finite scheme targets recover their whole global algebra over the
 base. Geometric etaleness is expressed by its defining condition on

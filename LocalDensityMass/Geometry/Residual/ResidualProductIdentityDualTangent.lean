@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ResidualComponentTangentSpan
-import LocalDensityMass.Geometry.Residual.ResidualProduct
 
 /-! First-order identity fibres of the same product morphism.
 These are dual-number tangent lifts, not arbitrary-test point lifts. -/

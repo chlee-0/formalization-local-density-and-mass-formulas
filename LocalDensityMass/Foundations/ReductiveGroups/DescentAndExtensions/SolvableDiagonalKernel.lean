@@ -1,6 +1,4 @@
-import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelQuotientGeometry
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.ReducedBorelIntersection
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelLift
 import LocalDensityMass.Invariants.UnitriangularPowerExponent
 
 /-! The literal kernel of the split diagonal projection of the reduced Borel
@@ -92,16 +90,10 @@ theorem quotientInclusion_closed (hIP : I ≤ P) :
 
 variable [IsAlgClosed k] [CharP k 2]
 
-local instance quotientAffine : IsAffine (Q[P]).left := BorelQuotientGeometry.isAffine G P
-local instance quotientFinite : LocallyOfFiniteType (Q[P]).hom :=
-  BorelQuotientGeometry.locallyOfFiniteType G P
-local instance quotientCoordinateGroup :
-    GrpObj (affine (A := k) (NaiveOrthogonal.globalRing (Q[P]))) :=
-  AffineCoordinateModel.coordinateGroup k (Q[P])
-local instance quotientCoordinateFinite :
-    Algebra.FiniteType k (NaiveOrthogonal.globalRing (Q[P])) :=
-  AffineCoordinateModel.coordinateFinite k (Q[P])
-local instance scalarGroup : GrpObj (Unitriangular.glObject k 1) := NaiveOrthogonal.groupObject 0
+/- The instance constants that occur in `BorelQuotientGeometry.exists_torus_section`. -/
+attribute [local instance] BorelQuotientGeometry.borelIsAffine
+  BorelQuotientGeometry.borelFiniteType GenericTorusSection.genericCoordinateGroupGTS
+  GenericTorusSection.genericCoordinateFiniteGTS GenericTorusSection.genericScalarGroupGTS
 local instance unitriangularGroup (n : ℕ) : GrpObj (Unitriangular.object k n) :=
   Unitriangular.groupObject k n
 
@@ -135,11 +127,10 @@ theorem exists_splitDiagonalKernel (hIP : I ≤ P) (hP : HopfIdeal.IsBorelCandid
   let b := AffineFiniteCoordinate.basis (k := k) (NaiveOrthogonal.globalRing (Q[P]))
   let ρ := SchemeLinear.coordinateRepresentation k (Q[P])
   let χ := TriangularCharacters.character (Q[P]) b c ρ ht
-  letI : ∀ i, IsMonHom (χ i) := TriangularCharacters.character_isMonHom (Q[P]) b c ρ ht
-  letI := UnitCharacterImage.group (Q[P]) χ
-  letI : IsDomain (UnitCharacterImage.algebra (Q[P]) χ) :=
-    GenericTorusSection.algebra_isDomain (Q[P]) c ht
-  letI := UnitCharacterImage.laurentGroup (Q[P]) χ
+  letI : ∀ i, IsMonHom (χ i) := GenericTorusSection.genericCharacterGroupGTS (Q[P]) c ht
+  letI := GenericTorusSection.genericImageGroupGTS (Q[P]) c ht
+  letI := GenericTorusSection.genericDomainGTS (Q[P]) c ht
+  letI := GenericTorusSection.genericLaurentGroupGTS (Q[P]) c ht
   let E := affine (A := k) (UnitCharacterImage.algebra (Q[P]) χ)
   let q : Q[P] ⟶ E := UnitCharacterImage.projection (Q[P]) χ
   letI : IsMonHom q := UnitCharacterImage.projection_group (Q[P]) χ

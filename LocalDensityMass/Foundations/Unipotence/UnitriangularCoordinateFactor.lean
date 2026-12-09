@@ -1,5 +1,7 @@
 import LocalDensityMass.Lattice.CoordinateBasisConjugation
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineUniversalCoordinateMatrix
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateClosedEmbedding
+import LocalDensityMass.Foundations.Unipotence.UnitriangularCoordinates
 
 /-! Whole universal coordinates factor through the unitriangular quotient.
 Surjectivity is derived from counit recovery and inverse basis change. -/

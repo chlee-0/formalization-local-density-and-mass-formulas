@@ -18,7 +18,6 @@ there via discreteness of $\mathcal O^1$ in the compact group $\mathbb H^1$); th
 Locators checked in the author's PDF.
 -/
 import QuadFormsKB.Tamagawa.QuatClassSum
-import QuadFormsKB.Tamagawa.Quaternion
 
 open NumberField Quaternion
 

@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.WallForm.LinearAlgebraWallBlockRanks
+import LocalDensityMass.Geometry.WallForm.WallBlock
 
 /-! Both lem3b ranks on same F/g/W/C/E/Z/Y and constructed
 integral block point. Entire scalar/maps from SourceWallBlock retained.

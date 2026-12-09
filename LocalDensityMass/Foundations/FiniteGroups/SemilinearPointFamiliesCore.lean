@@ -1,6 +1,4 @@
 import LocalDensityMass.Foundations.FlatDescent.ScalarFiberTestPoints
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentPointGroup
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentAffineGroupMorphismBasic
 
 /-! Whole affine field-point detection retains the fixed field structure and
 Spec maps. No component-class detection is substituted for point equality. -/

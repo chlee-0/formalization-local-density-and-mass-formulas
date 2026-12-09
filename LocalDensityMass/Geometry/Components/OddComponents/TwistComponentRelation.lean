@@ -1,7 +1,6 @@
 import LocalDensityMass.Lattice.HyperbolicIntegralPointExtension
 import LocalDensityMass.Geometry.Components.OddComponents.TwistPlanePointProduct
 import LocalDensityMass.Geometry.Components.OddComponents.OddComponentBetaSmoothnessAndCentre
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentSectionSmoothness
 import Mathlib.Data.Finset.Sort
 
 /-! The odd relation implies the component identity of the twist point. -/

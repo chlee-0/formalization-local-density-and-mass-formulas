@@ -1,6 +1,5 @@
 import LocalDensityMass.Lattice.HyperbolicModelExtension
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionRawFamilyPullback
-import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticTestsBasic
 
 /-! The special-fibre map in Lemma `lem:beta-hyperbolic-extension` and the
 stage coefficient comparison on every residue scheme test. -/

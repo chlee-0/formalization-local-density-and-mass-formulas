@@ -1,4 +1,6 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.SL2Gauss
+import QuadFormsKB.Tamagawa.Measure.Weil.SL2Approx
+import QuadFormsKB.Tamagawa.Measure.Weil.SL2Finite
 import Mathlib.Algebra.Lie.OfAssociative
 
 /-!

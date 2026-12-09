@@ -1,4 +1,3 @@
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionComponents
 import LocalDensityMass.Geometry.Smoothening.SmoothResiduePointCompatibility
 
 /-! The same universal reflection family on the special fibre.

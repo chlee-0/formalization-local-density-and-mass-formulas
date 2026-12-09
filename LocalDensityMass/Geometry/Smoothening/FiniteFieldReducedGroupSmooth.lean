@@ -2,7 +2,6 @@ import LocalDensityMass.Geometry.Smoothening.AffineReducedFieldSmooth
 import LocalDensityMass.Foundations.FlatDescent.FiniteFieldReducedTensorBasic
 import LocalDensityMass.Foundations.FlatDescent.AffineFieldFlatness
 import LocalDensityMass.Geometry.Smoothening.GroupSmoothDescent
-import LocalDensityMass.Geometry.Smoothening.CotangentFaithfulDescent
 
 /-! Reduced finite-type affine groups over finite fields are smooth.
 Geometric smoothness kills H1 through faithful scalar comparison; invariant

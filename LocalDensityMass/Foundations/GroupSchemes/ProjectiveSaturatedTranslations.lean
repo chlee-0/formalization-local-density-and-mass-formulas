@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ConstructibleOrbitOpen
 import LocalDensityMass.Foundations.GroupSchemes.ReducedOrbitClosure
+import LocalDensityMass.Foundations.GroupSchemes.ProjectiveSaturatedOrbit
 
 /-! Saturated product-source/cone/closed-closure translation isomorphisms,
 with whole equivariant squares. No flatness or covering premise. -/

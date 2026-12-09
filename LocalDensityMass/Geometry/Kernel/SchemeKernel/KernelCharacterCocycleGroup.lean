@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.Unipotence.SchemeCocycleGroup
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.DescendedKernelCharacterCocycle
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.KernelCharacterMultiplicationDefect
 
 /-! The same regular graph quotient is a group map for the descended law.
 All formulas retain arbitrary scheme tests and the positive defect sign. -/

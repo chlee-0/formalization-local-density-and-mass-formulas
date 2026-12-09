@@ -1,4 +1,3 @@
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.KernelIdentityIntersection
 import LocalDensityMass.Geometry.Kernel.Quotients.QuotientWholeKernelTrivialSmoothnessAndCentre
 
 /-! The intersection of U with G⁰ equals U⁰,

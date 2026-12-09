@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Residual.ScalarResidualQuotientBasic
+import LocalDensityMass.Geometry.Residual.ResidualLattice
 
 /-! Residue-field tensor quotients of the same canonical spaces.
 The residue inclusion, scalar action and full quadratic polynomial agree. -/

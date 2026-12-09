@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.GroupSchemes.ProjectiveConeChartRecovery
 import LocalDensityMass.Foundations.FlagVarieties.Orbits.ConeNormalization
+import LocalDensityMass.Foundations.FlagVarieties.Charts.ChartOpen
 
 /-! Whole same source-chart recovery and local scalar quotient.
 The Away/Proj and semisimplicity gates are unchanged. -/

@@ -1,4 +1,5 @@
 import LocalDensityMass.LocalDensity.Dyadic.PhysicalExterior
+import LocalDensityMass.Geometry.WallForm.WallForm
 import TauCeti.LinearAlgebra.BilinearForm.ExteriorSquare
 
 /-! Comparison with the base-field rho.

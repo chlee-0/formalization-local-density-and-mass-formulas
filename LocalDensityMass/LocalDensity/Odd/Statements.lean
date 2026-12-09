@@ -1,6 +1,4 @@
-import LocalDensityMass.LocalDensity.Odd.GanYuDensityFormula
 import LocalDensityMass.LocalDensity.Odd.PadicFiniteExtension
-import LocalDensityMass.LocalDensity.Odd.ResidualForm
 import LocalDensityMass.MassFormula.FinitePlaceOddFormula
 
 /-! # Gan–Yu's formula -/

@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.FlagVarieties.SubspaceGraphOverlap
-import LocalDensityMass.Foundations.GroupSchemes.ProjectiveTargetGlue
 
 /-! Self-overlap and cartesian triple comparisons for the existing graph
 charts. All arrows are whole regular morphisms. No sheaf-family cover is assumed. -/

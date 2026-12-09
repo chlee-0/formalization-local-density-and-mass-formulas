@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.GroupExtensions.HochschildCohomology.HochschildComplex
 import LocalDensityMass.Foundations.GroupExtensions.HochschildCohomology.HochschildIntegral
 import LocalDensityMass.Foundations.GroupExtensions.HochschildCohomology.HochschildGroupAlgebra
 

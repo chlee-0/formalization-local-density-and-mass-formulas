@@ -19,8 +19,8 @@ theorems in `Equiv/Hilbert.lean`, not separate definitions:
 
 Mathlib v4.35.0 has no Hilbert symbol.
 -/
+import QuadFormsKB.Citation
 import Mathlib.NumberTheory.Padics.PadicNumbers
-import QuadFormsKB.Defs.QuadForm
 
 namespace QuadFormsKB
 

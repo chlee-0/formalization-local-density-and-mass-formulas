@@ -1,4 +1,4 @@
-import LocalDensityMass.LocalDensity.Dyadic.DensityResidualSplitHyperbolic
+import LocalDensityMass.Foundations.OrthogonalGroups.EvenPolarNondegeneracyBasic
 import Mathlib.FieldTheory.Finiteness
 import Mathlib.LinearAlgebra.Dual.Lemmas
 

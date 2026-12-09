@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FiniteGroups.SecondOrderParameters
+import LocalDensityMass.Foundations.GroupSchemes.SpecialParameterCompletion
 
 /-! Second-order coordinate equivalence and prescribed completed lift.
 The entire completion inverse/domain and smoothness remain open. -/

@@ -18,7 +18,7 @@ then a number field $F$, the integral model `qNS a b d` and the completions $F_v
 
 See Weil 1982, §3.7, pp. 64–65 [unverified]; Knus–Merkurjev–Rost–Tignol, §15 [unverified].
 -/
-import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqGlobal
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqLocal
 
 open Matrix Quaternion NumberField IsDedekindDomain WithZero Topology
 

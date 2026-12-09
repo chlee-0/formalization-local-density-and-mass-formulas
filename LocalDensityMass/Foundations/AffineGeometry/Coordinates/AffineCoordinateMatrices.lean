@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Residual.ResidualCoordinateCoaction
+import LocalDensityMass.Foundations.Representations.AffineFiniteCoordinateAction
 
 /-! Matrices of the same finite coordinate coaction, on every scalar algebra.
 Zero Gram imposes exactly the two inverse-matrix equations of GL. -/

@@ -1,6 +1,8 @@
-import LocalDensityMass.Foundations.HopfAlgebras.CocommutativeComoduleLine
+import LocalDensityMass.Foundations.FlatDescent.TensorFunctionalSlice
 import Mathlib.RingTheory.Coalgebra.GroupLike
 import Mathlib.LinearAlgebra.DFinsupp
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Henselian
 
 /-! Milne4.25/16.30:independent whole character eigenspaces and finite
 nonzero support. No diagonalizable-coordinate basis or eigenbasis is given. -/

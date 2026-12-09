@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.OrthogonalGroups.IntrinsicRadical
+import LocalDensityMass.Invariants.VertexParity
 
 /-! Binary calculation in lem:beta-intrinsic-radical. The Gram
 presentation is explicit. No O'Meara normal-form existence is assumed. -/

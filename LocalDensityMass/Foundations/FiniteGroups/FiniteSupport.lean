@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Residual.ResidualLattice
-import LocalDensityMass.Foundations.GroupSchemes.BaseRealization
 import Mathlib.LinearAlgebra.Matrix.Adjugate
 
 /-! Finite support of the canonical residual spaces. An integral

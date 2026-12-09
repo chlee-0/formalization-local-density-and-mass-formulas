@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.LinearAlgebra.IdentityDualMatrix
+import LocalDensityMass.Foundations.LatticeTheory.IntegralLogarithmicFrame
 import Mathlib.Algebra.DualNumber
 import Mathlib.RingTheory.Localization.Basic
 

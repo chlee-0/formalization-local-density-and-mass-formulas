@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.Unipotence.ProjectiveChartCocycleOrbit
+import LocalDensityMass.Foundations.Unipotence.ProjectiveChartCocycle
 import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-! Whole homogeneous numerators on same ratio charts.

@@ -39,7 +39,6 @@ involved are principal with totally positive generators, so we fix Shimura's.
 import Mathlib.NumberTheory.NumberField.InfinitePlace.TotallyRealComplex
 import Mathlib.RingTheory.DedekindDomain.Different
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
-import QuadFormsKB.Citation
 import Mathlib.NumberTheory.NumberField.Units.Basic
 
 open Matrix NumberField

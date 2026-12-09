@@ -15,8 +15,11 @@ real, complex), and $G^\natural$ maps into the $G^\natural(F_v)$ there.
 
 See Weil 1982, §1.3 (restriction of scalars), §3.7, pp. 64–65 [unverified pages].
 -/
-import QuadFormsKB.Tamagawa.Measure.Weil.GnatNSLocal
 import QuadFormsKB.Tamagawa.Measure.Weil.BaseChangeQuat
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatBaseChange
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatSO4
+import QuadFormsKB.Tamagawa.TernaryCovolNF
+import QuadFormsKB.Tamagawa.TernarySOMassNF
 
 open Matrix Quaternion NumberField NumberField.InfinitePlace NumberField.mixedEmbedding IsDedekindDomain Topology
   Filter

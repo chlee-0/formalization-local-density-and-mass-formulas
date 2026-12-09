@@ -1,6 +1,5 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.Ideles
 import QuadFormsKB.Tamagawa.Measure.Weil.UnitsHaar
-import QuadFormsKB.Tamagawa.Measure.Weil.LinearScaling
 
 /-!
 # The archimedean factor $\omega_\infty$ on $(\mathbb H\otimes F_\infty)^\times$

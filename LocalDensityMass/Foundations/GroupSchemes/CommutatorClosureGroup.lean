@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.FlatDescent.CommutatorClosureOperationDescent
-import LocalDensityMass.Geometry.Smoothening.ProductGroupSchemesBasic
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelBasic
 
 /-! Closed normal group structure on the same word quotient.
 All scheme-test groups are represented,including nonaffine/nonreduced tests. -/

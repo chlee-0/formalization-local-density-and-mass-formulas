@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.SubspaceGraphAtlasTriple
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.OpenAtlasCartesian
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 /-! Whole regular morphisms over a fixed base descend along open covers.
 The compatibility hypothesis is on whole Scheme tests, not on rational points. -/

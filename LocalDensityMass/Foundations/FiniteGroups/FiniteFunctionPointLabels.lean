@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FiniteGroups.TerminalFiniteFactor
 import LocalDensityMass.Foundations.FiniteGroups.FiniteFunctionPointLabelsCore
+import LocalDensityMass.Foundations.FiniteGroups.FiniteFunctionGroupActors
 
 /-! Every field-valued point of the retained finite-function group is evaluation
 at one unique group label. No algebraic closedness or point certificate. -/

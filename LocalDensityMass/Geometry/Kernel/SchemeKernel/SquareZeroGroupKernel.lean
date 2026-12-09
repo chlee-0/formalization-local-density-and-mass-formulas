@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.ResidualKernelIntegralRoot
+import LocalDensityMass.Foundations.Smoothness.AffineEtaleReduction
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 /-! Whole affine group coordinates linearize the infinitesimal unit
 kernel. Square-zero ideals killed by2 give exponent2, without receiving

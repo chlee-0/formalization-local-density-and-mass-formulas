@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.PointIsometryBasic
-import LocalDensityMass.Geometry.WallForm.WallUnaryReflection
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.IntegralReflectionPointBasic
+import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
 
 /-! Conjugation of the integral h reflection, with its whole
 normalized norm and both point matrices retained. -/

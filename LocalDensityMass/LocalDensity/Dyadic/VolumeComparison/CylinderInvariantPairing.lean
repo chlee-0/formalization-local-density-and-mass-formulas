@@ -1,6 +1,6 @@
 import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.CylinderForwardCoordinate
-import LocalDensityMass.LocalDensity.Dyadic.CoframeColumns
 import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.CylinderBasisCoefficients
+import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.GramPhysicalComparison
 
 /-! Localized invariant differential pairings on the forward array. -/
 

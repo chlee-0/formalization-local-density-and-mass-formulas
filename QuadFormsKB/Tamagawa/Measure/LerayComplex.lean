@@ -1,5 +1,6 @@
-import QuadFormsKB.Tamagawa.Measure.LerayReal
 import QuadFormsKB.Tamagawa.Measure.LerayCount
+import QuadFormsKB.Tamagawa.ArchVolume
+import QuadFormsKB.Tamagawa.Measure.LeraySlice
 import Mathlib.RingTheory.Complex
 
 /-!

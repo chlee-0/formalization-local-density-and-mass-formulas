@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticComplementExtension
+import LocalDensityMass.Foundations.OrthogonalGroups.CharacteristicTwoSymmetry
 
 /-! Finite geometric eigenbasis construction for the quadratic form.
 Reciprocal pairs are chosen outside a finite forbidden set. -/

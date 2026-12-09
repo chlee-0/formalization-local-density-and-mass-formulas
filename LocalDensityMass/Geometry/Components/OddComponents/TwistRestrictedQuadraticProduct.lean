@@ -1,7 +1,6 @@
 import LocalDensityMass.Geometry.Components.OddComponents.TwistRestrictedQuadraticTrivialization
 import LocalDensityMass.Geometry.Components.OddComponents.TwistDescendedIdentityQuotient
 import LocalDensityMass.Geometry.Components.OddComponents.TwistAction
-import LocalDensityMass.Foundations.Unipotence.AffineAdditiveTorsorScheme
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 
 /-! Identify the quadratic receiving scheme with the scalar product. -/

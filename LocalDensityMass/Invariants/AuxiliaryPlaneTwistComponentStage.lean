@@ -1,6 +1,4 @@
 import LocalDensityMass.Invariants.HyperbolicGroupTransport
-import LocalDensityMass.Geometry.Components.ComponentSchemes.IntegralComponentGeneration
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGroupFunctoriality
 
 /-! Eq2a identifies the integral point at any stage with the image of its
 terminal lift under the identity integral isometry. -/

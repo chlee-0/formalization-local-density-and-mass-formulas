@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelConjugacy
 import LocalDensityMass.Foundations.ReductiveGroups.OrbitsAndWeights.DualWeightProjection
+import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelConjugacySupport
 import TauCeti.Algebra.AlgebraicGroup.Borel.Torus
 import TauCeti.Algebra.AlgebraicGroup.Representation.ProjectiveOrbit.SolvableSubgroup
 

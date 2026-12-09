@@ -1,4 +1,6 @@
 import LocalDensityMass.Geometry.Kernel.Quotients.KernelIdentityInvariantKernel
+import LocalDensityMass.Foundations.Unipotence.FiniteFieldSchemeUnipotence
+import LocalDensityMass.Geometry.Kernel.Unipotence.IdentityKernelUnipotenceBasic
 
 /-! Reduced pi-kernel and closed group comparisons
 U⁰ -> (ker pi)_red -> J, retaining both whole triangles.

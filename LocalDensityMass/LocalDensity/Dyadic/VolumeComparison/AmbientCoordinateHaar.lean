@@ -1,5 +1,4 @@
 import LocalDensityMass.LocalDensity.Dyadic.AmbientIntegralIndex
-import LocalDensityMass.Foundations.LocalFields.SignedValuation
 
 /-! Haar transport with the signed valuation of the determinant of a field
 linear equivalence. -/

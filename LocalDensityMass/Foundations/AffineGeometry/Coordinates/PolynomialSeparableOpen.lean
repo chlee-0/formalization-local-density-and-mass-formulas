@@ -1,5 +1,7 @@
 import Mathlib.RingTheory.Polynomial.Resultant.Basic
-import LocalDensityMass.Geometry.Residual.ResidualSeparableSquare
+import Mathlib.FieldTheory.Separable
+import Mathlib.RingTheory.Henselian
+import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-! A polynomial regular function detects separability after every
 field specialization. Fixed resultant bounds tolerate derivative degree drops

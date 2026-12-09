@@ -1,7 +1,8 @@
-import LocalDensityMass.Foundations.FlagVarieties.Orbits.OrbitSliceQuotient
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ProjectiveOrbitSliceOverlap
 import LocalDensityMass.Geometry.Kernel.Quotients.QuotientBorelChartKernelPairLocalized
 import LocalDensityMass.Foundations.FlatDescent.AffineCoverMorphismDescent
+import LocalDensityMass.Foundations.FlagVarieties.Orbits.OrbitSliceDomain
+import LocalDensityMass.Geometry.Kernel.Quotients.QuotientBorelChartKernelPairOverlap
 
 /-! Categorical quotient by the same chart Borel right action.
 Arbitrary target schemes over K, without a supplied descent certificate. -/

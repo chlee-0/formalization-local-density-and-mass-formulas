@@ -1,6 +1,3 @@
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalMapBasic
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ConstructibleOrbitOpen
-import LocalDensityMass.Foundations.GroupSchemes.ReducedOrbitClosure
 import LocalDensityMass.Foundations.FlagVarieties.Families.FlagAffineSlice
 
 /-! The closed subgroup orbit in one stable affine chart is fixed. -/

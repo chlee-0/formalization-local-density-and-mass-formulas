@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.GroupCentres.FullCenterIntegralPoints
-import LocalDensityMass.Foundations.Smoothness.FiniteEtaleDecomposition
 import Mathlib.Algebra.Divisibility.Prod
 
 /-! Whole finite étale point preservation for the same full geometric-center

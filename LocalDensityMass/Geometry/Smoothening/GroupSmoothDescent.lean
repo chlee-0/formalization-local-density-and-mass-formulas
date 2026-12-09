@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.GroupFiberNeighborhood
+import LocalDensityMass.Geometry.Smoothening.CotangentFaithfulDescent
 
 /-! Faithful field extension eliminates the fibre H1; flatness
 and finite presentation then give whole-group smoothness over the base. No fibre/smoothness/H1 certificate is supplied. -/

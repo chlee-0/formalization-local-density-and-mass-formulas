@@ -1,4 +1,6 @@
 import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertOpenRestriction
+import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertExtreme
+import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertPointCover
 
 /-! Exact all-point receiver order and successor open strata in same Z. -/
 noncomputable section

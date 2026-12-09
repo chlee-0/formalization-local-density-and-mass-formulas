@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelLift
 import LocalDensityMass.Geometry.Kernel.Quotients.KernelIdentityInvariantGroup
+import LocalDensityMass.Geometry.Kernel.IdentityComponent.KernelIdentityIntersection
 
 /-! The whole scheme kernel of same invariant projection. It contains
 U⁰ and maps as a closed group into the full phi kernel.

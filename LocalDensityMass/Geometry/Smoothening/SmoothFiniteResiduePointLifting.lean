@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.LocalFields.MonicResidueEtaleLift
+import LocalDensityMass.Geometry.Smoothening.SmoothTestCenterEvaluations
 
 /-! Arbitrary finite residue extensions now have smooth-test lifts in
 constructed finite étale integral algebras. Full centre equations vanish

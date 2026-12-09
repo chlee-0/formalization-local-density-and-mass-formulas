@@ -1,7 +1,5 @@
 import LocalDensityMass.Geometry.Components.KernelComparison.ComponentExactnessSmoothnessAndCentre
 import LocalDensityMass.Geometry.Kernel.IdentityComponent.IdentityFiniteLangCore
-import LocalDensityMass.Geometry.Kernel.Quotients.QuotientWholeKernelTrivialSmoothnessAndCentre
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalMapBasic
 
 noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MonoidalCategory CartesianMonoidalCategory

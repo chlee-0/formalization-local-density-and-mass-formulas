@@ -1,7 +1,5 @@
 import LocalDensityMass.Foundations.GroupSchemes.SingularPairTransitivity
 import LocalDensityMass.Foundations.FiniteGroups.FiniteTraceNonsplitCount
-import LocalDensityMass.Foundations.FiniteGroups.FiniteTraceNonzero
-import LocalDensityMass.Lattice.HyperbolicComplementSplit
 import Mathlib.GroupTheory.GroupAction.Quotient
 
 /-! The nonsplit full-group recurrence at the polar complement.

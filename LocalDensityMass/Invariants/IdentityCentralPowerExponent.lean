@@ -1,7 +1,6 @@
 import LocalDensityMass.Invariants.AffineCenterPowerExponent
-import LocalDensityMass.Foundations.GroupSchemes.IdentityCentralPowerReduction
-import LocalDensityMass.Foundations.Unipotence.IdentityUniformNilpotence
-import LocalDensityMass.Invariants.UnitriangularPowerExponent
+import LocalDensityMass.Foundations.GroupCentres.IdentityCenterReduction
+import LocalDensityMass.Geometry.Kernel.Unipotence.IdentityKernelUnipotenceBasic
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry

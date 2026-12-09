@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.Representations.SemilinearPointAction
+import LocalDensityMass.Foundations.FiniteGroups.SemilinearPointFamiliesCore
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentClassFieldEquivalence
 
 /-! Entire recovered coordinates of residue-rational points are fixed by every
 base-field automorphism. No component detection or reducedness premise. -/

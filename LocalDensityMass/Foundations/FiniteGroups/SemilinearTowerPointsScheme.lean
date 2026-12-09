@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FiniteGroups.SemilinearTowerPoints
+import LocalDensityMass.Foundations.FiniteGroups.SemilinearTowers
 
 /-! Compatible semilinear point composites agree on the whole
 point group, with all-test tensor projections and reflection points. -/

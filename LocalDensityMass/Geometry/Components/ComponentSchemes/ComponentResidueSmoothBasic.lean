@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentResidueRingBasic
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothness
 
 /-! Complete residue tensor carrier and its scalar action. -/
 noncomputable section

@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.GroupSchemes.LiteralStructures
+import LocalDensityMass.Geometry.Residual.ResidualQuadraticTargetCoordinates
+import LocalDensityMass.Geometry.Residual.UnramifiedResidualQuotient
 
 /-! Typed access to the same whole quadratic symmetry point.
 This does not construct a different symmetry or certify a field-family application. -/

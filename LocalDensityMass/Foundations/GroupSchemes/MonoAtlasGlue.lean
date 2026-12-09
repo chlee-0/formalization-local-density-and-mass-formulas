@@ -1,4 +1,6 @@
 import LocalDensityMass.Foundations.FlagVarieties.SubspaceGraphIncidence
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.OpenAtlasCartesian
+import LocalDensityMass.Foundations.GroupSchemes.OrbitAtlasRelation
 
 /-! Gluing of a family of whole Monos with open pair projections. -/
 noncomputable section

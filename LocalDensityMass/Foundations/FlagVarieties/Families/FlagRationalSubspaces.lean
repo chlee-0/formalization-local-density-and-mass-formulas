@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FlagVarieties.Families.FlagStabilizerConnected
+import LocalDensityMass.Foundations.FlagVarieties.Families.FlagFamily
 
 /-! Vector subspaces extracted from the same rational flag families.
 The whole source diagrams determine ranks and ordered incidence.

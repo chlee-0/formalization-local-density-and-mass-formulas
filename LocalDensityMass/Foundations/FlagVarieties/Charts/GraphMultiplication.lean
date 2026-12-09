@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.GraphTransformMultiplication
 import LocalDensityMass.Foundations.FlagVarieties.Charts.GraphInverse
-import LocalDensityMass.Foundations.GroupSchemes.ProjectiveConeCoherence
 
 /-! Multiplication compatibility of same whole regular graph maps.
 The inverse Boolean direction reverses the group product. -/

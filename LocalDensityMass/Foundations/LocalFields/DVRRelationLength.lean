@@ -1,4 +1,6 @@
-import LocalDensityMass.Foundations.CotangentTheory.AdaptedRelationSandwich
+import LocalDensityMass.Foundations.CotangentTheory.AdaptedGlobalDifferentialMaps
+import LocalDensityMass.Foundations.CotangentTheory.AdaptedRelationSaturation
+import LocalDensityMass.Geometry.Smoothening.AdaptedCotangentQuotients
 
 /-! Quotient torsion and the pi-power relation sandwich over a DVR.
 No finite relation ideal or differential span is assumed saturated. -/

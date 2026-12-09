@@ -45,8 +45,6 @@ The local type sum uses the representative $\mathfrak o_\mathfrak p^{n+1}$ for i
 through the global weights (`LocalOrbitalGlobal.lean`), where it is proved.
 -/
 import QuadFormsKB.Tamagawa.MassInduction
-import QuadFormsKB.Tamagawa.Reflection
-import QuadFormsKB.LocalDensity.FormDensitySelf
 
 open Matrix
 

@@ -1,5 +1,4 @@
 import LocalDensityMass.LocalDensity.Odd.GramTransverseGlobalLawValue
-import LocalDensityMass.LocalDensity.Odd.GramDensityNormalization
 
 /-! The mass of the integral Gram tube and the density of the Gram-error law.
 

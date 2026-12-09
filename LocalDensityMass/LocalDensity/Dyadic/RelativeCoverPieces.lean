@@ -1,6 +1,6 @@
-import LocalDensityMass.LocalDensity.Dyadic.RelativeCoverSlice
-import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.GramTubeVolumeComparison
-import LocalDensityMass.LocalDensity.Basic.NonarchimedeanClosedBall
+import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.DyadicGramTubeIntegral
+import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.DyadicGramTubeRelativeMeasure
+import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.RelativeMixedChart
 
 /-! Partition the integral isometries into finitely many disjoint balls
 within the prescribed positive local chart radii. These balls give the

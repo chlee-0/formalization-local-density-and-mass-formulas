@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.Representations.ProjectiveSaturatedOrbitAction
+import LocalDensityMass.Foundations.GroupSchemes.ProjectiveSaturatedTranslations
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.ProjectiveChartKernelPair
 
 /-! The same saturated orbit kernel pair, using the old whole graph stabilizer.
 The target need not be affine or a group. No quotient certificate is supplied. -/

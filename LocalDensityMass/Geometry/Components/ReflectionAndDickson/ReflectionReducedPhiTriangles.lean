@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionNamedOtherCoordinateEquality
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionUniversalUnitTriangle
 
 /-! Product projections and full target inclusions on the
 same reduced reflection parameter fibre. -/

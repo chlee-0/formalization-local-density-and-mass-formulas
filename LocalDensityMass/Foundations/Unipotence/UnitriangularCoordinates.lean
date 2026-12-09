@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.Unipotence.UnitriangularPoints
 import LocalDensityMass.Foundations.Unipotence.UnitriangularGLObject
+import LocalDensityMass.Foundations.Smoothness.AffineEtaleReduction
 
 /-! Finite equations define the upper-unitriangular closed GL subscheme.
 Its quotient represents both inverse arrays on every receiving algebra. -/

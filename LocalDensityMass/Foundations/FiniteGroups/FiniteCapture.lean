@@ -1,7 +1,8 @@
 import LocalDensityMass.Foundations.AffineGeometry.Points.IntegralCapturePoint
-import LocalDensityMass.LocalDensity.Dyadic.DensityNaiveCongruence
+import LocalDensityMass.LocalDensity.Dyadic.Density
 import Mathlib.Order.KonigLemma
 import Mathlib.RingTheory.AdicCompletion.Basic
+import Mathlib.Algebra.Order.Ring.Star
 
 /-! Finite-level capture by integral formal units. No transition surjectivity. -/
 noncomputable section

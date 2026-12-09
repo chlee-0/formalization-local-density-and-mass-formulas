@@ -1,5 +1,7 @@
 import LocalDensityMass.Foundations.FlagVarieties.SchemeFlagStabilizer
 import LocalDensityMass.Foundations.GroupSchemes.OrbitAtlasRelation
+import LocalDensityMass.Foundations.Representations.RepresentationRestriction
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelLift
 
 /-! Group structure on the entire existing flag coefficient scheme.
 Affine tests retain both operators on whole scalar subspace images; unique

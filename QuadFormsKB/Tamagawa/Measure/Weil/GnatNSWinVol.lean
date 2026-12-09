@@ -12,7 +12,6 @@
 See Weil 1982, §2.2 [unverified page].
 -/
 import QuadFormsKB.Tamagawa.Measure.Weil.GnatNSWinConst
-import QuadFormsKB.Tamagawa.Measure.Weil.GnatNSWinCover
 
 open MeasureTheory Set Function Topology NumberField IsDedekindDomain WithZero
 open scoped ENNReal NNReal Pointwise

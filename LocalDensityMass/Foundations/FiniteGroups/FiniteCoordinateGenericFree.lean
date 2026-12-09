@@ -1,4 +1,6 @@
-import LocalDensityMass.Geometry.Residual.ResidualUniformDenominator
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Localization.Free
 
 /-! Basis spreading for finite coordinate slices of the same algebra.
 Algebra finite type is not confused with module finiteness of the whole algebra. -/

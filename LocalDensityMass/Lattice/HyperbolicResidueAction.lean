@@ -1,5 +1,3 @@
-import LocalDensityMass.Foundations.CotangentTheory.AffineInvariantDifferential
-import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticDomainMapBasic
 import LocalDensityMass.Lattice.HyperbolicResidueExtension
 
 /-! Scalar transport of the target quotient action in Lemma

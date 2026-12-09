@@ -1,6 +1,7 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.GroupComponentFibreTorsor
 import LocalDensityMass.Geometry.Components.ComponentSchemes.UComponentProjectionCore
 import LocalDensityMass.Foundations.FlatDescent.AffineGroupFlatNeighborhood
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupKernelPair
 
 /-! Before applying Lang's theorem, the component fibre is exhibited as an
 fppf right U-circ torsor, with both whole inverse comparison maps. No rational

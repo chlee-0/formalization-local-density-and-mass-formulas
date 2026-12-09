@@ -1,7 +1,6 @@
-import LocalDensityMass.LocalDensity.Dyadic.RelativeFormDetIndices
 import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.CylinderScalarWeight
-import LocalDensityMass.LocalDensity.Dyadic.RelativeCoverSlice
-import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.CylinderCoframe
+import LocalDensityMass.LocalDensity.Dyadic.RelativeFormBasis
+import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.DyadicGramTubeRelativeMeasure
 
 noncomputable section
 

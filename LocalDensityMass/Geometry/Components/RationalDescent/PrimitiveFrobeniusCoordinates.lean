@@ -1,5 +1,6 @@
-import LocalDensityMass.Geometry.Smoothening.AffineHopf
 import LocalDensityMass.Foundations.GroupSchemes.AugmentedConnectedTranscendence
+import Mathlib.RingTheory.Bialgebra.Primitive
+import Mathlib.RingTheory.HopfAlgebra.Basic
 
 /-! Primitive submodule, semilinear squaring and entire finite
 Frobenius-polynomial relations. No Ore module or classification is assumed. -/

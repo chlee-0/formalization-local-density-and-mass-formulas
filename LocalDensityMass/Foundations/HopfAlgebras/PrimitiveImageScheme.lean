@@ -1,9 +1,8 @@
 import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveImageAlgebra
 import LocalDensityMass.Geometry.Smoothening.InjectiveSmoothTargetGroupFlat
 import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveGaCoordinateInjection
-import Mathlib.RingTheory.Algebraic.Basic
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelBasic
-import LocalDensityMass.Foundations.Unipotence.FiniteAdditiveSubgroupCoordinates
+import Mathlib.RingTheory.Algebraic.Basic
 
 /-! Primitive image maps and whole scheme-theoretic kernel comparison.
 No faithfully flat image or reduced intersection certificate is assumed here. -/

@@ -1,8 +1,4 @@
 import LocalDensityMass.Foundations.FiniteGroups.FiniteLengthCard
-import LocalDensityMass.Foundations.GroupSchemes.SquareApproximation
-import LocalDensityMass.Invariants.CanonicalInvariants
-import LocalDensityMass.Lattice.LatticeIdeals
-import LocalDensityMass.Foundations.FlatDescent.ResidueScalars
 import Mathlib.GroupTheory.Index
 
 /-! Explicit intrinsic norm index by counting the norm image of the

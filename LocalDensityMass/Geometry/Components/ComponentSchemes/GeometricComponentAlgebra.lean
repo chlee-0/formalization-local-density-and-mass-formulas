@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.FiniteComponentIdempotents
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGroup
 
 /-! Split geometric component algebra and quotient coordinates.
 The index is same old component classes of the geometric fibre.

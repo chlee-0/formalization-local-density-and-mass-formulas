@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGroupProductGeometry
 import LocalDensityMass.Foundations.Smoothness.EtaleReductionMaps
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGroupReductionBasic
 
 /-! Etale extension across reduction preserves the whole categorical
 group law. Multiplication is reflected on the universal product test. -/

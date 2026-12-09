@@ -1,4 +1,6 @@
-import QuadFormsKB.Tamagawa.Measure.Weil.SL2Finite
+import QuadFormsKB.Analysis.NFEulerProduct
+import QuadFormsKB.Tamagawa.Measure.Weil.SL2Section
+import QuadFormsKB.Weil.SL2Cells
 
 /-!
 # Strong approximation for $\mathrm{SL}_2$ over a number field

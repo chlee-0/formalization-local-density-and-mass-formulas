@@ -1,4 +1,5 @@
-import LocalDensityMass.LocalDensity.Odd.WeightedGramScalarFibres
+import LocalDensityMass.LocalDensity.Basic.CountingSupport
+import LocalDensityMass.LocalDensity.Odd.WeightedGramCongruenceDefects
 
 /-! Every ordinary solution on the grouped Gram lifts to the
 weighted determinant open above the attained scales. -/

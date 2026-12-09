@@ -2,7 +2,6 @@ import LocalDensityMass.MassFormula.MassGanYu
 import LocalDensityMass.MassFormula.PseudoBasis
 import LocalDensityMass.MassFormula.LatticeDensityInvariance
 import LocalDensityMass.MassFormula.LatticeDensityConvergence
-import LocalDensityMass.MassFormula.LocalForm
 
 noncomputable section
 

@@ -1,6 +1,6 @@
 import LocalDensityMass.Foundations.HopfAlgebras.AffineFiniteCoalgebraCore
 import LocalDensityMass.Foundations.HopfAlgebras.AffineGroupAntipode
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.RightInvariantAffineGroupFactor
+import LocalDensityMass.Foundations.FlatDescent.TensorSubalgebraIntersection
 
 /-! Finitely generated Hopf pieces in any affine group algebra.
 The finite list, antipode restriction and whole coproduct preimages are constructed

@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.FrobeniusDescent
+import LocalDensityMass.Foundations.GroupCentres.EtaleCenterDescent
 
 /-! Effective descent of the same geometric full-family ideal to its contraction
 in the residue fiber. No comparison with the residue-valued evaluation

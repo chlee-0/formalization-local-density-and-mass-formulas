@@ -1,7 +1,5 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticGroupMorphismBasic
 import LocalDensityMass.Foundations.OrthogonalGroups.ReducedQuadraticGroup
-import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticPointHom
-import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticOrthogonalAffinePoints
 
 /-! The same full and reduced residual quadratic maps have
 whole coordinate and categorical group diagrams. -/

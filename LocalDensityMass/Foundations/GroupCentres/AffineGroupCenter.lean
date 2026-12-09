@@ -1,5 +1,6 @@
-import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateIdentity
 import LocalDensityMass.Foundations.FlatDescent.TensorFunctionalSlice
+import LocalDensityMass.Foundations.Smoothness.AffineEtaleReduction
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 /-! Literal whole commutator equations for the E20.5 group-centre step.
 ALL right-factor linear slices are used;field points do not detect these

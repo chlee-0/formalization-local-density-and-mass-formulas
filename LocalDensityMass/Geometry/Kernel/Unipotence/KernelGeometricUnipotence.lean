@@ -1,7 +1,4 @@
 import LocalDensityMass.Geometry.Kernel.Unipotence.KernelOddPrimeExclusion
-import LocalDensityMass.Foundations.Representations.CharacteristicTwoUnipotence
-import LocalDensityMass.Foundations.FlatDescent.FiniteFieldReducedTensorBasic
-import LocalDensityMass.Foundations.Unipotence.SchemeLinearUnipotence
 import LocalDensityMass.Manuscript.Section05.ResidualProductMap
 import TauCeti.LinearAlgebra.Eigenspace.JointEigenvector.Kolchin
 

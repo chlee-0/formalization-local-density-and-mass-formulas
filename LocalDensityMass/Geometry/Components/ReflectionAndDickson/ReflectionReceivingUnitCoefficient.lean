@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionUnitNorm
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.TensorReflection
 
 /-! The inverse norm coefficient of the same receiving tensor point. -/
 noncomputable section

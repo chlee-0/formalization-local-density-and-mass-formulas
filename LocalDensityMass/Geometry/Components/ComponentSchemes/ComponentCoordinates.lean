@@ -1,4 +1,7 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentSplitCoordinates
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentFieldBaseChange
+import LocalDensityMass.Geometry.Components.RationalDescent.LinearAlgebraComponentClassFieldEquivalence
+import LocalDensityMass.Geometry.Components.RationalDescent.SplitComponentFieldCoordinates
 
 /-! Same arbitrary-field Π coordinates are recovered as the geometric component evaluation. Source constructs the complete ring equivalences,
 full comparison square and every base-field point coefficient internally. -/

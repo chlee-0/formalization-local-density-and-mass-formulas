@@ -1,5 +1,5 @@
 import LocalDensityMass.Geometry.WallForm.LinearAlgebraWallBlock
-import LocalDensityMass.Foundations.GroupSchemes.RationalPiCounts
+import LocalDensityMass.Foundations.OrthogonalGroups.IsometryAlgebraMapBasic
 
 /-! Source lem3b integral E/Z/Y extraction through the same naive and smoothening models. Every inverse/scalar/whole coordinate retained.
 Block choice and rank decrease are separate obligations. -/

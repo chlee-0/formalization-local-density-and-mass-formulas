@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Families.FlagCommutativeContainment
 import LocalDensityMass.Geometry.Kernel.Quotients.QuotientBorelFlagJointKernel
+import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertPrefix
 
 /-! The diagonal character coordinate image. The range algebra and
 whole unit fibre precede any image group, smoothness or split-section claim. -/

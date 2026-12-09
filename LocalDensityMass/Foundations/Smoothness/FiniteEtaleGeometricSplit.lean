@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Components.ComponentSchemes.SplitComponentUniversal
+import LocalDensityMass.Geometry.Smoothening.SmoothFieldReduced
 
 /-! Splitting of finite reduced algebras over algebraically closed fields,
 and of finite-etale scalar extensions, including empty residue products. -/

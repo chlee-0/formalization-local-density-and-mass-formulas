@@ -1,4 +1,7 @@
-import LocalDensityMass.Foundations.Representations.FiniteSubgroupStabilizer
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateCompositionBasic
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalMapBasic
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
+import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 
 /-! Whole coordinate quotients of closed affine subgroups and unique
 all-scheme lifts, before any quotient-group or reducedness assertion. -/

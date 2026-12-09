@@ -1,4 +1,8 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.OrthogonalRadicalGroup
+import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticOrthogonalAffinePoints
+import LocalDensityMass.Foundations.OrthogonalGroups.ReducedQuadraticGroup
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.GeometricPolarKernel
+import LocalDensityMass.Geometry.Residual.ResidualRadicalVector
 
 /-! Same full and reduced H_i field points act faithfully on their nondegenerate polar radical quotients. No geometric kernel/group hypothesis. -/
 noncomputable section

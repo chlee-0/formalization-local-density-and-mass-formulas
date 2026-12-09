@@ -1,8 +1,5 @@
 import LocalDensityMass.Foundations.FlagVarieties.Orbits.OrbitOverlapTransition
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ProjectiveOrbitSliceGlue
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ProjectiveOrbitSliceOverlap
-import LocalDensityMass.Geometry.Kernel.Quotients.QuotientBorelChartKernelPairLocalized
-import LocalDensityMass.Foundations.FlatDescent.AffineCoverMorphismDescent
 
 noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MonoidalCategory CartesianMonoidalCategory Topology

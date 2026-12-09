@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.GroupSchemes.UnitDerivative
-import LocalDensityMass.Foundations.FlatDescent.UnitScalarNaturality
 import Mathlib.Tactic.NoncommRing
 import Mathlib.RingTheory.MvPolynomial.Basic
 

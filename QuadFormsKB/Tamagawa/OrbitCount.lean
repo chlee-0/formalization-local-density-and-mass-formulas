@@ -30,6 +30,8 @@ $q^{kn}$. This file proves the three properties of $\nu$ that Weil's orbit-measu
 Indices are 0-based.
 -/
 import QuadFormsKB.Tamagawa.OrbitOpenness
+import QuadFormsKB.Tamagawa.LocalOrbital
+import QuadFormsKB.Tamagawa.OrbitHensel
 
 open Matrix
 

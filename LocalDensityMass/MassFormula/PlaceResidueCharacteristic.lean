@@ -1,5 +1,4 @@
 import QuadFormsKB.Analysis.TraceLocalGlobal
-import QuadFormsKB.Literature.HasseNorm.SquareClasses
 
 noncomputable section
 

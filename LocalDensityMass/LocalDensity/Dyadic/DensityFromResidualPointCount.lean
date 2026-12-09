@@ -1,6 +1,5 @@
 import LocalDensityMass.SourceDensityChoResiduePoints
 import LocalDensityMass.Foundations.GroupCentres.SpecialFibreRationalCountSmoothnessAndCentre
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.ResidualKernelNumericDimensionSmoothness
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry

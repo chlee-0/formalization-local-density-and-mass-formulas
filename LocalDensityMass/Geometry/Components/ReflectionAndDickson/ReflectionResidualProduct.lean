@@ -1,6 +1,5 @@
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionResidueFamily
 import LocalDensityMass.Geometry.Residual.ResidualProduct
-import LocalDensityMass.Geometry.Smoothening.ResidueQuadraticSmoothLiftBasic
 
 /-! The phi projections of the same retained reflection family.
 The full quotient action is retained on arbitrary receiving algebras.

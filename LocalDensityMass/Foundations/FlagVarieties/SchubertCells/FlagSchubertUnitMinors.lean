@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertExtreme
+import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertCell
+import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertOrder
 
 /-! Unit survivor minors and exact field ranks on the cell maps.
 No cell cover, successive-cell identification or invariant slice is asserted. -/

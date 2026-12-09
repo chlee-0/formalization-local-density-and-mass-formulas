@@ -1,4 +1,5 @@
 import LocalDensityMass.Lattice.HyperbolicComplementSplit
+import LocalDensityMass.Lattice.IsSplitHyperbolicIsometry
 import TauCeti.LinearAlgebra.QuadraticForm.Prod
 
 /-! Transport of two given singular normalized pairs by the full quadratic group. Both plane and complement maps preserve the entire Q.

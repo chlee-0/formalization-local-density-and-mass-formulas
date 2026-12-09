@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.EvenIntrinsicRadical
+import LocalDensityMass.Geometry.Residual.ConstituentResidual
 
 /-! The vertex/determinant-edge criterion on canonical residual
 spaces. The determinant is that of a Jordan block with h;

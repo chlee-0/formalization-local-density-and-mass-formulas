@@ -1,4 +1,6 @@
-import LocalDensityMass.Foundations.FiniteGroups.FiniteFixedSpaceCompactness
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalIsoBasic
+import LocalDensityMass.Foundations.FiniteGroups.AffineGlobalFiniteType
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 /-! ONE finite-dimensional coefficient field carries a finite family
 of affine points, with every coordinate value retained. -/

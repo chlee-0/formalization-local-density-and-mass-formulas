@@ -1,4 +1,6 @@
-import LocalDensityMass.Foundations.FlagVarieties.Charts.GraphIncidenceGlue
+import LocalDensityMass.Foundations.FlatDescent.GraphChartMorphismDescent
+import LocalDensityMass.Foundations.GroupSchemes.OrbitAtlasRelation
+import LocalDensityMass.Foundations.Unipotence.WittTwoAdditiveSubgroup
 
 /-! Whole factorization through closed incidence on two independent test covers. -/
 noncomputable section

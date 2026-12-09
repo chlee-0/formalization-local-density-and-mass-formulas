@@ -1,4 +1,6 @@
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.QuotientPowerDominance
+import LocalDensityMass.Foundations.FlatDescent.GroupFlatFromOpen
+import LocalDensityMass.Foundations.GroupSchemes.PowerMapDominance
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.FiniteFunctionGroupReflectionCore
 
 /-! Separable annihilators give odd-order roots in the same group.
 Dense ordinary opens connect these point equations to the square morphism.

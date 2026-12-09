@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.WallForm.LinearAlgebraWallForm
+import LocalDensityMass.Geometry.WallForm.WallBlock
 
 /-! Wall forms on every scalar h-isometry, integral image
 lattices and the same fraction field. -/

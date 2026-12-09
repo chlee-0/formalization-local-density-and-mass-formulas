@@ -1,4 +1,7 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.FieldComponentQuotient
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalIsoBasic
+import LocalDensityMass.Foundations.FiniteGroups.FiniteSchemeGlobalCoordinates
+import LocalDensityMass.Foundations.FiniteGroups.FiniteSchemeGlobalFinite
 
 /-! Same component quotient after every field extension has unique
 factors to arbitrary finite-etale group SCHEMES. Finite affineness,

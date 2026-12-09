@@ -22,8 +22,9 @@ The constant $c$ cancels. This is $P\cong\mathrm{SL}_1(\mathbb A)\rtimes PD^\tim
 
 See Weil 1982, §2.4, Thm 2.4.4; §3.7, p. 65 [unverified page].
 -/
-import QuadFormsKB.Tamagawa.Measure.Weil.QuatNrdFibration
-import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqGlobal
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatSquare
+import QuadFormsKB.Tamagawa.TernaryCovolNF
+import QuadFormsKB.Tamagawa.TernarySOMassNF
 
 open MeasureTheory Measure Set Function Topology NumberField
 open scoped ENNReal NNReal Quaternion

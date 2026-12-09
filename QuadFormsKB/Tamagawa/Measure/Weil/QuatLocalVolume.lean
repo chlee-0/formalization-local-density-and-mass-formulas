@@ -1,5 +1,4 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.QuatFinite
-import QuadFormsKB.Literature.HasseNorm.SquareClasses
 import QuadFormsKB.LocalDensity.DVRTable2
 
 /-!

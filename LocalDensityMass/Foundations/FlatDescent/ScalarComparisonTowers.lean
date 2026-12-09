@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.AffineGeometry.Coordinates.FunctionTowerCoordinates
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentSplitCoordinates
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentFieldTowerCoordinates
 
 /-! Complete right scalar recoveries and coordinate maps commute with
 field towers. Tensor identities retain every source coefficient. -/

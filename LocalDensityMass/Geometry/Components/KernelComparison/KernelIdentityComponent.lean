@@ -1,9 +1,7 @@
 import LocalDensityMass.Geometry.Kernel.IdentityComponent.IdentityKernelGroupCore
-import LocalDensityMass.Geometry.Components.ComponentSchemes.UComponentProjectionCore
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.KernelIdentitySmooth
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.KernelIdentityCore
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ConnectedOpenSubgroup
-import LocalDensityMass.Geometry.Components.KernelComparison.KernelComponentUniversal
+import LocalDensityMass.Geometry.Components.KernelComparison.KernelComponentCoordinates
+import LocalDensityMass.Geometry.Components.KernelComparison.KernelComponentHopf
 
 /-! Open identity-component GROUPS of U/full kernel.
 Their coordinate kernels and geometric fibres are constructed. -/

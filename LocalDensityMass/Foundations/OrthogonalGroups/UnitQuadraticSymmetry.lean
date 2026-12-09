@@ -1,5 +1,4 @@
-import LocalDensityMass.Geometry.Residual.EvenResidualNormalUnipotence
-import LocalDensityMass.Foundations.OrthogonalGroups.UnitQuadraticSymmetryBasic
+import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticSymmetryCorrections
 
 /-! Quadratic symmetries at unit norms over arbitrary characteristic-
 two algebras. Both inverse actions and the whole quadratic polynomial are

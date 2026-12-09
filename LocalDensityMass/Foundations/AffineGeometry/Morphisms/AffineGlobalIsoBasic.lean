@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.Smoothness.AffineEtaleReduction
-import LocalDensityMass.Foundations.FiniteGroups.AffineGlobalFiniteType
 
 /-! Whole Gamma-Spec isomorphism over its base. -/
 noncomputable section

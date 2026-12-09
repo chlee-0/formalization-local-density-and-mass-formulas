@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.OrthogonalGroups.SymmetryScalarNaturality
+import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticScalarExtension
+import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 
 /-! Every whole geometric tensor vector descends through one finite
 intermediate field, using its finite basis coefficients. -/

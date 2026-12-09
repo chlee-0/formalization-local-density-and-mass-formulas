@@ -1,5 +1,4 @@
 import QuadFormsKB.LocalDensity.NFBridge
-import QuadFormsKB.LocalDensity.FormDensitySelf
 import LocalDensityMass.MassFormula.LocalFactor
 
 /-! Compare the local form in Hanke's basis-product formula with the

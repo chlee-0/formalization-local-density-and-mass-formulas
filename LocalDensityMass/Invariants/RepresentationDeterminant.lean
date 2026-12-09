@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.Representations.RepresentationFieldAction
+import LocalDensityMass.Foundations.Representations.RepresentationRestriction
 import Mathlib.LinearAlgebra.Determinant
 import Mathlib.GroupTheory.Abelianization.Defs
 

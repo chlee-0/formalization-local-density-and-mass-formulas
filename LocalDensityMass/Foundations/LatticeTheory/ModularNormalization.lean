@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.LatticeTheory.StrictNormImage
+import LocalDensityMass.Geometry.Residual.ResidualImage
 
 /-! Normalize a modular block by its scale, retaining integral Gram,
 h and the canonical quadratic quotient. No classification is used. -/

@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.Representations.SolvableRepresentationLine
-import LocalDensityMass.Foundations.Representations.ProjectiveLineCharacter
+import LocalDensityMass.Foundations.Representations.RepresentationOrbit
 
 /-! The Lie--Kolchin flag through a prescribed invariant line, as required in
 Milne 17.9. These are base-field subspaces and whole coactions;

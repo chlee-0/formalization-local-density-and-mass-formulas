@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Components.OddComponents.TwistDescendedQuotientLeftCoaction
-import LocalDensityMass.Foundations.HopfAlgebras.AffineGroupCoalgebra
 import Mathlib.RingTheory.Flat.Equalizer
 
 /-! Coassociativity on the complement quotient. -/

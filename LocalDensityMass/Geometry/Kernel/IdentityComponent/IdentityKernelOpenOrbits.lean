@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.Smoothness.OrbitEtale
+import LocalDensityMass.Foundations.Smoothness.OrbitEtaleCore
+import LocalDensityMass.Geometry.Kernel.IdentityComponent.IdentityKernelLangCotangent
 
 /-! Terminal kernel orbits and Lang are smooth/open scheme maps.
 Whole infinitesimal corrections construct their etale coordinate algebras;

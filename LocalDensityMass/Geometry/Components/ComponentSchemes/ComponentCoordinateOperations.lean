@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentMultiplication
+import Mathlib.Algebra.Algebra.Pi
+import Mathlib.RingTheory.TensorProduct.Maps
 
 /-! Tensor coordinate equations for operations on component algebras. -/
 noncomputable section

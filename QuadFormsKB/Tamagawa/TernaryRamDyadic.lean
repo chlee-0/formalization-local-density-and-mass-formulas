@@ -4,6 +4,7 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jonathan Hanke
 -/
 import QuadFormsKB.Tamagawa.TernaryBadDVR
+import QuadFormsKB.Tamagawa.OrbitOpenness
 import Mathlib.FieldTheory.ChevalleyWarning
 import Mathlib.Analysis.CStarAlgebra.CStarMatrix
 

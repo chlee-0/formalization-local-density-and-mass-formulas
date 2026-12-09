@@ -1,6 +1,5 @@
 import LocalDensityMass.Geometry.Residual.ResidualProductGeometricSmooth
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ConnectedOpenGroupImageCore
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalMapBasic
 import Mathlib.Topology.Connected.Clopen
 
 /-! Same geometric phi image and its connected components.

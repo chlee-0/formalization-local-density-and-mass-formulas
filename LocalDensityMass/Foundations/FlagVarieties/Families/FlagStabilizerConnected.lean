@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.FlagVarieties.Orbits.FlagOrbitBoundaryComparison
-import LocalDensityMass.Foundations.GroupSchemes.ReducedIdentityFactor
 
 /-! The reduced identity component of each whole flag stabilizer.
 Geometry and dimension are unconditional. Candidate status retains a solvable-series premise. No dimension maximum follows from IsMaximal. -/

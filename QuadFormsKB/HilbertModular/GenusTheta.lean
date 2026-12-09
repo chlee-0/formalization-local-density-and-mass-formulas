@@ -32,7 +32,6 @@ Over $\mathbb{Q}$: `Siegel.thetaGen`, `Siegel.thetaGenCusp` (`Siegel/ThetaCuspid
 See Siegel, *Über die analytische Theorie der quadratischen Formen*, Ann. of Math. 36 (1935) [unverified]; Shimura (1973),
 §2 [unverified]; O'Meara (1963), §82C, p. 222 (class), §102A, p. 297 (genus); O'Meara does not treat the mass.
 -/
-import QuadFormsKB.HilbertModular.ThetaGenusInv
 import QuadFormsKB.HilbertModular.ThetaPosDef
 import QuadFormsKB.Lattices.FreeBridge
 

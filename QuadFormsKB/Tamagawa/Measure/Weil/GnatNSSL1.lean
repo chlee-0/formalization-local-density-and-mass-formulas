@@ -15,7 +15,7 @@ $H_S = \{x : x_w\in\Lambda_w^\times\ (w\notin S),\ x_w\in\Lambda^{(m_w)}_w\ (w\i
 
 See Weil 1982, §2.4, Thm 2.4.4; §3.7 [unverified page].
 -/
-import QuadFormsKB.Tamagawa.Measure.Weil.GnatNSHaar
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqCombine
 
 open Matrix NumberField NumberField.InfinitePlace IsDedekindDomain WithZero MeasureTheory Set Filter Function
 open scoped ENNReal Quaternion

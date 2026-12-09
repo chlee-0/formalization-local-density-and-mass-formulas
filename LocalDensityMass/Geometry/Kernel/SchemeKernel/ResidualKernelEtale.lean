@@ -1,5 +1,7 @@
 import LocalDensityMass.Foundations.FiniteGroups.FiniteSchemeGlobalCoordinates
 import LocalDensityMass.Foundations.Smoothness.EtaleReductionGroupMaps
+import LocalDensityMass.Foundations.FiniteGroups.FiniteSchemeGlobalFinite
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.ResidualReducedKernelGroup
 
 /-! Finite-etale target maps of same full phi kernel and U are equivalent. Target finiteness/etaleness are geometric conditions;
 no extension, component quotient, group-compatibility or exactness certificate. -/

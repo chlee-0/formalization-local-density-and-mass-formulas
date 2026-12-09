@@ -3,7 +3,6 @@ Copyright (c) 2026 Jonathan Hanke. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jonathan Hanke
 -/
-import QuadFormsKB.Lattices.Genus
 import QuadFormsKB.Lattices.Steinitz
 
 /-! Local free models of an integral lattice over a number field. -/

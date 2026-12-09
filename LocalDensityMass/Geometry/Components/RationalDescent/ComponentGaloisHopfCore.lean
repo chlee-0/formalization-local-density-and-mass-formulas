@@ -1,4 +1,6 @@
-import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisDomainCore
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentUnitInverse
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisRecoveryCore
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentProductScalarRecovery
 
 /-! Base-field Hopf operations on same component invariants.
 All preimages and entire algebra equations are constructed, not supplied. -/

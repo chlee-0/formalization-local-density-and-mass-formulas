@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisRecoveryCore
+import LocalDensityMass.Foundations.FlatDescent.LeftTensorGroupIso
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisActionCore
 
 /-! Geometric coordinate naturality and base-field source descent.
 The finite-etale invariant candidates are retained. No quotient witness is supplied. -/

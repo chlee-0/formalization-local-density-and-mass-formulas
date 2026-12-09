@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.ProjectiveChartKernelPairOverlap
-import LocalDensityMass.Foundations.GroupSchemes.ProjectiveTargetGlue
 
 /-! The whole map into the glued orbit slices. -/
 noncomputable section

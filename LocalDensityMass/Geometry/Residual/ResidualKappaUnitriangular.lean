@@ -1,6 +1,8 @@
 import LocalDensityMass.Foundations.FlatDescent.SelfTensorGroup
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.KernelCoordinateFlags
 import LocalDensityMass.Foundations.Unipotence.UnitriangularEmbeddingCriterionBasic
+import LocalDensityMass.Foundations.HopfAlgebras.CoactionTriangularMatrices
+import LocalDensityMass.Foundations.Unipotence.GeometricUnitriangularGroupFactor
 
 /-! Residue field coaction flag/basis gives a CLOSED group
 embedding of same U into the represented unitriangular group. -/

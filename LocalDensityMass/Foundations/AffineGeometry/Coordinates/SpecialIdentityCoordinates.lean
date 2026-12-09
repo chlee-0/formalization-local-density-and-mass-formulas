@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.CommutativeAlgebra.AugmentationIdealGeneration
+import LocalDensityMass.Foundations.GroupSchemes.SpecialIdentityCompletion
 
 /-! Centered complementary coordinates generate the same special
 augmentation ideal. No domain, completion coordinate model or smoothness

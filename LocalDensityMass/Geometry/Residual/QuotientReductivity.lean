@@ -1,4 +1,6 @@
 import LocalDensityMass.Foundations.FiniteGroups.FiniteConnectedGroupUnit
+import LocalDensityMass.Geometry.Residual.GeometricReductivity
+import LocalDensityMass.Geometry.Residual.ResidualIdentityFiniteness
 
 /-! Same Q is geometrically reductive. Closure-only normal
 unipotent tests map trivially to H0, lift into the whole finite q-kernel, and

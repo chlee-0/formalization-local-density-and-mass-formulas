@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.GroupCentres.PermissibleCenterRelations
+import LocalDensityMass.Geometry.Smoothening.CotangentFaithfulDescent
 
 /-! Finite polynomial presentations of the smooth residue centers.
 Smoothness supplies a conormal retraction and a section of the first-order

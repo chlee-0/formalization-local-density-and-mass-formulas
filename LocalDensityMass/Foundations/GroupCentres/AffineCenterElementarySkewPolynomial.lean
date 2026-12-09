@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveSkewPolynomialEquiv
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryPrimitiveSkewFree
-import LocalDensityMass.Foundations.Unipotence.FiniteAdditiveProductCoordinates
 
 /-! Same constructed source chooses its finite skew basis and constructs
 polynomial coordinates and a group iso to the finite Ga product. -/

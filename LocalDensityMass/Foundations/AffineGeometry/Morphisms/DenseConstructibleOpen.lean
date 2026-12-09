@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.AffineGeometry.Points.GeometricImagePointsCore
 import Mathlib.AlgebraicGeometry.Morphisms.FinitePresentation
 
 /-! The dense-open step in Milne6.20(b),with no open-image certificate. -/

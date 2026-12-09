@@ -3,8 +3,8 @@ Copyright 2026 Jonathan Hanke. Licensed under the Apache License, Version 2.0.
 The counting Hensel recurrence is in Hanke’s
 `QuadFormsKB.LocalDensity.FormDensityHensel`.
 -/
-import QuadFormsKB.LocalDensity.FormDensityHensel
 import LocalDensityMass.LocalDensity.Basic.CountingSupport
+import QuadFormsKB.LocalDensity.DVR
 
 namespace LocalDensityMass.Hanke.DVR
 

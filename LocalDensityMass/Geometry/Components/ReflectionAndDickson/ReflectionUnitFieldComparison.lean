@@ -1,8 +1,7 @@
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionUniversalUnitTriangle
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionUnitField
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionLiteralActions
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionResidualVectorBinding
 import LocalDensityMass.Foundations.FlatDescent.GeometricTensorVectorRealization
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionUniversalUnit
 
 /-! The evaluated unit family and the source phi points use
 one whole receiving parameter map, at every terminal stage. -/

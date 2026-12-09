@@ -16,7 +16,9 @@ place $w\mid v$ of $K$.
 
 See Weil 1982, §3.7, pp. 64-65 [unverified page]; Cassels–Fröhlich Ch. II (Cassels), §10, (10.2), p. 57, and §12, Lemma, (12.1), p. 61 (integers at the good places).
 -/
-import QuadFormsKB.Tamagawa.Measure.Weil.GnatNSFib
+import QuadFormsKB.Tamagawa.Measure.Weil.BaseChangeIntegral
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatNSHaar
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatNSSL1
 
 open MeasureTheory Measure Set Function Topology NumberField NumberField.InfinitePlace IsDedekindDomain Filter
 open scoped ENNReal NNReal Quaternion RestrictedProduct

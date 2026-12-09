@@ -1,6 +1,5 @@
 import LocalDensityMass.Lattice.HyperbolicOnePlaneSplitting
 import LocalDensityMass.Lattice.HyperbolicModelExtension
-import LocalDensityMass.Geometry.Smoothening.SmoothCanonicalLatticePreservationBasic
 
 /-! The norm tensors in the one-plane action comparison of
 `lem:beta-hyperbolic-extension`. The old norm summand intertwines

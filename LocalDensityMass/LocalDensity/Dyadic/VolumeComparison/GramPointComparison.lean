@@ -1,5 +1,4 @@
 import LocalDensityMass.Invariants.StageCylinderTransport
-import LocalDensityMass.Foundations.FiniteGroups.FiniteSupport
 
 /-! The comparison of integral points for `eq:smooth-model-density`. -/
 

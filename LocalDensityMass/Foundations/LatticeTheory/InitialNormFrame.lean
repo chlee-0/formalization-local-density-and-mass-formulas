@@ -1,7 +1,5 @@
 import LocalDensityMass.Geometry.Smoothening.DeltaLieSmithLength
 import LocalDensityMass.Invariants.NormCongruenceIndex
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionOpen
-import LocalDensityMass.Foundations.LocalFields.SignedValuation
 
 noncomputable section
 namespace LocalDensityMass.BasedLattice

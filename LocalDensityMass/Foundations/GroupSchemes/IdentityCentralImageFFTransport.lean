@@ -1,6 +1,7 @@
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryImageFFTransport
-import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveImageFFTransport
-import LocalDensityMass.Foundations.HopfAlgebras.IdentityCentralPrimitiveImage
+import LocalDensityMass.Foundations.GroupSchemes.IdentityCentralPowerReduction
+import LocalDensityMass.Foundations.Unipotence.WittTwoAdditiveSubgroup
+import LocalDensityMass.Geometry.Kernel.Unipotence.IdentityKernelUnipotenceBasic
 
 /-! Image-coefficient tensor faithful flatness in the finite-image branch of
 same closed N. Gamma(N) kernel transport is kept explicit. -/

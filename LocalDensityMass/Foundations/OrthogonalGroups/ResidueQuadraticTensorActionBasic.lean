@@ -1,6 +1,4 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticProjectionBasic
-import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticIsometryPointBasic
-import LocalDensityMass.Foundations.Representations.TensorActionScalarChangeBasic
 import LocalDensityMass.Geometry.Residual.SmoothResidualTensorAction
 
 /-! Generic smooth-source receiving actions, with their whole quadratic laws. -/

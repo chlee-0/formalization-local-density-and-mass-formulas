@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.GroupSchemes.ProjectiveSaturatedOrbit
 import LocalDensityMass.Foundations.FlatDescent.AffineGroupFlatNeighborhood
-import LocalDensityMass.Foundations.AffineGeometry.Points.AffineClosedFieldPointsBasic
 import Mathlib.AlgebraicGeometry.Noetherian
 
 /-! Finite-type geometry and constructibility of the scalar-saturated image.

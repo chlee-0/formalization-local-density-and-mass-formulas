@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.Smoothness.FiniteEtaleGeometricSplit
+import LocalDensityMass.Geometry.Components.ComponentSchemes.SplitComponentUniversal
 
 /-! Unique geometric component factors for every finite-etale algebra. -/
 noncomputable section

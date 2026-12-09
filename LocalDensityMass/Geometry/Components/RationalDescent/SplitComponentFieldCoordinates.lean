@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.ComponentSplitCoordinateFieldChange
+import LocalDensityMass.Geometry.Components.RationalDescent.GeometricComponentFieldEquiv
 
 /-! Same component equivalence recovers the entire extended split
 comparison. New idempotents and all tensor coefficients are retained. -/

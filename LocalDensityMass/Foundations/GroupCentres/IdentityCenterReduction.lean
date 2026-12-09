@@ -1,8 +1,5 @@
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterReduction
 import LocalDensityMass.Foundations.GroupCentres.IdentityCenterGroup
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGroupReductionBasic
-import LocalDensityMass.Geometry.Smoothening.FiniteFieldReducedGroupSmooth
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.OpenSubgroupUnitDimension
 
 /-! Milne, *Algebraic Groups*, 14.55: reduce the whole centre of same U⁰, then take
 its base-field identity component. No positive dimension or Ga is

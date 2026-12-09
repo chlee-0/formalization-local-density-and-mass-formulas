@@ -1,4 +1,7 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineReducedFieldBasic
+import LocalDensityMass.Foundations.AffineGeometry.Points.AffineClosedFieldPointsBasic
+import LocalDensityMass.Foundations.FiniteGroups.FiniteReducedProducts
+import LocalDensityMass.Geometry.Residual.ResidualFlatnessReduction
 
 /-! Product geometry and entire phi coordinate kernels.
 Geometric reducedness and smoothness do not assert flatness of phi. -/

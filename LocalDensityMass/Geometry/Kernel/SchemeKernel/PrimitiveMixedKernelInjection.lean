@@ -1,6 +1,5 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.AffineMixedKernelMaps
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.PrimitiveMixedKernelTensor
-import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveReducedPowerProjection
 
 /-! Whole-kernel coordinate map and its injectivity for the finite
 primitive image,using only its reduced-power projection flatness. -/

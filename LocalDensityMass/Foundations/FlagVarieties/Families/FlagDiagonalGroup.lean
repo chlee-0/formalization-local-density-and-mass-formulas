@@ -1,6 +1,4 @@
 import LocalDensityMass.Foundations.FlagVarieties.Families.FlagDiagonalImage
-import LocalDensityMass.Geometry.Smoothening.AffineHopfSubalgebraBasic
-import LocalDensityMass.Geometry.Smoothening.AffineHopfRepresentation
 
 /-! Group structure on the same diagonal image algebra.
 Whole coordinate operations precede any flatness or torus claim. -/

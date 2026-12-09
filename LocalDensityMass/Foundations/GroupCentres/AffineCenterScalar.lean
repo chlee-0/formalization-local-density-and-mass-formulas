@@ -1,8 +1,7 @@
 import LocalDensityMass.Foundations.GroupCentres.CenterScalarDimension
 import LocalDensityMass.Foundations.FlatDescent.FiniteFieldReducedTensorBasic
-import LocalDensityMass.Foundations.GroupCentres.AffineCenterGroup
-import LocalDensityMass.Foundations.FlatDescent.LeftTensorGroupPoints
 import LocalDensityMass.Foundations.GroupCentres.GeometricCenterFactor
+import LocalDensityMass.Foundations.GroupCentres.AffineCenter
 
 /-! Scalar coordinates and the whole centre of an arbitrary affine group.
 Geometric detection uses honest reduced finite-type coordinates. The centre

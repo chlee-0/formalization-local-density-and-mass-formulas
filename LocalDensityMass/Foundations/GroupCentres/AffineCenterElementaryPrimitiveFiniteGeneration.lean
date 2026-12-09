@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.PrimitiveFrobeniusFiniteGeneration
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryEnvelopingInjection
+import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementarySkewModule
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry

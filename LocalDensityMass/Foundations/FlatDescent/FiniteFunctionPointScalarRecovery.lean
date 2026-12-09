@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.Representations.SemilinearGroupSchemeActions
+import LocalDensityMass.Foundations.FiniteGroups.FiniteFunctionGroupActors
 
 /-! Terminal field normalization cancels the coefficient twist on every
 finite-function algebra point, over an arbitrary field. -/

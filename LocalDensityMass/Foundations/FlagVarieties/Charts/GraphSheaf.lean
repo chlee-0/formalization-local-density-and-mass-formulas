@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Families.FiniteFlagSeparated
 import LocalDensityMass.Foundations.FlagVarieties.SubspaceGraphSheaf
+import LocalDensityMass.Foundations.FlagVarieties.Charts.FlagGraphChart
 
 /-! Split graph sheaf kernels at every whole chart point. -/
 noncomputable section

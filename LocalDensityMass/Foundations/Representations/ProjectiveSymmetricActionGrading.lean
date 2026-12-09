@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.Representations.ProjectiveSymmetricAction
+import LocalDensityMass.Foundations.GroupSchemes.ProjectiveSymmetricDegrees
 
 /-! The base changes of the existing intrinsic symmetric degree
 pieces are preserved by the same scalar action. No new homogeneous ring is used. -/

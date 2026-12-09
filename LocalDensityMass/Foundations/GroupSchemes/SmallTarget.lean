@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.GroupSchemes.WholeRhoTranslation
-import LocalDensityMass.LocalDensity.Dyadic.DensityPointLifting
+import LocalDensityMass.Geometry.Smoothening.GlobalRhoSmooth
 
 /-! Relative smooth lifting of whole rho targets that vanish in the residue field. -/
 noncomputable section

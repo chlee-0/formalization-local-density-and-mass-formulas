@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.GroupCentres.AffineCenterPowerReduction
 import LocalDensityMass.Geometry.Smoothening.AffineCenterElementaryHopf
 import LocalDensityMass.Foundations.HopfAlgebras.AffinePrimitiveAdditiveMap
 

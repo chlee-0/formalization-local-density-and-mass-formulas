@@ -14,6 +14,7 @@ For $S$ a finite set of primes and $a \in \mathcal O_F$ not a square, with $\lan
 
 -/
 import QuadFormsKB.Literature.HasseNorm.GoodPrimes
+import QuadFormsKB.Literature.HasseNorm.SquareClasses
 import Mathlib.Algebra.Homology.HomotopyCategory.HomComplexCohomology
 
 open Module NumberField IsDedekindDomain WithZero

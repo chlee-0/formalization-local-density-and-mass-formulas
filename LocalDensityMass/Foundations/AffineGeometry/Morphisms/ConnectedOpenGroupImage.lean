@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ConnectedOpenGroupImageCore
-import LocalDensityMass.Geometry.Residual.ResidualIdentityFactor
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalMapBasic
+import LocalDensityMass.Foundations.FlatDescent.DenseGroupFlatness
 
 /-! Affine source/target image and field-geometry consumers.
 The generic coset/clopen proof is exposed separately with the same public names. -/

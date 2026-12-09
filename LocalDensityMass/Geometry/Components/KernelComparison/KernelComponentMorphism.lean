@@ -1,6 +1,5 @@
-import LocalDensityMass.Geometry.Components.ComponentSchemes.UComponentProjectionCore
-import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisMorphism
 import LocalDensityMass.Geometry.Components.KernelComparison.KernelComponentHopf
+import LocalDensityMass.Geometry.Components.KernelComparison.KernelComponentCoordinates
 
 /-! Residue field group projections and geometric group recovery
 for same U/full kernel. Universal quotient identification remains separate. -/

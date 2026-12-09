@@ -1,4 +1,5 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.QuatPoisson
+import QuadFormsKB.Tamagawa.Measure.Weil.Fujisaki
 
 /-!
 # The theta sum over $\mathbb H^\times$ and the bound on the dual remainder

@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionUniversalUnitTriangle
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionUniversalUnit
 
 /-! Whole representation and receiving naturality of the same
 universal unit coordinates, before adding stages or field lifts. -/

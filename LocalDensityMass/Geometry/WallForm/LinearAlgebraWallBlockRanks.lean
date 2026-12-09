@@ -1,4 +1,6 @@
 import LocalDensityMass.Geometry.WallForm.WallRankSplit
+import LocalDensityMass.Geometry.WallForm.LinearAlgebraWallBlock
+import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-! TWO Wall block ranks. Image lifts/scaled full
 coefficients construct the splitting and kernel factorization internally. -/

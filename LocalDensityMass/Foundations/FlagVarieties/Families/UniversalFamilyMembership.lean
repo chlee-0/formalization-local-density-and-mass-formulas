@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Families.GlobalTestChange
 import LocalDensityMass.Foundations.GroupSchemes.UniversalFamilyMembership
+import LocalDensityMass.Foundations.FlagVarieties.Charts.FlagGraphChart
 
 /-! Membership of the same universal family for every rank and basis. -/
 noncomputable section

@@ -1,5 +1,5 @@
-import LocalDensityMass.LocalDensity.Dyadic.AffineEtaleCenterDensity
 import LocalDensityMass.Foundations.FlatDescent.AffineTildePullback
+import LocalDensityMass.Foundations.CotangentTheory.AffineInvariantDifferential
 
 /-! Module sheaves for the invariant differential frame and its residue
 restrictions. Finite residue identity bases give globally free sheaf frames;

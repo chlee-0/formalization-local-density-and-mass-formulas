@@ -24,7 +24,6 @@ coordinates; checked against the printed book); Kitaoka 1993, §5.6 [unverified]
 -/
 import QuadFormsKB.Tamagawa.OrbitHensel
 import QuadFormsKB.LocalDensity.FormDensitySelf
-import QuadFormsKB.LocalDensity.Hensel
 
 open Matrix
 

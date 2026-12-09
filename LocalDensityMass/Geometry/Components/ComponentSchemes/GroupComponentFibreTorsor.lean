@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupKernelPair
+import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
+import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic
 
 /-! The right torsor comparison for a fibre of a group map.
 The identity subgroup is specified by its whole all-test kernel property.

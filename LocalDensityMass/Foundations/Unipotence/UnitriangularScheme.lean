@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.Unipotence.UnitriangularCoordinates
+import LocalDensityMass.Foundations.FiniteGroups.IntegralCyclicScheme
 
 /-! Represented upper-unitriangular group scheme, closed in GL,
 with both inverse arrays on every scheme test. -/

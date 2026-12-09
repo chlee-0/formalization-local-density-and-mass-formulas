@@ -1,5 +1,6 @@
 import LocalDensityMass.Lattice.UnramifiedNormLattice
 import LocalDensityMass.Foundations.GroupSchemes.DyadicResidueIdentificationBasic
+import LocalDensityMass.Foundations.LocalFields.LocalEtaleResidue
 
 /-! Canonical lattice base change over the local finite étale integral
 algebras. Domainhood, scalar injection, residue characteristic and finiteness

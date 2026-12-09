@@ -1,6 +1,8 @@
 import LocalDensityMass.Foundations.CommutativeAlgebra.PolynomialEquations
-import LocalDensityMass.Manuscript.Section04.ReflectionFamilySmoothness
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.TensorReflection
 import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
+import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
+import Mathlib.RingTheory.Etale.Basic
 
 /-! The affine scheme representing bilinear-form isometries.
 Both inverse matrices are retained, so every algebra, including zero and nonflat

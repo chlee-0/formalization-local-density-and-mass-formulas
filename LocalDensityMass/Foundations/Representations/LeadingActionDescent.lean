@@ -1,6 +1,6 @@
-import LocalDensityMass.Foundations.Unipotence.LeadingLayerAdditiveEmbedding
 import LocalDensityMass.Foundations.FlatDescent.AffineCoverMorphismDescent
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.AffineFaithfulFlatReflection
+import LocalDensityMass.Foundations.GroupSchemes.LeadingGlobalSeries
+import LocalDensityMass.Foundations.Representations.CharacterIntersectionIdeals
 
 /-! Whole regular action descent along the affine flat surjection.
 No arbitrary-test lifts, reduced ideal or quotient certificate is used. -/

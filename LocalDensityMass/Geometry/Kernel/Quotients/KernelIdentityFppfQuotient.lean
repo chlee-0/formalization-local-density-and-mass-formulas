@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupKernelPair
 import LocalDensityMass.Geometry.Kernel.IdentityComponent.KernelIdentityOrbitKernel
+import LocalDensityMass.Foundations.FlatDescent.InvariantAffineDescent
 
 /-! Same-pi U0 kernel-pair isomorphism and fppf-local lifts.
 The quotient formulation retains both projections and every scheme test. -/

@@ -1,4 +1,5 @@
 import LocalDensityMass.Manuscript.Section06.ExteriorCotangentEquivalence
+import LocalDensityMass.Geometry.Smoothening.SmoothCotangentRank
 import Mathlib.RingTheory.Localization.Module
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 

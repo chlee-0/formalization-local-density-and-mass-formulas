@@ -25,6 +25,7 @@ $r_Q(Q'')$ of any quadratic form $Q'' \in \mathrm{Gen}(Q)$ by $Q$" — (2.8) use
 representations of $Q$ by $Q''$. The two agree here (both are $\#\mathrm{Aut}(Q)$ or $0$), but the
 displayed case formula is for $r_{Q''}(Q)$.
 -/
+import QuadFormsKB.Defs.QuadForm
 import Mathlib.Algebra.Order.Star.Int
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Defs
 import Mathlib.MeasureTheory.Group.Measure
@@ -33,7 +34,6 @@ import Mathlib.Algebra.Field.ZMod
 import Mathlib.Algebra.Order.Ring.Star
 import Mathlib.Tactic.LinearCombination
 import Mathlib.Tactic.Positivity
-import QuadFormsKB.Defs.Integral
 
 open Matrix MeasureTheory
 

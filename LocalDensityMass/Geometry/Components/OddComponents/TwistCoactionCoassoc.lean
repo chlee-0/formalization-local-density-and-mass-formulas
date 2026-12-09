@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Components.OddComponents.TwistCoactionCounit
-import LocalDensityMass.Foundations.HopfAlgebras.AffineGroupCoalgebra
 
 /-! Coassociativity of the left coaction on the coordinate ring of the twist
 P = Spec (latticeTwistDescendedRing D L t m τ) in `lem:auxiliary-plane-twist`.

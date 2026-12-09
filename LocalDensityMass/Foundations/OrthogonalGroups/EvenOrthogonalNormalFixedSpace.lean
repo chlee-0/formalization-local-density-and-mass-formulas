@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Residual.SymplecticNormalFixedSpace
+import LocalDensityMass.Foundations.GroupSchemes.NonsingularPerp
 
 /-! The even-symmetry criterion for regular characteristic-two orthogonal
 representations. Rank two uses the pointwise stabilizer of an isotropic vector,

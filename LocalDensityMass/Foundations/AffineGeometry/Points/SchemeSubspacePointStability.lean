@@ -1,6 +1,6 @@
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.SchemeSubspaceClosedLifts
 import LocalDensityMass.Foundations.HopfAlgebras.CocommutativeComoduleLine
 import LocalDensityMass.Foundations.HopfAlgebras.CoactionStableQuotientBasic
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.SchemeSubspaceClosed
 
 /-! Reduced coordinate detection turns point stability into
 whole ideal vanishing and coaction stability. -/

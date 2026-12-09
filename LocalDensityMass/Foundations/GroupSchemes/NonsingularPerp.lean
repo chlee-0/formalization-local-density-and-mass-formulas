@@ -1,6 +1,4 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticSymmetryCorrections
-import LocalDensityMass.Geometry.Residual.SymplecticComplement
-import LocalDensityMass.Geometry.Residual.OddSymplecticComparison
 
 /-! The nonsingular-vector hyperplane, its entire polar kernel, and
 restriction of the same whole quadratic isometries. Q is restricted, never

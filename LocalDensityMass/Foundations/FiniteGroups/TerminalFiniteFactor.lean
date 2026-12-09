@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FlatDescent.FiniteFunctionPointScalarRecovery
+import LocalDensityMass.Foundations.Representations.SemilinearGroupSchemeActions
 
 /-! The terminal TARGET action factors through the same
 finite normal field and retained finite scheme actors, on every point. -/

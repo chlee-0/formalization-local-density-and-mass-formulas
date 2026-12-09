@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.ResidueAffineGroupCoordinates
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentResidueGroup
 
 /-! Complete residue point equivalence with its full scalar/group context. -/
 noncomputable section

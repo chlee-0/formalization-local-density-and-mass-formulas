@@ -1,5 +1,8 @@
 import LocalDensityMass.Geometry.Smoothening.OddFixedDualNumberTangent
 import LocalDensityMass.Foundations.OrthogonalGroups.RadicalComplementCorrection
+import LocalDensityMass.Foundations.Representations.FixedVectorMatrixLift
+import LocalDensityMass.Geometry.Smoothening.QuadraticTangentRank
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-! The fixed-vector derivative kernel is counted by alternating forms
 on the space. The radical-valued row is retained explicitly. -/

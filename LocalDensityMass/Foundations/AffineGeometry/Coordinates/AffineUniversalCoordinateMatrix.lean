@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.LinearAlgebra.MatrixConjugationBasic
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateMatrices
 
 /-! Entire geometric scalar-extension equations for the coordinate action.
 No scheme-unipotence formulation or unitriangular group object is assumed. -/

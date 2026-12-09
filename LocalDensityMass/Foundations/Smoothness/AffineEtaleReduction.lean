@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.GroupCentres.FullCenterEtalePoints
+import LocalDensityMass.Geometry.Smoothening.FullCenterDilatation
 
 /-! Finite étale reductions of affine group schemes. The input is an
 categorical group, including the first full-center dilatation. Tensor

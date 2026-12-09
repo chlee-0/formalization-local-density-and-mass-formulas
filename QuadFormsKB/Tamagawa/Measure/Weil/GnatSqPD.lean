@@ -13,6 +13,7 @@ See Weil 1982, §3.7(a), p. 63 [unverified page].
 -/
 import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqImage
 import QuadFormsKB.Tamagawa.Measure.Weil.PDMeasureEq
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatNSLocal
 
 open Matrix NumberField NumberField.InfinitePlace IsDedekindDomain WithZero MeasureTheory Set Filter Function
 open scoped ENNReal Quaternion

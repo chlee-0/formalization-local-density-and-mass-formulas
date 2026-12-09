@@ -1,5 +1,6 @@
 import QuadFormsKB.Tamagawa.Measure.ArchSO
 import QuadFormsKB.Tamagawa.Measure.LeraySlice
+import QuadFormsKB.Tamagawa.ArchVolume
 import Mathlib.Topology.UniformSpace.Uniformizable
 
 /-!

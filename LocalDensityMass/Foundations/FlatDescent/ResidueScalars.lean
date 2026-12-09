@@ -1,7 +1,7 @@
-import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticQuotient
 import Mathlib.Algebra.Module.RingHom
 import Mathlib.RingTheory.Ideal.Span
 import Mathlib.RingTheory.Finiteness.Basic
+import Mathlib.LinearAlgebra.QuadraticForm.Basic
 
 /-! Scalar descent along a surjective residue homomorphism, using Mathlib's
 `Function.Surjective.moduleLeft`, with its annihilation condition proved. -/

@@ -1,5 +1,4 @@
 import LocalDensityMass.Invariants.NormCongruenceIndex
-import LocalDensityMass.Lattice.LatticeIdeals
 import Mathlib.GroupTheory.QuotientGroup.Basic
 
 /-! The additive norm-image identification preceding the order formula in

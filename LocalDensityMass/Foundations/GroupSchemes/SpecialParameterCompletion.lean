@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.LocalFields.AdicParameterComparison
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.SpecialIdentityCoordinates
 
 /-! Completed parameters and ambient formal-smooth lifts.
 No coordinate inverse, domain or smoothness hypothesis is supplied. -/

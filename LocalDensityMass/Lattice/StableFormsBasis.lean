@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.GroupSchemes.StableMaps
+import LocalDensityMass.Foundations.Representations.Stabilization
 import Mathlib.LinearAlgebra.FreeModule.PID
 import Mathlib.LinearAlgebra.Dimension.StrongRankCondition
 

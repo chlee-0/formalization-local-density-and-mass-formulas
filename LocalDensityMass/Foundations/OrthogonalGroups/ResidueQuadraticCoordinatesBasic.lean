@@ -1,6 +1,4 @@
 import LocalDensityMass.Geometry.Residual.ResidualReceivingActionBasic
-import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticIsometryPointNaturalityBasic
-import LocalDensityMass.Geometry.Residual.ResidualQuadraticTargetCoordinates
 
 /-! Complete whole quadratic point, coordinates and representation identity. -/
 noncomputable section

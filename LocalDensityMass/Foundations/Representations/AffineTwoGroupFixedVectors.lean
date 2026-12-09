@@ -1,6 +1,5 @@
-import LocalDensityMass.Foundations.FiniteGroups.FiniteFieldPointFamilies
 import LocalDensityMass.Foundations.Representations.GeometricTwoGroupFixedVectors
-import LocalDensityMass.Geometry.Residual.ResidualClosedRepresentation
+import LocalDensityMass.Geometry.Residual.ResidualCoordinateCoaction
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry Module

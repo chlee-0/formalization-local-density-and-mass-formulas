@@ -1,7 +1,5 @@
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryCharacters
-import LocalDensityMass.Foundations.GroupSchemes.IdentityCentralPowerPositive
 import LocalDensityMass.Geometry.Smoothening.IdentityCentralGammaHopf
-import LocalDensityMass.Foundations.HopfAlgebras.AffinePrimitiveAdditiveMap
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry MonoidalCategory

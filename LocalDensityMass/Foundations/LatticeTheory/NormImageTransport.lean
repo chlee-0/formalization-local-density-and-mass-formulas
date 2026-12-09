@@ -2,6 +2,7 @@ import LocalDensityMass.Foundations.OrthogonalGroups.PointIsometryBasic
 import LocalDensityMass.Invariants.CanonicalSubmoduleBasisMatrixBasic
 import LocalDensityMass.Foundations.AffineGeometry.Points.IntegralPointDivisibility
 import LocalDensityMass.Foundations.AffineGeometry.Points.UniversalPointBasic
+import LocalDensityMass.Lattice.UnramifiedLatticeBasic
 
 /-! Integral norm-module actions transported through the unramified
 norm equivalence, then detected on the same terminal source. No old canonical-action

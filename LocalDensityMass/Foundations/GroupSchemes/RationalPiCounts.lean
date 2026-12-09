@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Kernel.IdentityComponent.IdentityKernelLangSurjectivity
 import LocalDensityMass.Foundations.FiniteGroups.FiniteAffinePoints
+import LocalDensityMass.Geometry.Components.RationalDescent.RationalFiniteFrobeniusFixed
 
 /-! Exact rational Pi kernel/fibres and finite cardinal products.
 The terminal surjectivity proof supplies every rational lift. -/

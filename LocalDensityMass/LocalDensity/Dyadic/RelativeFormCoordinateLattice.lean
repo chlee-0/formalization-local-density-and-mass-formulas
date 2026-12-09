@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.LocalFields.FiniteExtension
 import LocalDensityMass.LocalDensity.Basic.DVRCoordinateHaar
 
 noncomputable section

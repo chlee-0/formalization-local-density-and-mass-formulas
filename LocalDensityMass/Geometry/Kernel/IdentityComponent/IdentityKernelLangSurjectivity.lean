@@ -1,5 +1,5 @@
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.IdentityKernelGeometricImage
-import LocalDensityMass.Geometry.Components.OddComponents.TwistedOrbitImages
+import LocalDensityMass.Geometry.Components.OddComponents.TwistedOrbitImagesCore
+import LocalDensityMass.Geometry.Kernel.IdentityComponent.IdentityKernelLangCotangent
 
 /-! Old-closure Lang surjectivity and rational Pi surjectivity.
 Whole geometric orbit image partition and same kernel connectedness supply

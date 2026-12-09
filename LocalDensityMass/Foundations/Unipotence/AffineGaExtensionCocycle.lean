@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.Unipotence.GaExtensionSectionCocycle
 import LocalDensityMass.Foundations.Unipotence.TensorAdditiveCocycle
+import LocalDensityMass.Foundations.Unipotence.GaExtensionSection
 
 /-! Universal tensor coordinates of the section defect. No tensor
 cocycle,polynomial cocycle, or degree certificate is received. -/

@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.AffineGeometry.Coordinates.ComparisonTowerCoordinates
+import LocalDensityMass.Foundations.FlatDescent.ScalarFiberTestPoints
 
 /-! Semilinear tensor point automorphisms descend through their point-component congruences. Full scheme maps and field projections are retained. -/
 noncomputable section

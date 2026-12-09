@@ -1,7 +1,7 @@
-import LocalDensityMass.Geometry.Kernel.Quotients.QuotientWholeKernelFiniteEtaleSmoothness
 import LocalDensityMass.Geometry.Kernel.Quotients.QuotientKernelCentrality
 import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisComparison
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterGroup
+import LocalDensityMass.Geometry.Residual.IdentityResidualSmoothSmoothness
 
 /-! The same whole Q-kernel maps to the whole centre over kappa.
 Whole conjugation is first detected on the reduced Q-times-K source. -/

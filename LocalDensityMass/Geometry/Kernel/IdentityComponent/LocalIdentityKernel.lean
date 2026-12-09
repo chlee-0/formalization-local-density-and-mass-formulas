@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.GroupSchemes.GenericIdentityComparison
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.GenericIdentityLocalization
 
 /-! A local kernel vanishes when formal smoothness supplies the local
 Jacobian injection and the compatible point differential is injective. -/

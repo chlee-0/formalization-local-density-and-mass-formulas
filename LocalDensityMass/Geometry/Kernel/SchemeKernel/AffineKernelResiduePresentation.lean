@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.AffineKernelResidueScalars
 import LocalDensityMass.Foundations.CommutativeAlgebra.FinsuppIdealResidue
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.AffineKernelResidueBasis
 
 /-! Both module residue comparisons for the same lifted presentation. -/
 noncomputable section

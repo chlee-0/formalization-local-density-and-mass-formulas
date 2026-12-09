@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryCokernelDualNumbers
-import LocalDensityMass.Foundations.HopfAlgebras.FiniteCoalgebraDualNumbers
-import LocalDensityMass.Foundations.HopfAlgebras.IdentityCentralCokernelSkewPrimitive
+import LocalDensityMass.Foundations.GroupSchemes.IdentityCentralEnvelopingCokernel
 
 /-! For every finite subcoalgebra embedded in same Q, its
 convolution dual has no surjective algebra map to dual numbers.

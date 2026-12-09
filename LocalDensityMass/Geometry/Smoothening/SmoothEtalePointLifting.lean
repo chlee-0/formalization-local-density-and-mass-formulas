@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Smoothening.GroupSmoothness
+import LocalDensityMass.Foundations.LocalFields.LocalEtaleResidue
+import LocalDensityMass.Foundations.Smoothness.FiniteEtaleIdempotents
 
 /-! Smooth affine point lifting over complete DVRs and their finite étale algebras. Entire reduction maps are retained. No realization of
 arbitrary residue extensions or smooth-test centre containment is assumed. -/

@@ -18,7 +18,6 @@ $Q$ is a nondegenerate quadratic form over $\mathcal O_v$ (`QuadForm 𝔬 n`), $
 
 See A. Weil, *Adeles and Algebraic Groups* (1982), §4.3, Lemma 4.3.2, pp. 89–90; §4.4, p. 93; §4.5, Lemma 4.5.2, p. 103.
 -/
-import QuadFormsKB.Citation
 import QuadFormsKB.Tamagawa.SphericalZeta
 import Mathlib.Algebra.GroupWithZero.Submonoid.CancelMulZero
 

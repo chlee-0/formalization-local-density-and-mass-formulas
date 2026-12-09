@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.CotangentTheory.IdentityJacobianIntegralRelations
+import LocalDensityMass.Foundations.GroupCentres.PermissibleCenterRelations
 
 /-! The verified full-family density/cancellation property passes to the same
 minor localization. This identifies the open-center ideal and upgrades
@@ -64,18 +65,30 @@ attribute [local instance] CategoryTheory.Over.cartesianMonoidalCategory
 variable {N s : ℕ} (G : Algebra.Generators A B (Fin N))
   (a : Fin s ↪ Fin (equations G).1) (c : Fin s ↪ Fin N)
 variable (k : Type u) [Field k] [Algebra A k]
-local instance openQuotientCommRing : CommRing (Quotient G a) := Ideal.Quotient.commRing _
-local instance openAmbientCommRing : CommRing (Ambient G a c) :=
-  inferInstanceAs (CommRing (Localization.Away (minorImage G a c)))
-local instance closureAlgebra : Algebra A (AlgebraicClosure k) :=
-  ((algebraMap k (AlgebraicClosure k)).comp (algebraMap A k)).toAlgebra
-local instance closureAlgebraK : Algebra k (AlgebraicClosure k) := AlgebraicClosure.instAlgebra k
-local instance closureSMulA : SMul A (AlgebraicClosure k) := Algebra.toSMul
-local instance closureSMulk : SMul k (AlgebraicClosure k) := Algebra.toSMul
+@[reducible] def openQuotientCommRing : CommRing (Quotient G a) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.quotientCommRing G a
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.quotientCommRing
+@[reducible] def openAmbientCommRing : CommRing (Ambient G a c) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.ambientCommRing G a c
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.ambientCommRing
+@[reducible] def closureAlgebra : Algebra A (AlgebraicClosure k) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebra k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebra
+@[reducible] def closureAlgebraK : Algebra k (AlgebraicClosure k) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebraK k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebraK
+@[reducible] def closureSMulA : SMul A (AlgebraicClosure k) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulA k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulA
+@[reducible] def closureSMulk : SMul k (AlgebraicClosure k) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulk k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulk
 local instance closureTower : IsScalarTower A k (AlgebraicClosure k) :=
   IsScalarTower.of_algebraMap_eq (fun _ => rfl)
-local instance openCenterCommRing :
-    CommRing (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) := Ideal.Quotient.commRing _
+@[reducible] def openCenterCommRing :
+    CommRing (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.centerCommRing B k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.centerCommRing
 
 /-- The to-open-center coordinate map. -/
 def originalCoordinates : Initial G a c →ₐ[A] Localized G a c k (AlgebraicClosure k) := by

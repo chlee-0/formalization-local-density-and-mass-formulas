@@ -1,5 +1,5 @@
-import LocalDensityMass.Geometry.Kernel.Quotients.QuotientBorelGraphAtlasKernelGluing
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.GraphAtlasQuotient
+import LocalDensityMass.Geometry.Kernel.Quotients.QuotientBorelGraphAtlasKernel
 
 /-! Whole quotient and old own-rank local quotient descent on the same atlas. -/
 noncomputable section

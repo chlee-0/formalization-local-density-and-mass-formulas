@@ -1,5 +1,5 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentAffineGroupMorphismBasic
-import LocalDensityMass.Geometry.Components.KernelComparison.ComponentComparisonCoordinates
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGeometricPointDetection
 
 /-! Entire source operation equations from field-point coordinates and
 true scalar recovery, followed by categorical operation reflection. -/

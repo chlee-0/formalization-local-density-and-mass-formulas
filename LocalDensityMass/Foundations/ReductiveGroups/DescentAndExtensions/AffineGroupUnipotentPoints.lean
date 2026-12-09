@@ -2,6 +2,7 @@ import LocalDensityMass.Foundations.Representations.CharacteristicTwoUnipotence
 import LocalDensityMass.Foundations.ReductiveGroups.CentresAndRadicals.SpecHopfGroup
 import LocalDensityMass.Foundations.HopfAlgebras.TauCetiGammaPointsInitial
 import LocalDensityMass.Foundations.HopfAlgebras.TauCetiCoordinateGroup
+import LocalDensityMass.Foundations.FiniteGroups.AffineGlobalFiniteType
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 import TauCeti.Algebra.AlgebraicGroup.Representation.UnipotentPoint.Basic
 

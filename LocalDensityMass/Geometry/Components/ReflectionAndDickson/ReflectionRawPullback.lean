@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionOpenBaseChange
+import LocalDensityMass.Manuscript.Section04.ReflectionFamilySmoothness
 
 /-! Named pullback comparison for the reflection open. -/
 noncomputable section

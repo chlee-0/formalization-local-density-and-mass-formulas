@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.GeometricPolarKernel
+import LocalDensityMass.Foundations.OrthogonalGroups.RadicalTransvectionLift
 
 /-! The normalized radical quotient carries a nondegenerate
 alternating form and a faithful quadratic-orthogonal action. -/

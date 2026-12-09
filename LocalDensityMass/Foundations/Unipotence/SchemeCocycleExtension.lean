@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.KernelCharacterCocycleGroup
+import LocalDensityMass.Foundations.Unipotence.GaGraphQuotientScheme
+import LocalDensityMass.Foundations.Unipotence.SchemeCocycleGroup
 
 /-! The whole lower Ga kernel and faithful flatness for the cocycle
 extension. No reducedness of H,of the top kernel, or of tests is required. -/

@@ -1,5 +1,5 @@
-import LocalDensityMass.Geometry.Kernel.Unipotence.KernelUnipotenceBasic
 import LocalDensityMass.Foundations.Unipotence.SchemeLinearGeometricUnipotence
+import LocalDensityMass.Geometry.Kernel.IdentityComponent.KernelIdentitySmooth
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry Module

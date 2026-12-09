@@ -1,6 +1,6 @@
-import LocalDensityMass.Invariants.HyperbolicReducedKernelIso
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.HyperbolicReducedKernelMap
 import LocalDensityMass.Invariants.HyperbolicResidueLastPlaneSquare
+import LocalDensityMass.Invariants.HyperbolicReducedKernelTransport
 
 /-! The last-plane extension on the reduced kernels. -/
 

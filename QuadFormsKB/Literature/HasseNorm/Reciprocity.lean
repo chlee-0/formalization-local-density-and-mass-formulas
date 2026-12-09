@@ -1,6 +1,7 @@
 import QuadFormsKB.Literature.HasseNorm.LocalIndexTwo
 import QuadFormsKB.Analysis.WeilIndexGlobal
 import QuadFormsKB.Analysis.WeilIndexLocal
+import QuadFormsKB.Literature.HasseNorm.Main
 
 /-!
 # Hilbert reciprocity over a number field, via the Weil index

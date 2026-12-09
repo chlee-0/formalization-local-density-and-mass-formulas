@@ -1,4 +1,7 @@
 import LocalDensityMass.Foundations.FiniteGroups.AffineGeometricFiniteness
+import LocalDensityMass.Foundations.AffineGeometry.Points.AffineClosurePointLifts
+import LocalDensityMass.Foundations.FiniteGroups.FiniteSchemeGlobalFinite
+import LocalDensityMass.Geometry.Kernel.Quotients.ResidualKernelQuotient
 
 /-! The component quotient controls the entire geometric
 image of P in K. Whole coordinate finiteness retains nilpotent structure. -/

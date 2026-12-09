@@ -1,7 +1,5 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.ProjectiveChartKernelPairLocalized
-import LocalDensityMass.Geometry.Kernel.Quotients.QuotientBorelChartKernelPairCoherence
-import LocalDensityMass.Foundations.FlagVarieties.Charts.DomainOverlap
-import LocalDensityMass.Foundations.FlagVarieties.Families.LineCharacter
+import LocalDensityMass.Foundations.FlagVarieties.Orbits.ProjectiveOrbit
 
 noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MonoidalCategory CartesianMonoidalCategory

@@ -1,10 +1,5 @@
 import LocalDensityMass.Lattice.CommutatorWeightStabilizerClosed
 import LocalDensityMass.Lattice.QuotientBorelWeightTransport
-import LocalDensityMass.Lattice.QuotientBorelDerivedWeights
-import LocalDensityMass.Foundations.FlagVarieties.Families.DerivedGroup
-import LocalDensityMass.Foundations.FlagVarieties.Families.WordClosure
-import LocalDensityMass.Foundations.FlagVarieties.Families.Existence
-import LocalDensityMass.Geometry.Kernel.Quotients.QuotientKernelCentrality
 
 /-! Closed coefficient scheme of same Borel whole-weight stabilizer. -/
 noncomputable section

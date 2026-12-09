@@ -1,5 +1,4 @@
 import LocalDensityMass.LocalDensity.Dyadic.FinitePlaceDensityValue
-import LocalDensityMass.Foundations.LocalFields.AdicRealization
 import LocalDensityMass.LocalDensity.Dyadic.CongruenceCount
 import LocalDensityMass.LocalDensity.Dyadic.DensityComparison
 

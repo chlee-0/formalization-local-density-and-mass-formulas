@@ -1,5 +1,5 @@
-import LocalDensityMass.Geometry.Residual.OddSymplecticComparison
 import LocalDensityMass.Foundations.OrthogonalGroups.OddTransvectionCorrections
+import LocalDensityMass.Geometry.Residual.SymplecticGeneration
 
 /-! Same odd full and reduced H_i field-point comparisons, with kernel/nondegeneracy/generation derived. No supplied comparison certificate. -/
 noncomputable section

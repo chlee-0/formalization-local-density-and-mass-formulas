@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.Unipotence.ProductQuotientWittFactor
-import LocalDensityMass.Geometry.Smoothening.IdentityCentralGammaHopf
-import LocalDensityMass.Foundations.Representations.IdentityCentralPrimitiveCharacters
+import LocalDensityMass.Foundations.GroupSchemes.IdentityCentralPowerReduction
 
 /-! The Witt extension obstruction for all E maps.
 No Witt extension/pushout/classification or primitive-generation certificate. -/

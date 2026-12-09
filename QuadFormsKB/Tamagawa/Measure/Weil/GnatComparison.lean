@@ -19,7 +19,6 @@
 *Hypothesis hygiene.* `GnatMeasureComparison` compares two explicit Haar measures on $SO(V)(\mathbb A)$ along an explicit
 isomorphism; it mentions no lattice, covolume, Tamagawa number or representation count.
 -/
-import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqGlobal
 import QuadFormsKB.Tamagawa.Measure.Weil.GnatNSPoints
 
 open MeasureTheory Measure Set Function Topology NumberField NumberField.InfinitePlace Matrix

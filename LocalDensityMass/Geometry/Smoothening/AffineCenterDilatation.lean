@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.GroupCentres.AffineDescendedCenterGroup
+import LocalDensityMass.Foundations.GroupCentres.FullCenterEtalePoints
 
 /-! Saturated subgroup dilatations at contracted full-family centers of
 finite-type affine groups. The group input is genuine. No iteration, termination

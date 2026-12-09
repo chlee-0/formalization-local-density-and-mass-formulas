@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.SpecialIdentityLocalization
+import LocalDensityMass.Geometry.Kernel.IdentityComponent.GenericIdentityKernel
 
 /-! Same selected chart at the special identity and its map to the
 generic identity. Generic kernel vanishing is transported, not reflected without

@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.Unipotence.GaExtensionDifference
-import LocalDensityMass.Foundations.Smoothness.AffineEtaleReduction
 import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.NaturalSectionCorrection
 
 /-! # Compatible point data for an extension by the additive group (background for Milne 17.61)

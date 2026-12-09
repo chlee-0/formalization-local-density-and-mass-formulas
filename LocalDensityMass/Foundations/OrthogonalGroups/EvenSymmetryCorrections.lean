@@ -1,4 +1,6 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticSymmetryCorrections
+import LocalDensityMass.Foundations.OrthogonalGroups.EvenPolarNondegeneracyBasic
+import LocalDensityMass.Geometry.Residual.ResidualQuadraticTargetCoordinates
 
 /-! Even receiving quadratic corrections with full matrices,
 polar nondegeneracy and generated symmetry subgroup. -/

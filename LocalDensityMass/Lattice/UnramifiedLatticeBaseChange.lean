@@ -1,5 +1,4 @@
-import LocalDensityMass.Foundations.LocalFields.LocalEtaleFraction
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.TensorReflection
+import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
 
 /-! Scalar lattices and canonical pairing lattices. All coordinates use
  the Gram matrix. The image submodules are not saturated. -/

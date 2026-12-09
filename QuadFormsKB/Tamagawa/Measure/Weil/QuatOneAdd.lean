@@ -14,8 +14,9 @@
 
 See Weil 1982, §2.2 [unverified page].
 -/
-import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqCount
-import QuadFormsKB.Literature.HasseNorm.SquareClasses
+import QuadFormsKB.Tamagawa.Measure.Weil.PDGoodRatio
+import QuadFormsKB.Tamagawa.TernaryCovolNF
+import QuadFormsKB.Tamagawa.TernarySOMassNF
 
 open MeasureTheory Measure Set Function NumberField IsDedekindDomain WithZero
 open scoped ENNReal NNReal Quaternion

@@ -1,5 +1,7 @@
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.RightInvariantAffineCoordinates
 import LocalDensityMass.Foundations.FlatDescent.TensorSubalgebraIntersection
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.RightInvariantAffineInverse
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentAffineGroupMorphismBasic
 
 /-! Comultiplication of the same right-invariant algebra.
 True universal affine test points derive both entire tensor equalizer equations. -/

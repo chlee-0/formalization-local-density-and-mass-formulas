@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.RightInvariantAffineQuotient
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernel
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelBasic
 
 /-! Normality descends inversion to the same right-invariant
 algebra. Multiplication and the quotient representability comparison remain separate. -/

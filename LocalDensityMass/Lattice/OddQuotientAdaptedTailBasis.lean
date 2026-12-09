@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.OddQuotientAdaptedTail
 import LocalDensityMass.Foundations.OrthogonalGroups.IntrinsicRadical
+import LocalDensityMass.Foundations.OrthogonalGroups.RadicalNormCodimension
 import Mathlib.LinearAlgebra.Dimension.OrzechProperty
 import Mathlib.LinearAlgebra.Matrix.BilinearForm
 

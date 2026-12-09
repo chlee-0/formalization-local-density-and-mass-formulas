@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.GenericIdentityKernel
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.GenericIdentityLocalization
 
 /-! Special-identity local rings at the preimage of the local base maximal
 ideal. All counits and comparison maps are literal. No smoothness is assumed. -/

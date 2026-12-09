@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FiniteGroups.FiniteFunctionPointLabels
+import LocalDensityMass.Foundations.FiniteGroups.TerminalFiniteFactor
 
 /-! Class--terminal target point group equivalence, using function evaluations, with full Pi and Galois/finite actor laws. -/
 noncomputable section

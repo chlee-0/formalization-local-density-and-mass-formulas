@@ -1,7 +1,6 @@
 import LocalDensityMass.Foundations.Unipotence.SchemeCocycleExtension
 import LocalDensityMass.Foundations.Unipotence.IdentityCentralDescendedCocycle
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.DescendedKernelCharacterCocycle
-import LocalDensityMass.Geometry.Smoothening.IdentityCentralGammaHopf
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.KernelCharacterCocycleGroup
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry MonoidalCategory CartesianMonoidalCategory

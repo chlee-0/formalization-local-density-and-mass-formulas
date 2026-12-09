@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisIdentityGeometry
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
+import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
 
 /-! A connected group maps into every clopen subgroup. The whole
 scheme factor and its group laws follow from topology and the open immersion. -/

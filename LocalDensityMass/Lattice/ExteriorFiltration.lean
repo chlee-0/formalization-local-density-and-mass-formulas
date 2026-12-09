@@ -1,6 +1,4 @@
-import LocalDensityMass.Geometry.Residual.ResidualLattice
 import LocalDensityMass.Lattice.JordanRanks
-import LocalDensityMass.Lattice.OrthogonalSums
 import Mathlib.LinearAlgebra.ExteriorPower.Basic
 import Mathlib.LinearAlgebra.Alternating.Curry
 import Mathlib.LinearAlgebra.Quotient.Bilinear

@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.FlagVarieties.SubspaceGraphIncidenceGlue
 import LocalDensityMass.Foundations.FlagVarieties.Charts.GraphIncidence
+import LocalDensityMass.Foundations.FlagVarieties.Charts.GraphStabilizer
 
 /-! Whole closed incidence over same varying-rank graph schemes. -/
 noncomputable section

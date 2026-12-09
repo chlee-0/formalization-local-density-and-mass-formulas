@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.HopfAlgebras.IdentityCentralPrimitiveQuotient
 import LocalDensityMass.Geometry.Kernel.IdentityComponent.IdentityCentralKernelCharacterExtension
+import LocalDensityMass.Foundations.HopfAlgebras.IdentityCentralFirstPrimitive
 
 noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MonoidalCategory

@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Smoothening.ResidueQuadraticSmoothLiftBasic
-import LocalDensityMass.Geometry.Smoothening.SmoothResidueEvaluationBasic
 import LocalDensityMass.Geometry.Residual.UnramifiedResidualActions
 import LocalDensityMass.Geometry.Residual.UnramifiedResidualQuotient
 

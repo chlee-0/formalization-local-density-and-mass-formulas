@@ -1,4 +1,3 @@
-import LocalDensityMass.Geometry.Components.OddComponents.TwistComponentRelation
 import LocalDensityMass.Geometry.Components.OddComponents.TwistRestrictedTorsorLang
 import LocalDensityMass.Foundations.GroupSchemes.TopIndependence
 import LocalDensityMass.Invariants.BinaryPlaneGaussSigns

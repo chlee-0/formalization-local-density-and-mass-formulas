@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Components.OddComponents.TwistInvolutionPoint
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.IdentityKernelGroupCore
 import LocalDensityMass.Foundations.LatticeTheory.EvenIntegralWord
 
 /-! The identity-component step in `lem:auxiliary-plane-twist`.

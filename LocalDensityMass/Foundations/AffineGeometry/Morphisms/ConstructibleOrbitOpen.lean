@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.GroupSchemes.ProjectiveSaturatedImage
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ConstructibleSurjectivity
+import LocalDensityMass.Foundations.FlatDescent.GroupFlatFromOpen
 
 /-! Openness of a constructible homogeneous image. No target group or
 irreducibility is assumed. Geometric inputs remain explicit in the criterion. -/

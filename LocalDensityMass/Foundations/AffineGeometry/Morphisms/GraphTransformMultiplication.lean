@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.Representations.RepresentationOrbit
-import LocalDensityMass.Lattice.SubspaceGraphInputBasis
 
 /-! Exact operator composition for finite scheme representations. -/
 noncomputable section

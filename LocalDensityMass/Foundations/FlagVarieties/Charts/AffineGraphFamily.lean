@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Charts.GraphAtlasQuotient
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGraphFamily
+import LocalDensityMass.Foundations.FlagVarieties.Charts.FlagGraphChart
 
 /-! Affine pivot-family classification for every rank and basis. -/
 noncomputable section

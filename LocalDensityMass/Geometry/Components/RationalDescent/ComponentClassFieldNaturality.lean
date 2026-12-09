@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Components.RationalDescent.LinearAlgebraComponentClassFieldEquivalence
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentClassFieldEquivalence
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentFieldTowerGroup
 
 /-! Identity and tower naturality of point-component groups. scalar points and canonical tensor group isomorphisms identify every class;
 the intermediate and further fields need not be algebraically closed. -/

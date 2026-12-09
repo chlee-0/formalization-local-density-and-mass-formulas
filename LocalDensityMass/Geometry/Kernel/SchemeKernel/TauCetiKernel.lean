@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.HopfAlgebras.TauCetiCoordinateGroup
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelBasic
+import LocalDensityMass.Foundations.HopfAlgebras.TauCetiGammaPullbackInitial
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Scheme.Kernel
 
 /-! Thin group-category transport of the same whole unit pullback.

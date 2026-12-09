@@ -1,8 +1,4 @@
 import LocalDensityMass.Geometry.Components.OddComponents.TwistRestrictedResidueDatum
-import LocalDensityMass.Geometry.Components.OddComponents.TwistDescendedResiduePoint
-import LocalDensityMass.Geometry.Smoothening.ResidueQuadraticSmoothLiftBasic
-import LocalDensityMass.Geometry.Smoothening.SmoothResidueEvaluationNaturality
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentAlgebraPointGroup
 
 /-! Compare the integral and residue translations on the same
 stage coordinate ring, using its comultiplication. -/

@@ -1,4 +1,6 @@
 import LocalDensityMass.Foundations.FlatDescent.SemilinearTensorTowers
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.ComparisonTowerCoordinates
+import LocalDensityMass.Foundations.FiniteGroups.SemilinearCoordinates
 
 /-! Compatible field automorphisms intertwine the same scalar inclusions,
 Pi recoveries, congruence actions and canonical reflection classes. -/

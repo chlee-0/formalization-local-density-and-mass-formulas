@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.Representations.FiniteCoordinateRepresentation
 import LocalDensityMass.Foundations.Unipotence.SchemeLinearUnipotence
+import LocalDensityMass.Foundations.AffineGeometry.Points.AffineGroupPointProductTest
 
 /-! A preserved primitive line gives a one-dimensional group scheme
 representation. Scalars are universal coordinate contractions. No

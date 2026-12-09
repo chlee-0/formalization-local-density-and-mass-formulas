@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.FlagVarieties.AffineBorelExistence
-import LocalDensityMass.Geometry.Kernel.Quotients.QuotientKernelCentrality
+import LocalDensityMass.Foundations.FlatDescent.InvariantAffineDescent
 
 /-! Maximal smooth connected solvable closed subgroup in same true Q_K.
 Only full inputs and an algebraically closed receiving field;

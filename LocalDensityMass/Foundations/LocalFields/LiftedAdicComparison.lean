@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FiniteGroups.SpecialSecondOrder
+import LocalDensityMass.Foundations.LocalFields.AdicParameterComparison
 
 /-! A point-preserving lift respects every finite adic filtration and extends
 canonically to completions. No inverse or completion-kernel certificate is used. -/

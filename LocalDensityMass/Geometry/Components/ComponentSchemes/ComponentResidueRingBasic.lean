@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Smoothening.SmootheningUniversal
+import LocalDensityMass.Geometry.Smoothening.AffineDilatationChain
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 /-! Complete residue tensor carrier and its scalar action. -/
 noncomputable section

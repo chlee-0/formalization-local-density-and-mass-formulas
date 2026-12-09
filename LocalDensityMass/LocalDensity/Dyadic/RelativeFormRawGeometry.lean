@@ -1,4 +1,5 @@
 import LocalDensityMass.LocalDensity.Dyadic.RelativeCoverPieces
+import LocalDensityMass.LocalDensity.Dyadic.RelativeCoverSlice
 
 noncomputable section
 

@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.LatticeTheory.NormedDyadicField
 import LocalDensityMass.Invariants.InvariantTopNormalization
 import Mathlib.MeasureTheory.Measure.Haar.DistribChar
 

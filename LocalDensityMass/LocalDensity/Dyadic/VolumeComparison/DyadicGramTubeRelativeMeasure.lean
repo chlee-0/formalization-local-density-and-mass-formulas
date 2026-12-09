@@ -1,5 +1,3 @@
-import LocalDensityMass.Foundations.LocalFields.FiniteExtension
-import LocalDensityMass.LocalDensity.Basic.DVRCoordinateHaar
 import LocalDensityMass.LocalDensity.Dyadic.CongruenceCount
 import LocalDensityMass.LocalDensity.Odd.GramTransverseTubeMass
 import LocalDensityMass.Lattice.GramCountStabilization

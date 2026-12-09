@@ -1,4 +1,6 @@
 import LocalDensityMass.Foundations.FlatDescent.AffineBasicOpenFlatness
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.IntegralAffineTargetCharts
+import LocalDensityMass.Lattice.LocalizedStandardBasis
 
 /-! A nonempty flat open for any affine finite-type map to a
 reduced affine finite-type group. Domain charts, denominators and the entire

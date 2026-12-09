@@ -1,6 +1,7 @@
-import LocalDensityMass.Foundations.AffineGeometry.Points.SchemeSubspacePointStability
 import LocalDensityMass.Foundations.Representations.RationalSubspaceRepresentation
-import LocalDensityMass.Foundations.FlagVarieties.PrescribedCharacterFlag
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.SchemeSubspaceCoefficients
+import LocalDensityMass.Foundations.GroupSchemes.ProjectiveConeChartRecovery
+import LocalDensityMass.Foundations.HopfAlgebras.CocommutativeComoduleLine
 
 /-! Whole forward/inverse coefficient equations for a finite list of
 subspaces. The closed coefficient subscheme is constructed inside the

@@ -12,7 +12,6 @@
   product form (from `HN.prod_hilbert_infinite_mul_weilInf`, `HN.finprod_hilbert_finite_mul_weilV` and Weil's
   product formula `weilInf_mul_finprod_weilV`, as in `HN.hilbert_product_formula_nf`).
 -/
-import QuadFormsKB.Citation
 import QuadFormsKB.Analysis.LocalFourierNF
 import QuadFormsKB.Analysis.WeilIndexLocal
 import Mathlib.NumberTheory.NumberField.ProductFormula

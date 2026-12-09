@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.GroupCentres.AffineGroupCenterGroup
 import LocalDensityMass.Foundations.GroupSchemes.GroupCommutatorFamily
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGeometricPointDetection
 
 /-! Reduced coordinate detection constructs the whole centre factor from
 geometric commutation. The centre and receiving tests need not be reduced. -/

@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.KernelCharacterDifference
+import LocalDensityMass.Foundations.FlatDescent.AffineGaExtensionDescent
 
 /-! The arbitrary-kernel character produces a whole additive descent
 cocycle and its regular coordinate over the affine quotient. No Ga kernel,

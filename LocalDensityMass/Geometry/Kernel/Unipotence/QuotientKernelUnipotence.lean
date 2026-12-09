@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Kernel.Quotients.QuotientKernelCentrality
+import LocalDensityMass.Foundations.Unipotence.GeometricUnipotenceFromOrders
 
 /-! Quotient-kernel lifts transfer U two-group orders.
 The same reduced q-kernel is universally unipotent and has a closed unitriangular group embedding. Whole-kernel field points act unipotently

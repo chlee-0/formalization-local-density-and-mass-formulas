@@ -1,4 +1,6 @@
-import LocalDensityMass.Foundations.Representations.TwoGroupFixedVectors
+import Mathlib.LinearAlgebra.FiniteDimensional.Basic
+import Mathlib.LinearAlgebra.FreeModule.StrongRankCondition
+import Mathlib.RingTheory.Henselian
 
 /-! Finite-dimensional fixed spaces are detected by one finite family of actors. -/
 noncomputable section

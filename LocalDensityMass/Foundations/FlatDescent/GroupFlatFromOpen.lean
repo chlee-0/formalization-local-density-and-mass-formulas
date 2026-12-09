@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FlatDescent.TranslatedFlatOpen
+import LocalDensityMass.Geometry.Residual.ResidualFlatnessReduction
 
 /-! True source-TARGET translations and geometric point lifts propagate one
 nonempty flat target open. The existence of the flat open is not assumed proved. -/

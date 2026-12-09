@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.FlatOrthogonalGroup
-import LocalDensityMass.Geometry.Smoothening.DilatationSchemeFactorization
+import LocalDensityMass.Geometry.Smoothening.AffineDilatation
 import Mathlib.RingTheory.Ideal.Quotient.Nilpotent
 
 /-! Reduced equations of an integral reduction family. The chosen

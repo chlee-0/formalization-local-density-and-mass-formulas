@@ -1,4 +1,6 @@
-import LocalDensityMass.Foundations.FiniteGroups.IntegralCyclicScheme
+import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
+import Mathlib.LinearAlgebra.Vandermonde
+import Mathlib.RingTheory.AdjoinRoot
 
 /-! The integral polynomial root-of-unity algebra, with its evaluation
 splitting. No field or inverse of two is used. -/

@@ -1,4 +1,4 @@
-import LocalDensityMass.LocalDensity.Dyadic.Density
+import LocalDensityMass.Lattice.LocalLattice
 import Mathlib.LinearAlgebra.Matrix.Adjugate
 
 /-! Premises for the all-matrix Gram counting application of Hanke's

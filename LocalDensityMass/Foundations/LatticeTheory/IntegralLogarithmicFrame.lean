@@ -1,6 +1,5 @@
-import LocalDensityMass.Foundations.CotangentTheory.AffineInvariantDifferential
 import LocalDensityMass.Foundations.AffineGeometry.Points.UniversalPointBasic
-import LocalDensityMass.Geometry.Smoothening.GenericCotangentRank
+import LocalDensityMass.Geometry.Smoothening.SmootheningGroup
 
 /-! The same integral universal matrix and its inverse in the
 invariant differential frame. No Lie-lattice or local-DVR certificate. -/

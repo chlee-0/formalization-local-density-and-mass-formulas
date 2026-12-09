@@ -1,4 +1,6 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.FiniteKernelNeighborhood
+import LocalDensityMass.Foundations.AffineGeometry.Points.IdentityPointLocalization
+import LocalDensityMass.Geometry.Kernel.IdentityComponent.SpecialIdentityKernel
 
 /-! GLOBAL stage identity local ring and a finite-presentation
 smooth identity neighborhood, derived at same retained witnesses.

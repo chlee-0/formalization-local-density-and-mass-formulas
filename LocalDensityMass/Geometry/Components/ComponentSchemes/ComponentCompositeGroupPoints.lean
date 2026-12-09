@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentCoordinates
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentSplitCoordinates
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentFieldTowerGroup
 
 /-! Two-pullback group points and scalar recovery compatibility. Whole
 first projections identify the retained group laws on all test schemes. -/

@@ -1,7 +1,6 @@
 import LocalDensityMass.Lattice.CoactionAdaptedBasis
 import LocalDensityMass.Foundations.HopfAlgebras.CoactionCoefficientEvaluation
-import LocalDensityMass.Foundations.Unipotence.UnitriangularEmbeddingCriterionBasic
-import LocalDensityMass.Foundations.Unipotence.GeometricUnitriangularGroupFactor
+import LocalDensityMass.Foundations.Unipotence.UnitriangularCoordinateFactor
 
 /-! Entire base-field coaction equations give simultaneous matrices over
 all receiving algebras, before any density or geometric-point argument. -/

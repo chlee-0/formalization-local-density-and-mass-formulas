@@ -27,8 +27,6 @@ adelic group is $SO$ (connected; $\prod_\mathfrak p \mathrm{vol}(O(L_\mathfrak p
 between the $SO$- and $O$-masses is tracked in `mass_SO_eq_two_mul_mass`.
 -/
 import QuadFormsKB.Tamagawa.LocalVolume
-import QuadFormsKB.Lattices.Finite
-import QuadFormsKB.Lattices.ClassSet
 import QuadFormsKB.Analysis.NFLFunctions
 
 open NumberField IsDedekindDomain MulAction Matrix

@@ -1,7 +1,8 @@
 import LocalDensityMass.Invariants.CylinderFiniteParameters
 import LocalDensityMass.Invariants.CylinderBorelMeasure
 import LocalDensityMass.Invariants.FiniteExtensionCoordinateHaar
-import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.GramBorelComparison
+import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.GramCongruenceTopology
+import LocalDensityMass.Manuscript.Section08.LocalDensityInvariants
 
 /-! Centered coordinates on the Cho cylinder in `eq:smooth-model-density`. -/
 

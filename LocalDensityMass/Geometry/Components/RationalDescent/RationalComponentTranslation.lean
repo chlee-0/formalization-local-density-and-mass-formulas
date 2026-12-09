@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelLift
+import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
+import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic
 
 /-! A rational representative identifies its entire scheme fibre with
 the identity subgroup. No commutativity or group splitting is used. -/

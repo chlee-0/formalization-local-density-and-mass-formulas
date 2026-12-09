@@ -1,4 +1,6 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisGroupCore
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ReducedAffineGroupAlgebraBasic
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisDomainCore
 
 /-! Component labels determine the base-field projection as a
 map of groups. Detection retains the entire nonreduced source. -/

@@ -1,5 +1,4 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.PDCongruence
-import QuadFormsKB.Tamagawa.Measure.ProductSO
 
 /-!
 # The quotient measure on $PD^\times(\mathbb A_f)$ and the finite ratio $r_f$

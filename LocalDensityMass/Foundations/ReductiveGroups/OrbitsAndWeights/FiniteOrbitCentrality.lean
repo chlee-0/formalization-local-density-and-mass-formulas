@@ -1,9 +1,8 @@
+import LocalDensityMass.Foundations.ReductiveGroups.OrbitsAndWeights.ClosedOrbitConstancy
 import Mathlib.FieldTheory.IsAlgClosed.Basic
 import Mathlib.RingTheory.IntegralClosure.IsIntegralClosure.Basic
 import Mathlib.Algebra.Polynomial.Lifts
 import Mathlib.AlgebraicGeometry.Properties
-import LocalDensityMass.Foundations.ReductiveGroups.OrbitsAndWeights.FiniteOrbitCoefficients
-import LocalDensityMass.Foundations.ReductiveGroups.OrbitsAndWeights.ClosedOrbitConstancy
 
 /-! # O7: centrality from the same finite whole-stabilizer orbit
 

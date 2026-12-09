@@ -1,5 +1,4 @@
 import LocalDensityMass.MassFormula.LocalDeterminant
-import QuadFormsKB.Tamagawa.LocalOrbitalGlobal
 
 /-! Convergence on the completion bases in the Tamagawa product. -/
 

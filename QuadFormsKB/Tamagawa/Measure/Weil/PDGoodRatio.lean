@@ -1,6 +1,4 @@
-import QuadFormsKB.Tamagawa.Measure.LocalSO
 import QuadFormsKB.Tamagawa.Measure.Weil.PDMeasure
-import QuadFormsKB.Tamagawa.Measure.Weil.QuatTamagawa
 
 /-!
 # The good-place local ratios $r_v = 1$ for $PD^\times \cong SO(D^0)$

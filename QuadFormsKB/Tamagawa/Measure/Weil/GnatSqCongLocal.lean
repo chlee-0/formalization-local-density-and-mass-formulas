@@ -20,6 +20,7 @@ See Weil 1982, §3.7, p. 65 [unverified page].
 -/
 import QuadFormsKB.Tamagawa.Measure.Weil.QuatOneAdd
 import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqLocal
+import QuadFormsKB.Tamagawa.Measure.Weil.PDCongruence
 
 open Matrix NumberField IsDedekindDomain WithZero MeasureTheory Set
 open scoped ENNReal Quaternion

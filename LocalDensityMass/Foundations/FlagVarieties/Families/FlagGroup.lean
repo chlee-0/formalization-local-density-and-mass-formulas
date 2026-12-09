@@ -1,6 +1,7 @@
 import LocalDensityMass.Foundations.FlagVarieties.Families.CompleteFlag
 import LocalDensityMass.Foundations.FlagVarieties.SchemeFlagGroup
 import LocalDensityMass.Foundations.Unipotence.ClosedSubgroupSolvableSeries
+import LocalDensityMass.Foundations.FlagVarieties.Families.FlagStabilizer
 
 /-! Same entire closed coefficient flag stabilizers are group
 schemes for ANY finite list. Both old chosen Borel isomorphism fields are group

@@ -105,9 +105,12 @@ universe u
 variable {A B : Type u} [CommRing A] [CommRing B] [Algebra A B] [IsNoetherianRing A]
 variable {N s : ℕ} (G : Algebra.Generators A B (Fin N))
   (a : Fin s ↪ Fin (equations G).1) (c : Fin s ↪ Fin N)
-local instance finiteQuotientCommRing : CommRing (Quotient G a) := Ideal.Quotient.commRing _
-local instance finiteChartCommRing : CommRing (Ambient G a c) :=
-  inferInstanceAs (CommRing (Localization.Away (minorImage G a c)))
+@[reducible] def finiteQuotientCommRing : CommRing (Quotient G a) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.quotientCommRing G a
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.quotientCommRing
+@[reducible] def finiteChartCommRing : CommRing (Ambient G a c) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.ambientCommRing G a c
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.ambientCommRing
 
 /-- Noetherianity of the same smooth chart derives finite old kernel generators. -/
 theorem exists_old_kernel_generators : ∃ t : ℕ, ∃ x : Fin t → Ambient G a c,
@@ -135,11 +138,18 @@ theorem oldKernelGenerators_mem (i : Fin (oldKernelGeneratorCount G a c)) :
 variable [IsDomain A] [CategoryTheory.GrpObj (affine (A := A) B)]
 attribute [local instance] CategoryTheory.Over.cartesianMonoidalCategory
 variable (k : Type u) [Field k] [Algebra A k]
-local instance finiteClosureAlgebra : Algebra A (AlgebraicClosure k) :=
-  ((algebraMap k (AlgebraicClosure k)).comp (algebraMap A k)).toAlgebra
-local instance finiteClosureAlgebraK : Algebra k (AlgebraicClosure k) := AlgebraicClosure.instAlgebra k
-local instance finiteClosureSMulA : SMul A (AlgebraicClosure k) := Algebra.toSMul
-local instance finiteClosureSMulk : SMul k (AlgebraicClosure k) := Algebra.toSMul
+@[reducible] def finiteClosureAlgebra : Algebra A (AlgebraicClosure k) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebra k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebra
+@[reducible] def finiteClosureAlgebraK : Algebra k (AlgebraicClosure k) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebraK k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebraK
+@[reducible] def finiteClosureSMulA : SMul A (AlgebraicClosure k) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulA k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulA
+@[reducible] def finiteClosureSMulk : SMul k (AlgebraicClosure k) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulk k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulk
 local instance finiteClosureTower : IsScalarTower A k (AlgebraicClosure k) :=
   IsScalarTower.of_algebraMap_eq (fun _ => rfl)
 variable (F : Type u) [Field F] [Algebra A F] [IsFractionRing A F] (π : A)

@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentCounitAntipode
+import LocalDensityMass.Foundations.FlatDescent.TensorFixedScalarDescent
 
 /-! Mixed-factor scalar recovery, needed for the triple tensor. -/
 noncomputable section

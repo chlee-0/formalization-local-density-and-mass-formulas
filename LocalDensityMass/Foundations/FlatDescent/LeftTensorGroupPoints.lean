@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.FlatDescent.LeftTensorGroupIso
-import LocalDensityMass.Foundations.Unipotence.UnitriangularCoordinateFactor
+import LocalDensityMass.Foundations.FiniteGroups.IntegralCyclicScheme
 
 /-! Left scalar tensor group and whole affine test-point square. -/
 noncomputable section

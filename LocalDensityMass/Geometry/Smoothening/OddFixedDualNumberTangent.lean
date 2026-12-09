@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Smoothening.OddFixedQuadraticCotangent
+import LocalDensityMass.Geometry.Smoothening.QuadraticDualNumberTangent
 
 /-! Scalar epsilon extraction keeps the fixed vector exactly, in
 addition to every quadratic derivative and diagonal equation. -/

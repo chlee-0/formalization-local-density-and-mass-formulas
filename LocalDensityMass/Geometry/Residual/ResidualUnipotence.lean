@@ -1,5 +1,3 @@
-import LocalDensityMass.Foundations.Representations.SchemeLinearRepresentation
-import LocalDensityMass.Geometry.Kernel.Unipotence.KernelUnipotenceBasic
 import LocalDensityMass.Geometry.Residual.ResidualKappaUnitriangular
 
 noncomputable section

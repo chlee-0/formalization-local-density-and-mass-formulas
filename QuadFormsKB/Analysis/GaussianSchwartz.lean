@@ -6,7 +6,6 @@ generalized from the real rate `1/2` to a complex rate `b` with `0 < Re b`. The 
 `exists_bound_pow_mul_exp_neg_mul_of_nonneg` and the iterated-derivative computation are adapted from
 Sphere-Packing-Lean (Apache-2.0), `SpherePacking/Dim24/Uniqueness/Rigidity/Classify/EvenUnimodular/ThetaTransform.lean`.
 -/
-import QuadFormsKB.Citation
 import Mathlib.Algebra.Order.Archimedean.Real.Hom
 import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
 import Mathlib.Analysis.LocallyConvex.AbsConvexOpen

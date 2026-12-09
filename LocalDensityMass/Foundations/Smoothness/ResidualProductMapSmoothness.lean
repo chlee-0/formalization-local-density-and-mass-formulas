@@ -1,4 +1,3 @@
-import LocalDensityMass.Geometry.Residual.ResidualProductSmoothDescent
 import LocalDensityMass.Geometry.Residual.ResidualProductSurjectivitySmoothness
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.ResidualReducedKernelUniversalSmoothness
 

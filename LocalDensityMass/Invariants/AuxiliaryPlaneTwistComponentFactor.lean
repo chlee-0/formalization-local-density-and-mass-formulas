@@ -1,6 +1,4 @@
 import LocalDensityMass.Invariants.HyperbolicResidueEvaluation
-import LocalDensityMass.Geometry.Components.KernelComparison.KernelComponentMapCore
-import LocalDensityMass.Geometry.Components.RationalDescent.FiniteEtaleComponentQuotient
 
 /-! In Lemma 7.9 (`lem:auxiliary-plane-twist`), the ordered extension transports
 the relation on the reduced-kernel components. The normalized plane reflections

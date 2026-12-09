@@ -1,6 +1,7 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupKernelDomainIso
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineExtensionCoordinates
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.DescendedKernelCharacterCocycle
+import LocalDensityMass.Foundations.FlatDescent.AffineFieldFlatness
 
 /-! Affine relative action and whole original/kernels.
 The unit fibre itself supplies the TOP kernel square. -/

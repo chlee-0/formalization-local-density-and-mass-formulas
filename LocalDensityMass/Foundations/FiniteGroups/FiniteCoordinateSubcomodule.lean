@@ -1,5 +1,6 @@
-import LocalDensityMass.Foundations.HopfAlgebras.AffineGroupCoalgebra
 import LocalDensityMass.Foundations.FlatDescent.TensorFunctionalSlice
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-! Finite coordinate subcomodules from the entire coalgebra law. Slices use
 ALL linear functionals, not only field-valued algebra points. -/

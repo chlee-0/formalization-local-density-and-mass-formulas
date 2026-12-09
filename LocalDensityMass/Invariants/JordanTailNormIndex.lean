@@ -1,4 +1,3 @@
-import LocalDensityMass.Lattice.JordanRanks
 import LocalDensityMass.Invariants.NormCongruenceIndex
 import Mathlib.Algebra.BigOperators.Ring.Finset
 

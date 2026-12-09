@@ -1,5 +1,4 @@
 import QuadFormsKB.Tamagawa.SphericalLocal
-import QuadFormsKB.Literature.HasseNorm.SquareClasses
 import QuadFormsKB.Weil.ProductFormulas
 
 /-!

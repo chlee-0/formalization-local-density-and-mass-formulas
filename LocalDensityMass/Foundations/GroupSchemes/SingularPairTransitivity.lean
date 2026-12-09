@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticSymmetryCorrections
 import LocalDensityMass.Foundations.GroupSchemes.SingularPartnerTransitivity
+import LocalDensityMass.Foundations.OrthogonalGroups.EvenPolarNondegeneracyBasic
 
 /-! Characteristic-two singular-vector and ordered-pair transport in
 the same full quadratic group, without splitness or orbit certificates.

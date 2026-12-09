@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.NilpotentBorelInductionIH
-import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelCentreCentrality
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelPositiveDimension
 
 /-! # O10: the Milne 17.28 induction and its centralizer application in characteristic two

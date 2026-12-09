@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGroup
-import LocalDensityMass.Foundations.OrthogonalGroups.IsometryAlgebraMapBasic
 
 /-! Complete integral point hom and coordinates, including both
 local geometric instances and the full context. -/

@@ -1,9 +1,7 @@
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryNonreducedWitt
-import LocalDensityMass.Foundations.Unipotence.WittTwoDiagonalObstruction
-import LocalDensityMass.Foundations.Unipotence.NonreducedProductQuotientWitt
-import LocalDensityMass.Foundations.Unipotence.IdentityCentralVerschiebungHereditary
 import LocalDensityMass.Foundations.Unipotence.GaQuotientExtensionWitt
 import LocalDensityMass.Foundations.Unipotence.FiniteGaExtensionComparison
+import LocalDensityMass.Geometry.Components.RationalDescent.IdentityCentralPrimitiveFrobenius
 
 /-! Whole Witt obstruction on closed subgroups of the E.
 N may be nonreduced. Zero V,coordinates,group structure of the canonical

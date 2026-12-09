@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.Unipotence.PolynomialCocyclePoints
-import LocalDensityMass.Geometry.Smoothening.AdditiveGroupScheme
+import LocalDensityMass.Foundations.Smoothness.AffineEtaleReduction
 import Mathlib.Tactic.FinCases
 
 /-! The literal polynomial cocycle extension represented on every scheme.

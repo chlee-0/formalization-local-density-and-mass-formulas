@@ -1,4 +1,4 @@
-import LocalDensityMass.Invariants.NormIndexAtScale
+import LocalDensityMass.Invariants.NormCongruenceIndex
 import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 
 /-! Finite-sum comparison for the volume exponent N. -/

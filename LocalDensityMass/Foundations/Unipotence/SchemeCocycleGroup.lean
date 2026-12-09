@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.Unipotence.SchemeCocycleGroupPoints
-import LocalDensityMass.Geometry.Smoothening.ProductGroupSchemesBasic
 
 /-! Represented group on the same H x Ga, with both projections.
 This is the cocycle law, not a product group-law splitting. -/

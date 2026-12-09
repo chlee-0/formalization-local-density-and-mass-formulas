@@ -1,6 +1,5 @@
 import LocalDensityMass.MassFormula.GanYuGramFibres
 import LocalDensityMass.MassFormula.GanYuOddLocalFactor
-import LocalDensityMass.LocalDensity.Odd.WeightedGramScalarFibres
 import LocalDensityMass.Geometry.Smoothening.OrthogonalTangentRank
 
 /-! Decompose the literal polynomial solutions by their full bilinear Gram error. -/

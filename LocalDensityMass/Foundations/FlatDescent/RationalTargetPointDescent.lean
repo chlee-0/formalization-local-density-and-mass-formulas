@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FlatDescent.RationalPointScalarDescent
+import LocalDensityMass.Foundations.AffineGeometry.Points.TargetPointLabels
 
 /-! Rational target group points descend from OLD-CLOSURE Galois-fixed
 points through same invariant algebra and whole source recovery. -/

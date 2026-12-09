@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Smoothening.AffineDilatationGenericFiber
+import LocalDensityMass.Geometry.Smoothening.AffineDilatationChain
 import Mathlib.AlgebraicGeometry.Group.Smooth
 
 /-! Smooth geometric reduction centers of the subgroup chains. Reducedness,

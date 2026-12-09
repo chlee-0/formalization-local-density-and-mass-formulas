@@ -1,5 +1,5 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.ScalarBilinearKernel
-import LocalDensityMass.Geometry.Smoothening.QuadraticOrthogonalCotangent
+import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticOrthogonalScheme
 import Mathlib.Algebra.CharP.Reduced
 
 /-! Odd-factor scheme preparation: whole radical-line action over all algebras.

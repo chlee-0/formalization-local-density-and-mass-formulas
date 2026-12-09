@@ -1,6 +1,4 @@
 import LocalDensityMass.Geometry.Smoothening.GenericCotangentRank
-import LocalDensityMass.Foundations.CommutativeAlgebra.AugmentationIdealGeneration
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.GenericIdentityLocalization
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem
 
 /-! The cotangent-rank upper bound for local dimension. Local Nakayama and

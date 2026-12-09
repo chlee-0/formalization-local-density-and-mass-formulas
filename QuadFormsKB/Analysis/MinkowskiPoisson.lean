@@ -1,5 +1,7 @@
-import QuadFormsKB.Analysis.DifferentLocal
 import QuadFormsKB.Analysis.LatticePoisson
+import Mathlib.NumberTheory.NumberField.Discriminant.Basic
+import Mathlib.RingTheory.DedekindDomain.Different
+import Mathlib.RingTheory.SimpleRing.Principal
 
 /-!
 # Poisson summation over a fractional ideal in $F_\infty$

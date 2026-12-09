@@ -16,7 +16,6 @@ maximal orders $\mathcal O_v$ only).
 
 See Weil 1982, §3.7(a) and Thm. 3.7.1 ($m = 3$); Voight 2021, Thm. 26.5.4 (Eichler) — the comparison is Weil's.
 -/
-import QuadFormsKB.Tamagawa.Quaternion
 import QuadFormsKB.Tamagawa.QuaternionZeta
 import Mathlib.NumberTheory.NumberField.ProductFormula
 

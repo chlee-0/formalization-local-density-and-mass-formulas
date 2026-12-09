@@ -41,14 +41,13 @@ See A. Weil, *Adeles and Algebraic Groups* (1982), §4.3, Lemma 4.3.2 and its pr
 decomposition $Z_\mathfrak p(s) = q^{-m}(q^m - 1 - N_1) + \sum_{\nu\ge 1}q^{-\nu s}(q^{-m\nu}N_\nu - q^{-m(\nu+1)}N_{\nu+1})$ is Weil's,
 there at good places); J. Igusa, *An Introduction to the Theory of Local Zeta Functions* (2000), Ch. 8, 10 [unverified].
 -/
-import QuadFormsKB.Citation
 import QuadFormsKB.LocalDensity.NFBridge
 import QuadFormsKB.Analysis.LocalFourierNF
+import QuadFormsKB.LocalDensity.DVRDepth
 import Mathlib.NumberTheory.Padics.RingHoms
 import Mathlib.Topology.Algebra.Ring.Compact
 import Mathlib.Topology.Connected.Separation
 import Mathlib.Topology.MetricSpace.Ultra.TotallySeparated
-import QuadFormsKB.LocalDensity.DVRDepth
 
 open IsDedekindDomain NumberField MeasureTheory WithZero Filter Topology
 open QuadFormsKB.Analysis

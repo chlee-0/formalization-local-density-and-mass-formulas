@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.GroupCentres.EtaleCenterGroup
+import LocalDensityMass.Foundations.GroupCentres.EtaleReductionCenter
 import Mathlib.FieldTheory.Finite.Basic
 
 /-! Exact field-isomorphism formation and semilinear descent data for the same

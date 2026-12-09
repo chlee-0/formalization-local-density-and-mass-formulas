@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Residual.ResidualFiniteSlices
+import Mathlib.Algebra.MvPolynomial.Basic
+import Mathlib.RingTheory.Ideal.Defs
 
 /-! Finite divisibility control for polynomial exponents.
 This is support control, not a monomial order or a Groebner basis certificate. -/

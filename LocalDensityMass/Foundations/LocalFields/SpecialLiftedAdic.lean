@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.LocalFields.LiftedAdicComparison
+import LocalDensityMass.Foundations.FiniteGroups.SpecialSecondOrder
 
 /-! Filtered quotient and completed reverse maps at the same points.
 Higher-order inverse and source domain/smoothness are not assumed. -/

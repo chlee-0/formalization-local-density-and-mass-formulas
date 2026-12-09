@@ -1,4 +1,3 @@
-import LocalDensityMass.LocalDensity.Odd.GramIdentityChart
 import LocalDensityMass.LocalDensity.Odd.GramTransverseProductTranslation
 import LocalDensityMass.Lattice.GramCountStabilization
 

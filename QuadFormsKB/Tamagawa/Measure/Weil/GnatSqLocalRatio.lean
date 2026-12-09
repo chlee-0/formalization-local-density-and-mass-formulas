@@ -13,7 +13,8 @@ i.e. Weil's local ratio $r_v = |ab|_v^{-3}$ between $\mu_P$ (through $P\cong\mat
 
 See Weil 1982, §2.3, Thm 2.3.1 [unverified page].
 -/
-import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqBox
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatNSLocal
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqSOLocal
 
 open MeasureTheory Set NumberField IsDedekindDomain WithZero
 open scoped ENNReal

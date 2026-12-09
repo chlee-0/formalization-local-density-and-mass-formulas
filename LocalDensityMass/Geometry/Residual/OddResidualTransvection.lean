@@ -1,4 +1,6 @@
 import LocalDensityMass.Geometry.Residual.ResidualRadicalVector
+import LocalDensityMass.Foundations.OrthogonalGroups.RadicalTransvectionLift
+import LocalDensityMass.Geometry.Residual.GeometricResidualSymmetryImage
 
 /-! Same product phi lifts every odd-factor quotient transvection:
 normalized geometric radical vector, shift, both full matrices and

@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ClosedSubgroupLine
-import LocalDensityMass.Foundations.CotangentTheory.AdaptedSubspaceLine
 import LocalDensityMass.Foundations.FlatDescent.ClosedGaTensor
 
 /-! The constructed adapted alternating line detects the given closed Ga

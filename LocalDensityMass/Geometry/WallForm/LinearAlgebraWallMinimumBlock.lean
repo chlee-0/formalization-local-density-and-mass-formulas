@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.WallForm.WallForm
+import LocalDensityMass.Foundations.LocalFields.IdealValuation
 
 /-! Minimal-scale line/plane selection for the entire nonsymmetric Wall form.
 All divided coefficients come from divisibility in the domain. -/

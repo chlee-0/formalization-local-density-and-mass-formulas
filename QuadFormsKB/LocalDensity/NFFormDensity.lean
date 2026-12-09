@@ -27,7 +27,6 @@ prime $\mathfrak p$ = `v`).
 -/
 import QuadFormsKB.LocalDensity.FormDensitySelf
 import QuadFormsKB.LocalDensity.NFBridge
-import QuadFormsKB.LocalDensity.NFLocalGeneral
 import QuadFormsKB.Siegel.Genus
 
 open NumberField IsDedekindDomain Filter Matrix

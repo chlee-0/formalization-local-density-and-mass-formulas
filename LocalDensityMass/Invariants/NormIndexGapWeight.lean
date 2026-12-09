@@ -1,10 +1,5 @@
 import LocalDensityMass.Invariants.NormIndexGapOdd
-import LocalDensityMass.Invariants.NormIndexGap
-import LocalDensityMass.Lattice.ScalarWeightFormula
 import LocalDensityMass.Foundations.OrthogonalGroups.RadicalInvariants
-import LocalDensityMass.Lattice.OrthogonalSums
-import LocalDensityMass.Foundations.LatticeTheory.FundamentalGap
-import LocalDensityMass.Invariants.QuadraticDefect
 
 /-! The lower weight bound and weight equality in the Jordan gap. -/
 noncomputable section

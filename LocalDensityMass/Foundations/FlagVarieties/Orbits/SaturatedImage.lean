@@ -1,6 +1,6 @@
 import LocalDensityMass.Foundations.GroupSchemes.ProjectiveSaturatedImage
 import LocalDensityMass.Foundations.FlagVarieties.Orbits.SaturatedOrbit
-import LocalDensityMass.Foundations.FlagVarieties.Families.LineCharacter
+import LocalDensityMass.Foundations.FlagVarieties.Orbits.PuncturedCone
 
 /-! Finite-type geometry, constructible whole images and rational lifts
 for the same scalar-saturated cone and punctured orbits. -/

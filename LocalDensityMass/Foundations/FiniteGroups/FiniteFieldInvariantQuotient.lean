@@ -2,6 +2,8 @@ import LocalDensityMass.Foundations.AffineGeometry.Morphisms.NoetherianAffineGro
 import LocalDensityMass.Geometry.Kernel.Unipotence.AffineUnipotentIso
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupKernelPair
 import LocalDensityMass.Geometry.Kernel.IdentityComponent.GroupKernelGlobalDimension
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.RightInvariantAffineGroup
+import LocalDensityMass.Foundations.Representations.AffineRepresentationCoaction
 
 /-! Geometry of the normal invariant quotient of an arbitrary smooth
 affine group over a finite field. Finite type and faithful flatness are derived

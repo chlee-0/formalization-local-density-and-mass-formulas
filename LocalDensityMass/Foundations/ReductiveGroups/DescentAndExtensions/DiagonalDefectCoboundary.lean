@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.TwistedDefectDescent
-import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.DiagonalizableTwoCocyclePoints
 
 /-! # The coboundary of the descended defect on `D(X)` (background for Milne 17.61)
 

@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.Unipotence.UnitriangularEmbeddingCriterionBasic
 import LocalDensityMass.Foundations.Representations.CharacteristicTwoUnipotence
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelBasic
 
 /-! Literal unitriangular entries give a uniform characteristic-two exponent
 on ALL algebra/scheme tests, including zero rings and dimension zero. -/

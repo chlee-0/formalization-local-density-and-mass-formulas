@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.FiniteGroups.FiniteTraceZeroCount
 import LocalDensityMass.Lattice.FiniteTraceGivenBasis
 import LocalDensityMass.Lattice.HyperbolicPairCount
 

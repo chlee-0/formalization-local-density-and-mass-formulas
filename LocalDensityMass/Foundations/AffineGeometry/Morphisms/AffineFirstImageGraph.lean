@@ -1,6 +1,7 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.AffineFirstImageKernel
 import LocalDensityMass.Foundations.Unipotence.SchemeCocycleExtension
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGraphPushout
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.KernelCharacterCocycleGroup
 
 /-! The first-image quotient supplies its bottom cocycle
 group,whole graph kernel and lower Ga extension. No bottom certificate. -/

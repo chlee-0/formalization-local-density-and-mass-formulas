@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.WallForm.GenericPhysicalWallLog
+import LocalDensityMass.Foundations.AffineGeometry.Points.GenericNormPoint
+import LocalDensityMass.LocalDensity.Dyadic.GenericPhysicalLieImage
 
 /-! Conjugation step of the physical rho(JL) argument.
 The Point Gram/inverse laws and outer-product APIs

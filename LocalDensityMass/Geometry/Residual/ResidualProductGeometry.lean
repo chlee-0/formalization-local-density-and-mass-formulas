@@ -1,6 +1,7 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentResidueGeometryBasic
 import LocalDensityMass.Foundations.FiniteGroups.FiniteAffineProducts
 import LocalDensityMass.Geometry.Residual.ResidualQuadraticGeometryBasic
+import LocalDensityMass.Geometry.Residual.ResidualProduct
 
 /-! Affineness and finite type of the same residual product and source.
 These properties are derived from the retained schemes and carrier rings. -/

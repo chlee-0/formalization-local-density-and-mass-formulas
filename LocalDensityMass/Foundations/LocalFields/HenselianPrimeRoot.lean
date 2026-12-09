@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.ResidualKernelPrimeField
+import Mathlib.RingTheory.Henselian
 
 /-! Simple-root Hensel lifts and uniqueness for primitive prime roots.
 Exact scalar order is proved; group-scheme torsion lifting remains separate. -/

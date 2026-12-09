@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FlagVarieties.GraphSheafChartCocycle
+import LocalDensityMass.Foundations.FlagVarieties.GraphSheafTransitionTestChange
 
 /-! The global kernel of all old chart quotient tests in the same ambient carrier.
 Its local comparison maps do not yet assert that chart restriction is an isomorphism. -/

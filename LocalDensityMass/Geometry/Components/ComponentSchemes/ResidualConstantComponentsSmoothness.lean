@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ConstantComponentRecoveryCore
 import LocalDensityMass.Geometry.Components.KernelComparison.ComponentSequenceSmoothnessAndCentre
+import LocalDensityMass.Manuscript.Section04.ConstantComponentScheme
 
 /-! The same H component quotient is a constant group
 scheme, via the surjective ambient component arrow and Cho

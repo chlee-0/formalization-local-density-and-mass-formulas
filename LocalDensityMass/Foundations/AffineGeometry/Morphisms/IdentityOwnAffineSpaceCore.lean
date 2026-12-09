@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Kernel.Unipotence.UnipotentAffineSpace
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.KernelIdentitySmooth
 import LocalDensityMass.Geometry.Kernel.Unipotence.IdentityKernelUnipotenceBasic
 
 /-! Affine-space comparison for same U0 and its finite scheme dimension. The numerical d-dim H formula remains separate. -/

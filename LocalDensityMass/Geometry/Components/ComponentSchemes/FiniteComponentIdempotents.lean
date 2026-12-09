@@ -1,4 +1,7 @@
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentFiniteSupport
+import Mathlib.RingTheory.Etale.Pi
+import Mathlib.RingTheory.Henselian
+import Mathlib.RingTheory.Spectrum.Prime.Topology
+import Mathlib.Topology.Metrizable.Basic
 
 /-! Finite clopen component partitions give complete orthogonal
 idempotents in the ring itself, without reducedness or a component certificate. -/

@@ -1,4 +1,6 @@
-import LocalDensityMass.Foundations.AffineGeometry.Points.GenericNormPoint
+import LocalDensityMass.Foundations.CotangentTheory.GenericLocalDerivation
+import LocalDensityMass.Geometry.WallForm.WallMinimumBlock
+import LocalDensityMass.Lattice.GenericPairingRange
 
 /-! Source eq3f logarithmic differentiation in same generic local ring.
 The integral Y clears pi^s before tensor/exterior comparison. -/

@@ -1,5 +1,7 @@
-import QuadFormsKB.Tamagawa.Measure.Weil.GnatBaseChange
-import QuadFormsKB.Tamagawa.Measure.Weil.MuTamSOCorollaries
+import QuadFormsKB.Tamagawa.Measure.Weil.CovolumeTransport
+import QuadFormsKB.Tamagawa.Measure.Weil.GLScaling
+import QuadFormsKB.Tamagawa.TernaryCovolNF
+import QuadFormsKB.Tamagawa.TernarySOMassNF
 
 /-!
 # Reduction to a named input: $\tau(SO_4) = 2$ and `RankFourUnitSiegel F` from Weil's measure comparison for

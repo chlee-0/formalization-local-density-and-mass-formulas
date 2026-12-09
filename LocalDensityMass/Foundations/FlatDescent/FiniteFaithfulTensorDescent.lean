@@ -1,4 +1,7 @@
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.ResidualKernelFiniteness
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalMapBasic
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupKernelPair
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
+import Mathlib.CategoryTheory.Limits.Shapes.Connected
 
 /-! Whole module finiteness descends by finite tensor generators and
 faithful reflection of a finite-generator surjection. -/

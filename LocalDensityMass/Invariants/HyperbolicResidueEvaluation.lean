@@ -1,7 +1,5 @@
 import LocalDensityMass.Invariants.HyperbolicBlockActionTransport
 import LocalDensityMass.Invariants.HyperbolicGroupTransport
-import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticDomainMapBasic
-import LocalDensityMass.Lattice.HyperbolicResidueExtension
 
 /-! Residue-stage evaluations under integral transport and ordered extension. -/
 

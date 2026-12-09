@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelConjugacy
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.CentralizerSolvableExit
 
 /-! # The stabilizer component is a conjugate of the Borel (background for Milne 17.61(a))

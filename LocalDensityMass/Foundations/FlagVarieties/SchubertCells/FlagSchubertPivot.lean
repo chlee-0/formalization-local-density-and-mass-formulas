@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertGlobal
+import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertMinors
 
 /-! Whole pivot-minor ideals over arbitrary commutative rings.
 The affine pivot-open and its classifier Iso are not asserted here. -/

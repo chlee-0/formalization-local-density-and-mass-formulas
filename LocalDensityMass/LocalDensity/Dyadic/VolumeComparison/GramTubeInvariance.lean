@@ -1,6 +1,5 @@
 import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.GramTubeAction
 import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.GramTubeMeasure
-import LocalDensityMass.LocalDensity.Odd.GramTransverseIsometryTranslation
 
 /-! Left invariance of the normalized tube projection in the Cho comparison
 of `eq:smooth-model-density`. -/

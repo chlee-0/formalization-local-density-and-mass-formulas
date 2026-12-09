@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.GroupSchemes.FunctionGroupRecovery
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentFieldTowerCoordinates
 
 /-! Full right scalar recovery of finite-function coordinates.
 Identity and tower coherence retain every field coefficient and index value. -/

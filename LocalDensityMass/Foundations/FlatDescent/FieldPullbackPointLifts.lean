@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FlatDescent.GroupFlatFromOpen
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.GroupFiberNeighborhood
 
 /-! The pullback adjunction converts OLD field-test preimages into
 unit-valued points of the same source-TARGET field fibres. -/

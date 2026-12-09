@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.FiniteGroups.FiniteCapture
-import LocalDensityMass.Foundations.FlatDescent.StableTensorLower
 import LocalDensityMass.Foundations.GroupSchemes.ResidueUnit
 import LocalDensityMass.Foundations.GroupSchemes.WholeRhoModelIso
 

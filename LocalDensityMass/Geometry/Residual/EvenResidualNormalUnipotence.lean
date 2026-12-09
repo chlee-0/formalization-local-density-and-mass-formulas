@@ -1,4 +1,7 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.EvenOrthogonalNormalFixedSpace
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.ReducedFullPointCoordinates
+import LocalDensityMass.Foundations.OrthogonalGroups.EvenPolarNondegeneracyBasic
+import LocalDensityMass.Foundations.Unipotence.UnitriangularTwoPower
 
 /-! Regular even residual factors exclude normal unitriangular images.
 Normality is in the full factor. The H0 identity-factor comparison is not assumed

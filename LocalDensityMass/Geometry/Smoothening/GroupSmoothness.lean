@@ -1,4 +1,6 @@
 import LocalDensityMass.Geometry.Smoothening.GroupSmoothDescent
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.IdentityNeighborhood
+import LocalDensityMass.Invariants.ZeroDefectDifferentials
 
 /-! Whole source-group smoothness over A at zero identity defect.
 Every complete-DVR source constructs the neighborhood and all flat/fibre/

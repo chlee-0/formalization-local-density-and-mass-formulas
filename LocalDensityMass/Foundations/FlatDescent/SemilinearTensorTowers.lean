@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.FiniteGroups.SemilinearCoordinates
+import LocalDensityMass.Foundations.FiniteGroups.SemilinearRecoveryCoordinates
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentFieldTowerCoordinates
 
 /-! Compatible field automorphisms commute with the same whole tensor inclusion
 and its recovered coordinates. The only compatibility premise is the

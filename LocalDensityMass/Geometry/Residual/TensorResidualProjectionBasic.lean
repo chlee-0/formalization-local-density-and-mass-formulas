@@ -1,4 +1,3 @@
-import LocalDensityMass.Geometry.Residual.ScalarResidualQuotientBasic
 import LocalDensityMass.Lattice.UnramifiedLatticeBaseChange
 
 /-! Quotient descent of the same norm tensor action. The

@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelCentreComponent
-import LocalDensityMass.Foundations.GroupCentres.GeometricCenterFactor
 import TauCeti.Algebra.AlgebraicGroup.Center.Basic
 import TauCeti.Algebra.AlgebraicGroup.Hopf.CentralPoint
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Quotient.Basic

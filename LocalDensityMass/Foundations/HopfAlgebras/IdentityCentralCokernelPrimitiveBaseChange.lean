@@ -1,9 +1,6 @@
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryCokernelPrimitiveBaseChange
-import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveBaseChange
-import LocalDensityMass.Geometry.Smoothening.HopfSkewPrimitiveNormalization
-import LocalDensityMass.Foundations.HopfAlgebras.FiniteCoalgebraDualNumbers
-import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 import LocalDensityMass.Foundations.GroupSchemes.IdentityCentralEnvelopingCokernel
+import Mathlib.RingTheory.HopfAlgebra.TensorProduct
 
 /-! Same Q has zero primitives after every scalar extension.
 No extension/primitive-free/FT/duality/quotient certificate is supplied. -/

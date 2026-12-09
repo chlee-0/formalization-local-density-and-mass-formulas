@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.CotangentTheory.LocalConormalCoordinates
+import LocalDensityMass.Geometry.Smoothening.IdentityJacobianCotangent
 
 /-! Identity-compatible neighborhoods for selected conormal coordinates.
 The additional localization retains the same integral augmentation. No full
@@ -15,26 +16,42 @@ attribute [local instance] Algebra.TensorProduct.rightAlgebra
 variable {N s : ℕ} (G : Algebra.Generators A B (Fin N))
   (a : Fin s ↪ Fin (equations G).1) (c : Fin s ↪ Fin N)
 variable (k : Type u) [Field k] [Algebra A k]
-local instance identityNeighborhoodClosureAlgebra : Algebra A (AlgebraicClosure k) :=
-  ((algebraMap k (AlgebraicClosure k)).comp (algebraMap A k)).toAlgebra
-local instance identityNeighborhoodClosureAlgebraK : Algebra k (AlgebraicClosure k) := AlgebraicClosure.instAlgebra k
-local instance identityNeighborhoodClosureSMulA : SMul A (AlgebraicClosure k) := Algebra.toSMul
-local instance identityNeighborhoodClosureSMulk : SMul k (AlgebraicClosure k) := Algebra.toSMul
+@[reducible] def identityNeighborhoodClosureAlgebra : Algebra A (AlgebraicClosure k) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebra k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebra
+@[reducible] def identityNeighborhoodClosureAlgebraK : Algebra k (AlgebraicClosure k) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebraK k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebraK
+@[reducible] def identityNeighborhoodClosureSMulA : SMul A (AlgebraicClosure k) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulA k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulA
+@[reducible] def identityNeighborhoodClosureSMulk : SMul k (AlgebraicClosure k) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulk k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulk
 local instance identityNeighborhoodClosureTower : IsScalarTower A k (AlgebraicClosure k) :=
   IsScalarTower.of_algebraMap_eq (fun _ => rfl)
-local instance identityNeighborhoodQuotientCommRing : CommRing (Quotient G a) := Ideal.Quotient.commRing _
-local instance identityNeighborhoodAmbientCommRing : CommRing (Ambient G a c) :=
-  inferInstanceAs (CommRing (Localization.Away (minorImage G a c)))
-local instance identityNeighborhoodCenterCommRing : CommRing (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) :=
-  Ideal.Quotient.commRing _
-local instance identityNeighborhoodCenterSMul : SMul (DescendedCenterRing (A := A) B k (AlgebraicClosure k))
-    (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) := ⟨(· * ·)⟩
-local instance identityNeighborhoodCenterDistrib : DistribMulAction
+@[reducible] def identityNeighborhoodQuotientCommRing : CommRing (Quotient G a) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.quotientCommRing G a
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.quotientCommRing
+@[reducible] def identityNeighborhoodAmbientCommRing : CommRing (Ambient G a c) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.ambientCommRing G a c
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.ambientCommRing
+@[reducible] def identityNeighborhoodCenterCommRing : CommRing (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.centerCommRing B k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.centerCommRing
+@[reducible] def identityNeighborhoodCenterSMul : SMul (DescendedCenterRing (A := A) B k (AlgebraicClosure k))
+    (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.centerSMul B k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.centerSMul
+@[reducible] def identityNeighborhoodCenterDistrib : DistribMulAction
     (DescendedCenterRing (A := A) B k (AlgebraicClosure k))
     (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) :=
-  (Semiring.toModule : Module _ _).toDistribMulAction
-local instance identityNeighborhoodCenterModule : Module (DescendedCenterRing (A := A) B k (AlgebraicClosure k))
-    (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) := Semiring.toModule
+  LocalDensityMass.IdentityJacobianChart.Canonical.centerDistrib B k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.centerDistrib
+@[reducible] def identityNeighborhoodCenterModule : Module (DescendedCenterRing (A := A) B k (AlgebraicClosure k))
+    (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.centerModule B k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.centerModule
 
 
 variable [Fintype k]

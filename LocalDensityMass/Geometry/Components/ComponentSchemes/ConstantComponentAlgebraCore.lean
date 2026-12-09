@@ -1,5 +1,4 @@
 import LocalDensityMass.Manuscript.Section04.ReflectionGeneration
-import LocalDensityMass.Geometry.Components.ComponentSchemes.FiniteFunctionComponentGroupCore
 
 /-! Constant function algebra for the same terminal component
 quotient, constructed from Cho fixedness and whole scalar coefficients. -/

@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.AffineGeometry.Coordinates.SpecialIdentityCoordinates
+import Mathlib.RingTheory.AdicCompletion.Algebra
 
 /-! Quotient and completion maps for ideal-preserving parameters.
 No injectivity, surjectivity or coordinate-model hypothesis is used. -/

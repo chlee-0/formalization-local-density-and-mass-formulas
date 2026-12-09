@@ -44,9 +44,10 @@ of this choice.
   $(1 - \chi(\mathfrak p)N\mathfrak p^{-m})\prod_{i=1}^{m-1}(1 - N\mathfrak p^{-2i})$ ($n = 2m$), from `OrthFq.lean`.
 -/
 import QuadFormsKB.Tamagawa.OrbitMass
-import Mathlib.GroupTheory.Commensurable
 import QuadFormsKB.Tamagawa.Reflection
 import QuadFormsKB.Tamagawa.OrthFq
+import QuadFormsKB.LocalDensity.NFLocalGeneral
+import Mathlib.GroupTheory.Commensurable
 
 open Subgroup
 

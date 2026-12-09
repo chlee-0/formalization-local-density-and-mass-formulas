@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.WallForm.WallBlockRanks
+import Mathlib.LinearAlgebra.BilinearForm.Properties
 
 /-! The Wall form on the image of I-g, over the base ring.
 Only the second variable is descended. No saturation or inverse of two occurs. -/

@@ -19,10 +19,13 @@ Euler product of $\zeta_F$ (`hasProd_dedekindZeta`) give the product; the residu
 See Voight, *Quaternion Algebras* (2021), (26.3.2), (26.3.12), Cor. 26.4.7, and 26.5.? (the residue of $\zeta_{\mathcal O}$ in the proof of
 Thm. 26.5.4); Weil 1982, §3.1, pp. 36–38 (the multiplicative calculation).
 -/
-import QuadFormsKB.Tamagawa.QuatIdealLocalGlobal
+import QuadFormsKB.Tamagawa.GlobalZeta
+import QuadFormsKB.Tamagawa.QuatOrderGlobal
+import QuadFormsKB.Tamagawa.QuatOrderIdeals
 import QuadFormsKB.Tamagawa.IdealEuler
-import QuadFormsKB.Tamagawa.ZetaResidue
+import QuadFormsKB.Tamagawa.LocalRankFive
 import QuadFormsKB.Tamagawa.OrbitalEuler
+import QuadFormsKB.Tamagawa.QuatIdealLocalGlobal
 
 open NumberField IsDedekindDomain Quaternion Filter Topology
 

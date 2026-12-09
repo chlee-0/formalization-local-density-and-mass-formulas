@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Charts.AffineSplitFramePivots
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffinePivotRefinement
+import LocalDensityMass.Foundations.FlagVarieties.Charts.FlagGraphChart
 
 /-! Arbitrary-base affine pivot refinement for every rank and basis. -/
 noncomputable section

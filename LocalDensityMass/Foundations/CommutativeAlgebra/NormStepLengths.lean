@@ -1,6 +1,5 @@
 import LocalDensityMass.Lattice.ExteriorFiltration
 import LocalDensityMass.Foundations.LocalFields.DVRRelationLength
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionOpen
 
 /-! Finite lengths needed for the norm-step dimension formula.
 The full-rank basis and scalar descent are constructed internally. -/

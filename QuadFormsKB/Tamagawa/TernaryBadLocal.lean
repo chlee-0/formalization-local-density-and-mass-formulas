@@ -4,6 +4,9 @@ Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jonathan Hanke
 -/
 import QuadFormsKB.Tamagawa.AlphaLawOdd
+import QuadFormsKB.Tamagawa.Quaternion
+import QuadFormsKB.Literature.LocalGlobal.HasseMinkowskiFour
+import QuadFormsKB.Tamagawa.IdealEuler
 import QuadFormsKB.Tamagawa.TernaryAssembly
 
 /-!

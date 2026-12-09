@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Residual.ResidualGenericFreeness
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.LocalizedPolynomialCoordinates
 
 /-! Flatness of the exact principal-localization coordinate map transfers to
 any localization carriers, through both canonical algebra equivalences. -/

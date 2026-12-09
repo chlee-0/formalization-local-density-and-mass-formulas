@@ -1,7 +1,7 @@
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionResidualVectorRaw
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionRawUnit
-import LocalDensityMass.Foundations.OrthogonalGroups.UnitQuadraticSymmetryNaturality
 import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticOrthogonalCoordinateTransport
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionResidualVectorNormCoefficient
 
 /-! Both unit arrays over the residual-vector norm open. -/
 noncomputable section

@@ -1,4 +1,3 @@
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionParameter
 import LocalDensityMass.Geometry.Residual.ResidualSymmetryPoint
 
 /-! Form the same point from alpha before a dependent q-output application

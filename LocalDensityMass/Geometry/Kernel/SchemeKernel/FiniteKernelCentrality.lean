@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FiniteGroups.ConnectedFiniteTarget
+import LocalDensityMass.Foundations.FiniteGroups.FiniteConnectedGroupUnit
 
 /-! A finite whole kernel in a connected reduced affine group has central
 closed-field points. Entire reduced subgroup conjugation follows by detection. -/

@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FlatDescent.LeftTensorGroupPoints
+import LocalDensityMass.Foundations.Unipotence.UnitriangularCoordinateFactor
 
 /-! Scalar-point matrices of the same coaction and ordered basis
 retain both inverse arrays and the whole group law. -/

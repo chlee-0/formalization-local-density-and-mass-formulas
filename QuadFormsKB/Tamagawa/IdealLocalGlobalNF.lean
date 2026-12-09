@@ -17,7 +17,7 @@ See Voight, *Quaternion Algebras* (2021), Thm. 9.4.9, Lemma 9.5.3, Prop. 26.3.9,
 -/
 import QuadFormsKB.Tamagawa.OrderLocalNF
 import QuadFormsKB.Tamagawa.QuatIdealLocalGlobal
-import QuadFormsKB.LocalDensity.NFBridge
+import QuadFormsKB.Tamagawa.LocalRankFive
 
 open NumberField IsDedekindDomain Quaternion
 

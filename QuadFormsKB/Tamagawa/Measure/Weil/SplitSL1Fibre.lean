@@ -1,4 +1,5 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.SplitSL1Measure
+import QuadFormsKB.Tamagawa.Measure.Weil.SL2Box
 
 /-!
 # The fibres of $\operatorname{nrd}$ over a box, for split $D$

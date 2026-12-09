@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Smoothening.AffineDilatationGenericFiber
+import LocalDensityMass.Geometry.Smoothening.AffineDilatationChain
 
 /-! Relative differentials pulled back along the identity counit.
 The module and its finite generation use scalar maps. No defect,

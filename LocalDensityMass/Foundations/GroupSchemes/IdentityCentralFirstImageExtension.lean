@@ -1,8 +1,6 @@
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryFirstImageExtension
-import LocalDensityMass.Foundations.Unipotence.AffineExtensionWitt
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.IdentityCentralFirstImageGraph
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.IdentityCentralFirstImageKernel
-import LocalDensityMass.Foundations.Unipotence.IdentityCentralNonreducedWitt
+import LocalDensityMass.Foundations.GroupSchemes.IdentityCentralPowerReduction
+import LocalDensityMass.Geometry.Kernel.Unipotence.IdentityKernelUnipotenceBasic
 
 /-! first-image quotient constructs its whole unit fibre,
 explicit kernel iso and scalar TOP data for every character. -/

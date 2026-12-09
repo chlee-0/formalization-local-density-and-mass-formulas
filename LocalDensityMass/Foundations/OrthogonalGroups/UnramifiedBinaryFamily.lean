@@ -1,4 +1,6 @@
 import LocalDensityMass.Foundations.GroupSchemes.RelativeGeometricFamily
+import LocalDensityMass.Geometry.WallForm.WallBinaryFamily
+import LocalDensityMass.Lattice.UnramifiedLatticeBasic
 
 /-! The receiving Wall binary family lifts through the same
 source. Its chosen relative geometric fibre is affine one-space; endpoints

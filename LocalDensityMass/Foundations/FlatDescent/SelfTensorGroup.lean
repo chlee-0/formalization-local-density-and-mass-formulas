@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.HopfAlgebras.CoactionTriangularMatrices
 import LocalDensityMass.Foundations.AffineGeometry.Points.AffineGroupPointProductTest
+import LocalDensityMass.Foundations.FlatDescent.LeftTensorGroupPoints
 
 /-! Self-field tensor cancellation preserves the group.
 Whole affine tests reflect categorical multiplication. No geometric descent

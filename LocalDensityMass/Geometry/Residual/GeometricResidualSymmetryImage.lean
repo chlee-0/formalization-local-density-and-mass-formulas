@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FlatDescent.GeometricTensorVectorRealization
+import LocalDensityMass.Geometry.Residual.ResidualSymmetryImage
 
 /-! Exact source preimages of supported residual symmetries over every
 algebraic receiving field, through constructed finite étale scalars. -/

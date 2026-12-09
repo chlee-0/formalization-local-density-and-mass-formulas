@@ -1,6 +1,4 @@
 import LocalDensityMass.Foundations.FlatDescent.ScalarFiberTestPoints
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.GroupFiberNeighborhood
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentAffineGroupMorphismBasic
 
 /-! Complete left scalar tensor isomorphism and first projection. -/
 noncomputable section

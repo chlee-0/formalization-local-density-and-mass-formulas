@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.GroupSchemes.ProjectiveOrbitComparison
-import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateCompositionBasic
 import LocalDensityMass.Foundations.GroupSchemes.OrbitAtlasRelation
 
 /-! The punctured cone maps to the same existing ambient chart gluing. -/

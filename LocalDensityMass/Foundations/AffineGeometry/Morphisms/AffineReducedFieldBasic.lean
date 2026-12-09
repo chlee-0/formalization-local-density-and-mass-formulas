@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.FiniteGroups.FiniteReducedProducts
+import LocalDensityMass.Foundations.FlatDescent.AffineFieldFlatness
+import LocalDensityMass.Foundations.FlatDescent.FiniteFieldReducedTensorBasic
 
 /-! Reducedness and entire coordinate-kernel detection, independent of
 unneeded target smoothness declarations retained in the formulation. -/

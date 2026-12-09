@@ -1,6 +1,8 @@
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.BinaryReflectionSection
 import Mathlib.Algebra.Module.ZMod
 import Mathlib.LinearAlgebra.Dimension.Free
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
 
 /-! A finite commutative group of exponent two has a finite binary
 basis. Cardinality and generator bounds include the trivial group. -/

@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.FlatDescent.LeftTensorGroupIso
 import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisSupportCore
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentInvariantAlgebraCore
 
 /-! Whole scalar recovery for same component invariant algebras.
 Finite normal-field action and invariant sums give surjectivity. -/

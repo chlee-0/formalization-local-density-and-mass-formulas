@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Smoothening.IntegralLieCurveCoefficients
 import LocalDensityMass.Foundations.OrthogonalGroups.IsometryAlgebraMapBasic
+import LocalDensityMass.Geometry.WallForm.LinearAlgebraWallBlock
 import Mathlib.RingTheory.Localization.Away.Basic
 import Mathlib.RingTheory.Smooth.Basic
 

@@ -2,9 +2,6 @@ import LocalDensityMass.LocalDensity.Dyadic.RelativeFormMatrixWeight
 import LocalDensityMass.LocalDensity.Dyadic.RelativeFormFormsWeight
 import LocalDensityMass.LocalDensity.Dyadic.RelativeReindex
 import LocalDensityMass.LocalDensity.Dyadic.RelativeTranslate
-import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.CylinderScalarWeight
-import LocalDensityMass.LocalDensity.Dyadic.RelativeCoverSlice
-import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.CylinderCoframe
 
 noncomputable section
 

@@ -22,8 +22,9 @@ See Voight, *Quaternion Algebras* (2021), (26.3.13) (the local factors $\zeta_{\
 stated for right ideals with lower-triangular elementary-divisor form $\begin{pmatrix}\pi^u & 0\\ c & \pi^v\end{pmatrix}$, $c \in R/\mathfrak p^v$; here
 left ideals and the transposed row form), Cor. 26.4.7, Ex. 3.3.3 ($\operatorname{nrd} = \det$ on $M_2$).
 -/
-import QuadFormsKB.Tamagawa.QuatOrderGlobal
-import QuadFormsKB.Tamagawa.LocalRankFive
+import QuadFormsKB.LocalDensity.NFBridge
+import QuadFormsKB.Tamagawa.MatOrder
+import QuadFormsKB.Tamagawa.QuatOrderLocal
 
 open Polynomial Quaternion
 

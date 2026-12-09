@@ -1,6 +1,7 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.ReducedKernelMuLift
-import LocalDensityMass.Geometry.Kernel.Unipotence.ReducedKernelOddPrime
 import LocalDensityMass.Geometry.Kernel.Unipotence.KernelGeometricUnipotence
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.ReducedKernelMuMorphism
+import LocalDensityMass.Geometry.Kernel.Unipotence.ReducedKernelCyclicHom
 
 /-! Proposition 5b. Lift the whole prescribed homomorphism by Conrad B.3.5
 before evaluating at the primitive root, then use the opposite-weight

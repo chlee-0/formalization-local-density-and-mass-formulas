@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.Representations.RationalQuotientRepresentation
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateMatrices
+import LocalDensityMass.Geometry.Residual.ResidualCoordinateCoaction
 
 /-! The finite coordinate coaction constructs its rational
 representation, faithful operators and base-field adapted basis. The later

@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FiniteGroups.CyclicPointCoordinates
+import Mathlib.Data.ZMod.Basic
 
 /-! Cyclic homomorphisms in the split case of Conrad's Corollary B.3.5, as used
 in the proof of unipotence of the reduced kernel. -/

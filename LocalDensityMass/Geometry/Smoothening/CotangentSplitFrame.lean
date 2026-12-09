@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.KernelCotangent
+import LocalDensityMass.Geometry.Smoothening.SmoothCotangentRank
 import Mathlib.LinearAlgebra.Basis.Prod
 
 /-! Cotangent-dual/kernel columns followed by Htilde section

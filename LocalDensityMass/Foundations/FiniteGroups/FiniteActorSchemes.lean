@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FiniteGroups.FiniteFunctionGroupActors
+import LocalDensityMass.Foundations.FiniteGroups.FiniteRestrictionTowers
 
 /-! Kappa-semilinear point/class and function coordinates preserve
 whole Pi maps, scalar family laws and same canonical reflection values. -/

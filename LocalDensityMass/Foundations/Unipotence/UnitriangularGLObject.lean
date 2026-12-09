@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticOrthogonalCoordinates
+import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry

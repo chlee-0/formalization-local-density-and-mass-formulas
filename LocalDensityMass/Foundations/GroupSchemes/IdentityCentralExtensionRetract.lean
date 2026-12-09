@@ -1,8 +1,6 @@
 import LocalDensityMass.Foundations.Unipotence.IdentityCentralQuotientWitt
 import LocalDensityMass.Foundations.Unipotence.GaQuotientExtensionWitt
 import LocalDensityMass.Foundations.Unipotence.FiniteGaExtensionComparison
-import LocalDensityMass.Geometry.Smoothening.IdentityCentralGammaHopf
-import LocalDensityMass.Foundations.Representations.IdentityCentralPrimitiveCharacters
 
 /-! The Witt extension obstruction for all E maps.
 No Witt extension/pushout/classification or primitive-generation certificate. -/

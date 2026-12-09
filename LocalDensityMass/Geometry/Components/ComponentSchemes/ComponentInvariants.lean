@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.SemilinearComponentCoordinates
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentFiniteSupport
 
 /-! κ-invariant component-function algebra and coordinate embedding.
 These constructed invariant subalgebras are not a finite-etale descent certificate.

@@ -1,5 +1,4 @@
 import LocalDensityMass.Manuscript.Section06.VolumeExponent
-import LocalDensityMass.Foundations.LocalFields.AdicRealization
 
 /-! Specialize the physical weighted-gap minimum formula to every
 finite extension of Q_2, with the spectral-norm integer and residue rings. -/

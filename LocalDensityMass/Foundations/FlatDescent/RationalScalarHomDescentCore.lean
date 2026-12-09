@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.FlatDescent.FiniteSemilinearDescent
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.LangFieldTestsCore
 
 noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MonoidalCategory CartesianMonoidalCategory

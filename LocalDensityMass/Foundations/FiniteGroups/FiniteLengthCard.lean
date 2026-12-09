@@ -1,5 +1,4 @@
 import LocalDensityMass.Lattice.NormGroupImage
-import LocalDensityMass.Foundations.FlatDescent.ResidueScalars
 import Mathlib.RingTheory.Length
 import Mathlib.RingTheory.Nakayama
 import Mathlib.FieldTheory.Finiteness

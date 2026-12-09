@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentTensorPointsCore
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentAffineGroupMorphismBasic
 
 noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MonoidalCategory CartesianMonoidalCategory

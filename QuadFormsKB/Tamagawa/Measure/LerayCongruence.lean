@@ -1,6 +1,6 @@
 import QuadFormsKB.Tamagawa.Measure.LerayPadic
-import QuadFormsKB.LocalDensity.FormDensityStab
 import QuadFormsKB.Tamagawa.AlphaLawIndex
+import Mathlib.Algebra.GroupWithZero.Submonoid.CancelMulZero
 
 /-!
 # Volumes of principal congruence subgroups for the gauge-form measure

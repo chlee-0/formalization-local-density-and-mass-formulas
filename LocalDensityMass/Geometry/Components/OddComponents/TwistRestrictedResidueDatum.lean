@@ -1,4 +1,3 @@
-import LocalDensityMass.Geometry.Components.OddComponents.TwistCoordinateAction
 import LocalDensityMass.Geometry.Components.OddComponents.TwistLangRational
 
 /-! The identity-component idempotent under the residue twist datum. -/

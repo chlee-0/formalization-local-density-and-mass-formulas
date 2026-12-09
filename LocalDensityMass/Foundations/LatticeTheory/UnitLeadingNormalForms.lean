@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.GroupSchemes.SpreadLeadingRelations
+import LocalDensityMass.Invariants.PolynomialLeadingExponents
+import Mathlib.Algebra.MvPolynomial.CommRing
 
 /-! Terminating unit-leading reduction over coefficient rings.
 No field structure on the localized base is substituted. -/

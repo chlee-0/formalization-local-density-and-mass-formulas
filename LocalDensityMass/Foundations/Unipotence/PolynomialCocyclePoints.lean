@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.Unipotence.PolynomialCocycleEvaluation
-import LocalDensityMass.Foundations.Unipotence.WittTwoPoints
 
 /-! The polynomial cocycle group on arbitrary receiving algebras. -/
 noncomputable section

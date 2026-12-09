@@ -1,6 +1,5 @@
 import LocalDensityMass.MassFormula.DensityCongruence
 import LocalDensityMass.MassFormula.CompletedBasisChange
-import QuadFormsKB.LocalDensity.NFBridge
 
 noncomputable section
 

@@ -1,5 +1,7 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.PolarKernelScalarExtensionBasic
-import LocalDensityMass.Geometry.Residual.ResidualQuadraticTargetCoordinates
+import LocalDensityMass.Foundations.FiniteGroups.FiniteSupport
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Ideal.Quotient.HasFiniteQuotients.Basic
 
 /-! Basic results on nondegeneracy of the even polar form. -/
 noncomputable section

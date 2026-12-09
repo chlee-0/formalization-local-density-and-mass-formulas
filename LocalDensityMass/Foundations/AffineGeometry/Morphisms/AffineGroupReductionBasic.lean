@@ -1,7 +1,7 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ReducedAffineGroupBasic
-import LocalDensityMass.Foundations.FlatDescent.AffineFieldFlatness
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineReducedFieldBasic
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineReductionTopology
+import LocalDensityMass.Foundations.FiniteGroups.AffineGlobalFiniteType
 
 /-! Affine group reduction over a finite field: nilradical
 quotient, closed group inclusion and all reduced-test points. -/

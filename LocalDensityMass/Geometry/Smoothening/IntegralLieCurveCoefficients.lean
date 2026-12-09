@@ -1,6 +1,4 @@
 import LocalDensityMass.LocalDensity.Dyadic.PhysicalExterior
-import LocalDensityMass.Foundations.OrthogonalGroups.IntegralQuadratic
-import LocalDensityMass.Geometry.WallForm.LinearAlgebraWallBlock
 
 /-! Forward-Lie curve coefficients. These retain the exact
 lower-left mixed term. -/

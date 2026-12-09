@@ -1,4 +1,6 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.ComponentClosureScalarBridge
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentFieldBaseChange
+import LocalDensityMass.Geometry.Components.RationalDescent.SplitComponentFieldCoordinates
 
 /-! Common closure of every field K/kappa. Same old closure embedding,
 full tensor equivalences and entire comparison square are constructed

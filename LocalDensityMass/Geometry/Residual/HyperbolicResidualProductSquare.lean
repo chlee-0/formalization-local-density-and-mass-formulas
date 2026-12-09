@@ -1,7 +1,5 @@
 import LocalDensityMass.Lattice.HyperbolicResidueTestAction
 import LocalDensityMass.Geometry.Residual.HyperbolicReducedResidualBlockMap
-import LocalDensityMass.Geometry.Residual.ResidualProduct
-import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateCompositionBasic
 
 /-! The square of the residual-product maps in Lemma H. -/
 

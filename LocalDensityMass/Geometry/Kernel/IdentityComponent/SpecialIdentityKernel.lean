@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.CommutativeAlgebra.PolynomialCompletionDomain
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.SpecialCompletedCoordinates
 
 /-! Special-identity kernel elimination, without a domain certificate.
 The proved parameter-completion domain reflects through the same true

@@ -20,8 +20,7 @@ characteristic, dyadic included). No completeness is used here.
   $X = T + \theta\,u\,e_0^{\mathsf T}$ works because $B(Tv, u) \in \pi^f R$.
 Indices are 0-based ($e_0$ is the first basis vector).
 -/
-import QuadFormsKB.Tamagawa.OrbitHensel
-import QuadFormsKB.Tamagawa.LocalOrbital
+import QuadFormsKB.Tamagawa.SplitForm
 
 open Matrix
 

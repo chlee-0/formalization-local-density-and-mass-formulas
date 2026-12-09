@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.GroupCentres.ResidueCenterGroup
+import LocalDensityMass.Foundations.FlatDescent.FlatSchemeFactorization
+import LocalDensityMass.Foundations.GroupCentres.ReductionCenterProduct
 
 /-! Group-centered saturated dilatation of the specified scalar-residue center.
 The full unramified center and smoothening termination remain separate. -/

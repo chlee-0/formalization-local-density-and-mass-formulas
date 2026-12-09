@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.CommutativeAlgebra.PerfectPowerImageReduced
 import LocalDensityMass.Geometry.Components.RationalDescent.FrobeniusImageUnitFibre
+import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveImageScheme
 import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-! Reduced finite etale Frobenius image of a finite primitive

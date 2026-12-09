@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.ResidualKernelStructure
 import LocalDensityMass.Geometry.Components.ComponentSchemes.IdentityComponentConjugation
+import LocalDensityMass.Geometry.Components.KernelComparison.KernelIdentityComponent
 
 /-! Ambient conjugation normality of same residue field U⁰.
 The reverse intersection equality and reductive quotient are not asserted. -/

@@ -11,7 +11,8 @@
 
 See Weil 1982, §2.2 [unverified page]; Kitaoka 1993, §5.6 [unverified].
 -/
-import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqCombine
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqCount
+import QuadFormsKB.Tamagawa.Measure.Weil.QuatOneAdd
 
 open Matrix NumberField IsDedekindDomain WithZero MeasureTheory Set
 open scoped ENNReal

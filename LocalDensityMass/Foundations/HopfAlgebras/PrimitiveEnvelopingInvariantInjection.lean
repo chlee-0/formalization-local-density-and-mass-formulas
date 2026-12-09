@@ -2,6 +2,8 @@ import LocalDensityMass.Geometry.Components.RationalDescent.FrobeniusEnvelopingI
 import LocalDensityMass.Geometry.Kernel.Quotients.RightInvariantAffineKernel
 import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveEnvelopingPrimitiveEquivalence
 import LocalDensityMass.Geometry.Components.RationalDescent.FrobeniusEnvelopingUnipotence
+import LocalDensityMass.Foundations.FlatDescent.AffineFieldFlatness
+import LocalDensityMass.Foundations.FlatDescent.AffineRegularFunctionDescent
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry

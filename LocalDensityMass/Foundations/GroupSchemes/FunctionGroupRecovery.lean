@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.FiniteFunctionGroupReflection
+import LocalDensityMass.Foundations.GroupSchemes.ResidueRecoveryGroup
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.FiniteFunctionGroupReflectionCore
 
 /-! Finite-function target group and same Pi recovery.
 All laws follow from quotient operations and true point maps. -/

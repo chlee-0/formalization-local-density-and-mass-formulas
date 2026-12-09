@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.FiniteGroups.FiniteAlgebraHom
 import LocalDensityMass.Invariants.TerminalCongruenceHomeomorph
 import Mathlib.Topology.Compactness.Compact
 import Mathlib.Topology.Homeomorph.Lemmas

@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineGraphCrossChart
 import LocalDensityMass.Foundations.FlagVarieties.SubspaceGraphPivotCover
+import LocalDensityMass.Foundations.AffineGeometry.Points.AffineGraphTestChange
 
 /-! Affine split families with an EXPLICIT frame.
 The finite principal opens below belong to the same affine base. -/

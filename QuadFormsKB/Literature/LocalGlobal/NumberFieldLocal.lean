@@ -15,8 +15,9 @@ What the Hasse–Minkowski proof over $F$ needs at the completions $F_v$, beyond
 
 
 -/
-import QuadFormsKB.Literature.LocalGlobal.NumberFieldInputs
 import QuadFormsKB.Literature.LocalGlobal.FieldGeneral
+import QuadFormsKB.Defs.NumberField
+import QuadFormsKB.Literature.LocalGlobal.HilbertLocal
 import Mathlib.LinearAlgebra.FreeModule.IdealQuotient
 import Mathlib.NumberTheory.NumberField.Completion.FinitePlace
 import Mathlib.RingTheory.DedekindDomain.FiniteAdeleRing

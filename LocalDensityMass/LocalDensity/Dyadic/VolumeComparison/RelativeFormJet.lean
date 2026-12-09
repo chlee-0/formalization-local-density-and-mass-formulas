@@ -1,8 +1,6 @@
 import LocalDensityMass.LocalDensity.Dyadic.RelativeFormDeterminant
-import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.RelativeFormNormalJet
 import LocalDensityMass.LocalDensity.Dyadic.RelativeFormBlockDet
 import LocalDensityMass.LocalDensity.Dyadic.RelativeFormTangentNormal
-import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.CylinderWeight
 
 noncomputable section
 

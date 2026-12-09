@@ -1,4 +1,5 @@
 import LocalDensityMass.Lattice.HyperbolicResidueProjection
+import Mathlib.LinearAlgebra.QuadraticForm.Prod
 
 /-! Scalar-extended quadratic comparisons for the canonical
 quotients in the one-plane case of Lemma `lem:beta-hyperbolic-extension`. -/

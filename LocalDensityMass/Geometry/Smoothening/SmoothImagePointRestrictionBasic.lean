@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.LatticeTheory.NormImageTransport
+import LocalDensityMass.Lattice.UnramifiedLatticeBaseChange
 
 /-! Image restriction constructors, with declarations and context. -/
 noncomputable section

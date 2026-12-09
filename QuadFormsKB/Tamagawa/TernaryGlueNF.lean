@@ -18,8 +18,8 @@ No basis of $\mathcal O$ or of an ideal and no generator of an ideal of $\mathca
 
 See Voight 2021, §§9.4–9.5 (local–global for lattices), §17.4 (classes), §26.5 (the action of $\mathrm{Cl}(F)$) [unverified locators].
 -/
-import QuadFormsKB.Tamagawa.TernaryIndexNF
 import QuadFormsKB.Tamagawa.QuatIdealScaleNF
+import QuadFormsKB.Tamagawa.TernaryFrame
 
 open NumberField IsDedekindDomain Matrix Quaternion WithZero
 

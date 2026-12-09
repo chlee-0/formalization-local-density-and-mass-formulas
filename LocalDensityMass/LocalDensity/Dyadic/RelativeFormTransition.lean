@@ -3,6 +3,7 @@ import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.RelativeFormSmallCy
 import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.RelativeFormLinearBall
 import LocalDensityMass.LocalDensity.Dyadic.RelativeFormPieceMass
 import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.GramRelativeMeasureTransport
+import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.CylinderWeight
 
 noncomputable section
 

@@ -1,6 +1,7 @@
 import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.SeriesEndpoints
 import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.LaurentComultiplication
-import LocalDensityMass.Foundations.FlagVarieties.Families.FlagFaithfulDiagonalProjection
+import LocalDensityMass.Foundations.FlagVarieties.Families.FaithfulDiagonalKernelEmbedding
+import LocalDensityMass.Foundations.FlagVarieties.Families.FaithfulDiagonalProjectionGeometry
 
 /-! # A section of the diagonal projection of a Borel subgroup (background for Milne 17.61)
 
@@ -151,18 +152,12 @@ variable (K : Type u) [Field K] [Algebra κ K] [IsAlgClosed K]
 attribute [local instance] BasedLattice.graphChartFieldQGroup BasedLattice.graphChartFieldQAffine BasedLattice.graphChartFieldQFT
 local notation "B0" => L.quotientFieldBorel D m hm K
 local notation "B" => BorelSubgroup.Candidate.object (B0)
-local instance faithfulProjectionBorelFiniteCTS : LocallyOfFiniteType (B).hom := by
-  rw [← (B0).inclusion.w]
-  infer_instance
-local instance faithfulProjectionBorelSolvableCTS : Group.IsSolvable
-    (𝟙_ (Over (NaiveOrthogonal.Base (A := K))) ⟶ B) := (B0).series.points _
-local instance faithfulProjectionBorelCoordinateGroupCTS : GrpObj
-    (AffineEtaleReduction.affine (A := K) (NaiveOrthogonal.globalRing B)) :=
-  AffineCoordinateModel.coordinateGroup K B
-local instance faithfulProjectionBorelCoordinateFiniteCTS : Algebra.FiniteType K (NaiveOrthogonal.globalRing B) :=
-  AffineCoordinateModel.coordinateFinite K B
+attribute [local instance] BasedLattice.faithfulProjectionBorelFinite
+attribute [local instance] BasedLattice.faithfulProjectionBorelSolvable
+attribute [local instance] BasedLattice.faithfulProjectionBorelCoordinateGroup
+attribute [local instance] BasedLattice.faithfulProjectionBorelCoordinateFinite
 local notation "bF" => AffineFiniteCoordinate.basis (k := K) (NaiveOrthogonal.globalRing B)
-local instance faithfulImageScalarGroupCTS : GrpObj (Unitriangular.glObject K 1) := NaiveOrthogonal.groupObject 0
+attribute [local instance] BasedLattice.faithfulImageScalarGroup
 section FaithfulImage
 variable {N : ℕ} (c : Basis (Fin N) K (AffineCoordinateModel.space K (BorelSubgroup.Candidate.object (L.quotientFieldBorel D m hm K))))
   (ht : ∀ (X : Over (NaiveOrthogonal.Base (A := K))) (p : X ⟶ (BorelSubgroup.Candidate.object (L.quotientFieldBorel D m hm K))),
@@ -173,24 +168,18 @@ variable {N : ℕ} (c : Basis (Fin N) K (AffineCoordinateModel.space K (BorelSub
 local notation "rF" => L.quotientFieldBorelFaithfulRepresentation D m hm K
 local notation "JF" => L.quotientFieldBorelFaithfulJointKernel D m hm K c ht
 local notation "χF" => L.quotientFieldBorelFaithfulDiagonalCharacter D m hm K c ht
-local instance faithfulImageCharacterGroupCTS (i : Fin N) : IsMonHom (χF i) :=
-  L.quotientFieldBorelFaithfulDiagonalCharacter_group D m hm K c ht i
+attribute [local instance] BasedLattice.faithfulImageCharacterGroup
 local notation "AF" => L.quotientFieldBorelFaithfulDiagonalAlgebra D m hm K c ht
-local instance faithfulImageGroupCTS : GrpObj (AffineEtaleReduction.affine (A := K) AF) :=
-  L.quotientFieldBorelFaithfulDiagonalGroup D m hm K c ht
+attribute [local instance] BasedLattice.faithfulImageGroup
 local notation "qF" => L.quotientFieldBorelFaithfulDiagonalProjection D m hm K c ht
-local instance faithfulImageProjectionGroupCTS : IsMonHom qF :=
-  L.quotientFieldBorelFaithfulDiagonalProjection_group D m hm K c ht
-local instance faithfulImageKernelGroupCTS : GrpObj (GroupSchemeKernel.object qF) :=
-  GroupSchemeKernel.groupObject qF
-local instance faithfulImageJointGroupCTS : GrpObj (JF).object := (JF).group
-local instance faithfulImageUTGroupCTS : GrpObj (Unitriangular.object K N) := Unitriangular.groupObject K N
-local instance faithfulLaurentDomainCTS : IsDomain (UnitCharacterImage.algebra B χF) :=
-  L.quotientFieldBorelFaithfulDiagonal_domain D m hm K c ht
+attribute [local instance] BasedLattice.faithfulImageProjectionGroup
+attribute [local instance] BasedLattice.faithfulImageKernelGroup
+attribute [local instance] BasedLattice.faithfulImageJointGroup
+attribute [local instance] BasedLattice.faithfulImageUTGroup
+attribute [local instance] BasedLattice.faithfulLaurentDomain
 local notation "rFdim" => UnitCharacterImage.latticeRank B χF
 local notation "RF" => MonoidAlgebra K (Multiplicative (Fin rFdim → ℤ))
-local instance faithfulLaurentGroupCTS : GrpObj (AffineEtaleReduction.affine (A := K) RF) :=
-  UnitCharacterImage.laurentGroup B χF
+attribute [local instance] BasedLattice.faithfulLaurentGroup
 
 /-- **A section of the diagonal projection of a Borel subgroup** (characteristic two, over `κ`):
 a monomorphic closed group map `σ : affine RF ⟶ B` with `σ ≫ qF = LaurentIso.inv`. -/

@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.GeometricComponentAlgebra
+import LocalDensityMass.Geometry.Components.RationalDescent.ScalarComponents
 
 /-! Semilinear scalar maps on the tensor/component coordinates.
 No scalar-action, idempotent permutation or coordinate-descent certificate. -/

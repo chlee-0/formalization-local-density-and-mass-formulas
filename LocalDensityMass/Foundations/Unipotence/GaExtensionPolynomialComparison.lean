@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.Unipotence.GaExtensionSectionComparison
-import LocalDensityMass.Foundations.Unipotence.PolynomialCocycleWittPullback
+import LocalDensityMass.Foundations.Unipotence.PolynomialCocycleWittMap
 
 /-! Extension comparison with the polynomial cocycle extension.
 This comparison displays the section and whole polynomial evaluation identity;

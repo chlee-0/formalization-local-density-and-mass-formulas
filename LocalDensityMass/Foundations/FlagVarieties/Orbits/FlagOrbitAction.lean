@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.FlagVarieties.Families.FlagProper
 import LocalDensityMass.Foundations.Representations.QuotientLeftAction
+import LocalDensityMass.Foundations.FlagVarieties.Families.FlagRationalFixedness
 
 /-! The whole regular action on each same orbit, descended through its
 affine faithfully flat projection. No global test lift is assumed. -/

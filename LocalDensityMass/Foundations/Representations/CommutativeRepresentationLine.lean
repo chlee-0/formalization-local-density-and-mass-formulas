@@ -1,6 +1,7 @@
 import LocalDensityMass.Foundations.HopfAlgebras.CocommutativeComoduleLine
 import LocalDensityMass.Foundations.Representations.AffineRepresentationCoaction
 import LocalDensityMass.Foundations.HopfAlgebras.AffineCocommutativeCoalgebra
+import LocalDensityMass.Foundations.FlatDescent.AffineFieldFlatness
 
 /-! The commutative representation case used in Milne16.30. The scheme representation derives its whole character line. -/
 noncomputable section

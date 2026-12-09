@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineClosedSubgroupCoordinates
 import LocalDensityMass.Foundations.Representations.FiniteSubgroupScalarStabilizer
+import LocalDensityMass.Foundations.FiniteGroups.AffineGlobalFiniteType
 
 /-! Whole defining-ideal and finite scalar-subspace stabilizers for a closed subgroup of an arbitrary affine group of finite type. No lattice
 model, invariant vector or whole invariant-kernel equality is supplied. -/

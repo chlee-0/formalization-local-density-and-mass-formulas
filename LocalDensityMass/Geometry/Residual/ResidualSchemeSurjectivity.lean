@@ -1,4 +1,7 @@
 import LocalDensityMass.Foundations.AffineGeometry.Points.AffineClosedPointLifts
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ConstructibleSurjectivity
+import LocalDensityMass.Geometry.Residual.GeometricResidualSurjectivity
+import LocalDensityMass.Geometry.Residual.ResidualProductGeometry
 
 /-! The same residual phi is surjective as a scheme morphism.
 Constructibility and Jacobson detection convert the old geometric preimages;

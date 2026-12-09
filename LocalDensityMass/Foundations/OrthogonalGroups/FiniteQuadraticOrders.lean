@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.OrthogonalActions
-import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticQuotient
 
 /-! The order criterion for full isometry groups of finite quadratic spaces in
 characteristic two. See Taylor, *The Geometry of the Classical Groups*,

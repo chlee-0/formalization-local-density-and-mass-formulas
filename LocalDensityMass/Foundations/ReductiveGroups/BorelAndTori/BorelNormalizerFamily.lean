@@ -1,5 +1,3 @@
-import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelConjugacy
-import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelTorusComparison
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.NilpotentBorelSolvability
 import TauCeti.Algebra.AlgebraicGroup.Borel.Torus
 import TauCeti.Algebra.AlgebraicGroup.DiagonalizableGroup.Normalizer.Finite

@@ -1,4 +1,7 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupKernelFactorPullback
+import LocalDensityMass.Geometry.Kernel.IdentityComponent.KernelIdentityOrbitKernel
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupKernelPair
+import LocalDensityMass.Geometry.Residual.ResidualIdentityFactor
 
 /-! Whole kernels P of Gtilde0-to-H0 and K of Q-to-H0. Pi
 constructs an FF-FP comparison P-to-K with whole kernel U0. -/

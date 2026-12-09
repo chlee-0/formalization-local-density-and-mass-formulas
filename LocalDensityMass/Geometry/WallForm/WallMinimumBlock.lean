@@ -1,4 +1,6 @@
 import LocalDensityMass.Geometry.WallForm.LinearAlgebraWallMinimumBlock
+import LocalDensityMass.Geometry.WallForm.WallBlockRanks
+import LocalDensityMass.Geometry.WallForm.WallForm
 
 /-! Minimal Wall blocks with integral Y and both retained ranks.
 The point, uniformizer and full image form supply every input. -/

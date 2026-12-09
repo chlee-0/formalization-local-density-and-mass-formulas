@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.Unipotence.GaExtensionSection
+import LocalDensityMass.Foundations.HopfAlgebras.AffinePrimitiveAdditiveMap
+import LocalDensityMass.Foundations.Unipotence.GaExtensionDifference
 import Mathlib.Tactic.LinearCombination
 
 /-! The multiplication defect of a normalized scheme section.

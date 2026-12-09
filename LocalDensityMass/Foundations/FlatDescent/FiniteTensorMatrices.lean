@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.Representations.FiniteCoordinateRepresentation
+import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
 
 /-! Coordinate tensor powers over every commutative receiving ring. Products
 of matrix entries supply the entire action, including degree zero and

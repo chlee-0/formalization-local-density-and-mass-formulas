@@ -1,5 +1,6 @@
-import LocalDensityMass.Geometry.Smoothening.ProductGroupSchemes
 import LocalDensityMass.Foundations.Representations.CharacterIntersectionIdeals
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateCompositionBasic
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 /-! The finite categorical Ga product has the polynomial
 coordinate scheme. Both comparison directions retain every projection. -/

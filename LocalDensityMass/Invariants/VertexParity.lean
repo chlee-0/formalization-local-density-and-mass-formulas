@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.RadicalInvariants
 import LocalDensityMass.Invariants.QuadraticParity
+import LocalDensityMass.Foundations.GroupSchemes.BaseRealization
 
 /-! The first vertex condition of prop:beta-odd-quotients on X_i/B_i/V_i.
 The determinant edge and the unimodular classification lemma are separate. -/

@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Components.RationalDescent.LinearAlgebraComponentFieldTowerGroup
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentTensorPointsCore
+import LocalDensityMass.Geometry.Components.RationalDescent.GeometricComponentFieldEquivalence
 
 /-! Field-extension homomorphism of point-component groups. Old closed
 points and geometric class equivalence prove bijectivity and NEW rational

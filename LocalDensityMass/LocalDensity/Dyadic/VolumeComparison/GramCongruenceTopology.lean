@@ -1,5 +1,5 @@
-import LocalDensityMass.Invariants.TerminalCongruenceHomeomorph
 import LocalDensityMass.Invariants.SmoothStageCongruenceUniformity
+import LocalDensityMass.LocalDensity.Dyadic.DensitySmoothPointLimit
 import Mathlib.Topology.UniformSpace.Pi
 
 /-! The congruence topology of the whole-Cho points. -/

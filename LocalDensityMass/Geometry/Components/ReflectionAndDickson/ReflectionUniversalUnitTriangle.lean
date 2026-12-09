@@ -1,4 +1,3 @@
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionUniversalUnit
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionUniversalUnitReceiving
 
 noncomputable section

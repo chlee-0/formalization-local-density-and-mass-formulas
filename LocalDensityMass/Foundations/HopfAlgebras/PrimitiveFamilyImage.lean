@@ -1,6 +1,6 @@
 import LocalDensityMass.Geometry.Smoothening.AffineHopfSubalgebraBasic
 import LocalDensityMass.Geometry.Smoothening.AffineHopfRepresentation
-import LocalDensityMass.Foundations.HopfAlgebras.AffinePrimitiveAdditiveMap
+import LocalDensityMass.Geometry.Smoothening.AffineHopf
 import Mathlib.RingTheory.Adjoin.Singleton
 import Mathlib.RingTheory.IntegralClosure.IsIntegral.Basic
 

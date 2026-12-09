@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.GroupSchemes.GenericStalk
 import LocalDensityMass.Geometry.Smoothening.IntegralTangentDerivation
+import LocalDensityMass.Foundations.LocalFields.GenericLocalDVR
 
 /-! The proof's derivation at the same special-fibre prime.
 The stalk and scalar comparisons are retained. No receiving ring,

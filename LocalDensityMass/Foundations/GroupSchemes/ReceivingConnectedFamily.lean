@@ -1,6 +1,4 @@
-import LocalDensityMass.Foundations.GroupSchemes.ConnectedFamilies
 import LocalDensityMass.Geometry.Smoothening.SmoothIntegralPointGroup
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGroup
 
 /-! The receiving-point specialization of `rem:connected-family`.
 Reduction, smooth-test lifting and component maps use the models.

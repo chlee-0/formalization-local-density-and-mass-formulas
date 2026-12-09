@@ -1,6 +1,6 @@
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionOpen
 import LocalDensityMass.Foundations.FlatDescent.ResidueFieldScalarRecovery
 import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticCompatibility
+import LocalDensityMass.Foundations.FlatDescent.FiniteFieldTensorVectors
 
 /-! Whole geometric reflection parameters lift through ONE finite local etale
 algebra. The entire localized algebra map and residue scalar map remain.

@@ -1,4 +1,5 @@
 import QuadFormsKB.Analysis.MinkowskiPoisson
+import QuadFormsKB.Analysis.DifferentLocal
 
 /-!
 # Adelic Poisson summation for a number field

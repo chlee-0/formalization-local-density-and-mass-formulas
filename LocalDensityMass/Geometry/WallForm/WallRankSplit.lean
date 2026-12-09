@@ -1,4 +1,6 @@
-import LocalDensityMass.Geometry.WallForm.WallBlock
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Henselian
 
 /-! Split-kernel decomposition behind Wall rank decrease.
 The splitting/ker-inclusion hypotheses are explicit here and constructed

@@ -1,6 +1,4 @@
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionRelations
-import LocalDensityMass.Foundations.LatticeTheory.ModularIteration
-import LocalDensityMass.Lattice.JordanGrouping
 
 /-! The valuation exclusion in `prop:beta-all-relations`. The scale bound and
 rescaling cutoff follow from the integral Jordan assembly (manuscript lines

@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Residual.ResidualTargetGeometry
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentResidueSmoothBasic
 
 /-! Smooth affine geometric source and target for the phi.
 No smoothness of phi or reducedness of its whole kernel is assumed. -/

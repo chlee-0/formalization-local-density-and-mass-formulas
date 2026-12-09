@@ -1,5 +1,4 @@
 import LocalDensityMass.Lattice.AffineCenterElementaryEnvelopingBasis
-import LocalDensityMass.Lattice.PrimitiveEnvelopingBasis
 import LocalDensityMass.Foundations.GroupSchemes.IdentityCentralEnvelopingEvaluation
 
 noncomputable section

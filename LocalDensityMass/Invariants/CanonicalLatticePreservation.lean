@@ -1,7 +1,5 @@
 import LocalDensityMass.Foundations.Representations.NormTensorActionBasic
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.TerminalKernelImage
-import LocalDensityMass.Foundations.AffineGeometry.Points.IntegralPointDivisibility
-import LocalDensityMass.Foundations.AffineGeometry.Points.UniversalPointBasic
 
 /-! Both universal source matrices act on B_i and ambient Z_i
 tensor modules at every terminal stage, with full scalar-coordinate identities.

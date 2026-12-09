@@ -1,5 +1,6 @@
-import LocalDensityMass.Foundations.GroupSchemes.ProjectiveOrbitTranslations
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 import Mathlib.AlgebraicGeometry.IdealSheaf.Functorial
+import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 
 /-! Whole reduced-factorization through closed subschemes.
 The orbit closure is a vanishing-ideal subscheme, not a quotient target.

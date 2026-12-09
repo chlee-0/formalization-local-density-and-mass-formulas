@@ -1,7 +1,6 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.CovolumeTransport
 import QuadFormsKB.Tamagawa.Measure.LerayArch
 import QuadFormsKB.Tamagawa.Measure.AdelicSO
-import QuadFormsKB.Tamagawa.RepMass
 
 /-!
 # Weil's Tamagawa measure on $SO(V)(\mathbb A)$ for every signature and every number field

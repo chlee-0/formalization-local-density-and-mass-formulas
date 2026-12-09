@@ -104,10 +104,12 @@ variable {N s : ℕ} (G : Algebra.Generators A B (Fin N))
   (a : Fin s ↪ Fin (equations G).1) (c : Fin s ↪ Fin N)
 variable (k K : Type u) [Field k] [Algebra A k] [Field K] [Algebra A K]
   [Algebra k K] [IsScalarTower A k K]
-local instance integralQuotientCommRing : CommRing (Quotient G a) :=
-  Ideal.Quotient.commRing _
-local instance integralAmbientCommRing : CommRing (Ambient G a c) :=
-  inferInstanceAs (CommRing (Localization.Away (minorImage G a c)))
+@[reducible] def integralQuotientCommRing : CommRing (Quotient G a) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.quotientCommRing G a
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.quotientCommRing
+@[reducible] def integralAmbientCommRing : CommRing (Ambient G a c) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.ambientCommRing G a c
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.ambientCommRing
 local instance integralFiberRightAlgebra : Algebra (Ambient G a c) (k ⊗[A] Ambient G a c) :=
   Algebra.TensorProduct.rightAlgebra
 local instance integralCenterCommRing : CommRing (DescendedCenterRing (A := A) B k K) :=

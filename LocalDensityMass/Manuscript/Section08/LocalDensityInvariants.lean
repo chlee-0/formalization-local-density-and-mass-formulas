@@ -7,7 +7,6 @@ import LocalDensityMass.Geometry.Residual.ResidualProductPoints
 import LocalDensityMass.Geometry.Residual.ResidualProductFactors
 import LocalDensityMass.LocalDensity.Dyadic.Density
 import LocalDensityMass.Manuscript.Section06.PhysicalLatticeLength
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.ResidualKernelNumericDimensionSmoothness
 import LocalDensityMass.Foundations.GroupCentres.SpecialFibreRationalCountSmoothnessAndCentre
 import LocalDensityMass.Foundations.GroupSchemes.TopIndependence
 import Mathlib.Basic.ENNReal.Real

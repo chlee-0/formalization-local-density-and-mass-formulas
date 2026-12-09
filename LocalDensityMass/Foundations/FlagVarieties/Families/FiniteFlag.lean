@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FiniteGroups.FiniteIncidenceLocus
+import LocalDensityMass.Foundations.FlagVarieties.Families.IncidenceAction
 
 /-! Finite whole flag incidence in same varying-rank graph schemes. -/
 noncomputable section

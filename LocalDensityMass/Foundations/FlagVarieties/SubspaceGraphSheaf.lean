@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.FlagVarieties.SubspaceGraphIncidence
-import LocalDensityMass.Foundations.FlatDescent.AffineTildePullback
 
 /-! Module-sheaf graph kernels in the same tensor carrier. -/
 noncomputable section

@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.Unipotence.TriangularLeadingQuotientSeries
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupKernelDomainIso
+import LocalDensityMass.Geometry.Kernel.Unipotence.UnipotentInvariantKernel
 
 noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry Module MonoidalCategory CartesianMonoidalCategory

@@ -1,4 +1,5 @@
 import LocalDensityMass.Invariants.HyperbolicReducedKernelEvaluation
+import LocalDensityMass.Invariants.HyperbolicReducedKernelUnit
 
 /-! The linear action represented by the quadratic residue factor. -/
 

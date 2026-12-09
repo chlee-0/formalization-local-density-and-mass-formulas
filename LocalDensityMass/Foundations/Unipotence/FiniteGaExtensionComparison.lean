@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.Unipotence.FiniteGaExtensionEvaluation
 import LocalDensityMass.Foundations.Unipotence.GaExtensionPolynomialComparison
+import LocalDensityMass.Foundations.Unipotence.PolynomialCocycleWittPullback
 import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
 
 /-! The finite-H extension itself is a polynomial and Witt

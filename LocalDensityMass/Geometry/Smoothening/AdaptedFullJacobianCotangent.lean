@@ -359,20 +359,21 @@ attribute [local instance] Algebra.TensorProduct.rightAlgebra
 variable {N s : ℕ} (G : Algebra.Generators A B (Fin N))
   (a : Fin s ↪ Fin (equations G).1) (c : Fin s ↪ Fin N)
 variable (k : Type u) [Field k] [Algebra A k]
-attribute [local instance] fullJacobianCenterClosureAlgebra
-  fullJacobianCenterClosureAlgebraK
-  fullJacobianCenterClosureSMulA
-  fullJacobianCenterClosureSMulk
+attribute [local instance]
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebra
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebraK
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulA
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulk
   fullJacobianCenterClosureTower
-  fullJacobianCenterQuotientCommRing
-  fullJacobianCenterAmbientCommRing
-  fullJacobianCenterCenterCommRing
-  fullJacobianCenterCenterSMul
-  fullJacobianCenterCenterDistrib
-  fullJacobianCenterCenterModule
-  fullJacobianCenterCoordinateRing
-  fullJacobianCenterCoordinateAmbientAlgebra
-  fullJacobianCenterCoordinateAlgebra
+  LocalDensityMass.IdentityJacobianChart.Canonical.quotientCommRing
+  LocalDensityMass.IdentityJacobianChart.Canonical.ambientCommRing
+  LocalDensityMass.IdentityJacobianChart.Canonical.centerCommRing
+  LocalDensityMass.IdentityJacobianChart.Canonical.centerSMul
+  LocalDensityMass.IdentityJacobianChart.Canonical.centerDistrib
+  LocalDensityMass.IdentityJacobianChart.Canonical.centerModule
+  LocalDensityMass.IdentityJacobianChart.Center.canonicalCoordinateRing
+  LocalDensityMass.IdentityJacobianChart.Center.canonicalCoordinateAmbientAlgebra
+  LocalDensityMass.IdentityJacobianChart.Center.canonicalCoordinateAlgebra
   fullJacobianDividedCommRing
   fullJacobianDividedAlgebra
 variable [IsDomain A]

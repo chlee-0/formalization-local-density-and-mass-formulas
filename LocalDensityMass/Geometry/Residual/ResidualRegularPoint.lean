@@ -1,4 +1,6 @@
 import LocalDensityMass.Foundations.AffineGeometry.Points.GeometricRegularPoint
+import LocalDensityMass.Geometry.Residual.ResidualHyperbolicActors
+import LocalDensityMass.Geometry.Residual.ResidualSeparableLocus
 
 /-! Whole residual spectral point of same H0. Finite ordered
 products assemble supported factor points without a commutative source-group

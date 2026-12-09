@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Smoothening.OrthogonalTangent
+import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
 import Mathlib.RingTheory.Kaehler.Basic
 
 /-! For the generic dimension calculation, replace the forward-matrix reduction

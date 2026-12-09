@@ -1,5 +1,6 @@
-import LocalDensityMass.Invariants.HyperbolicReducedKernelUnit
 import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticTestsBasic
+import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticMapBasic
+import LocalDensityMass.Geometry.Residual.ResidualQuadraticPointsBasic
 
 /-! The full quadratic factor evaluated on a scheme test. -/
 

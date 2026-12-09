@@ -1,6 +1,4 @@
 import LocalDensityMass.Foundations.FlagVarieties.Orbits.FlagOrbitFibres
-import LocalDensityMass.Foundations.FlatDescent.LeftTensorGroupPoints
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGroupUnitDimension
 
 /-! The whole stabilizer dimension survives field extension. -/
 noncomputable section

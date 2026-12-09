@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.ConsumerTorusSection
-import LocalDensityMass.Foundations.GroupSchemes.ConnectedCommutatorWordClosure
 
 /-! # The torus section of a GENERIC smooth connected (solvable) group (background for Milne 17.61)
 
@@ -40,8 +39,13 @@ local instance (priority := 10000) monoidOfCommGroupGenericTorusSection {X : Typ
 
 variable {k : Type u} [Field k] [IsAlgClosed k]
   (G : Over (NaiveOrthogonal.Base (A := k))) [GrpObj G] [IsAffine G.left] [LocallyOfFiniteType G.hom]
-  [Smooth G.hom] [ConnectedSpace G.left]
 
+/- The instance constants `generic*GTS` of this file are the single spelling of these instances for the
+modules that use the torus section (`BorelQuotientGeometry`, `BorelTorusDictionary`, `BorelTorusComparison`,
+`BorelPointsNilpotent`, `SolvableDiagonalKernel`, `BorelIntersectionKernelNormality`): they register them
+with `attribute [local instance]` or pass them to `letI`, and declare no copies. A copy with the same body
+but another name makes every application of a lemma unify the two constants. Only `genericDomainGTS` and
+`genericLaurentGroupGTS` take `[Smooth G.hom]` and `[ConnectedSpace G.left]`. -/
 local instance genericCoordinateGroupGTS :
     GrpObj (AffineEtaleReduction.affine (A := k) (NaiveOrthogonal.globalRing G)) :=
   AffineCoordinateModel.coordinateGroup k G
@@ -76,6 +80,8 @@ local instance genericProjectionGroupGTS : IsMonHom qG := UnitCharacterImage.pro
 local instance genericKernelGroupGTS : GrpObj (GroupSchemeKernel.object qG) :=
   GroupSchemeKernel.groupObject qG
 local instance genericUTGroupGTS : GrpObj (Unitriangular.object k N) := Unitriangular.groupObject k N
+
+variable [Smooth G.hom] [ConnectedSpace G.left]
 
 /-- The diagonal image algebra of the coordinate representation is a domain: `G` is integral
 (smooth and connected over the closed field). -/
@@ -156,6 +162,8 @@ theorem torus_section_of_triangular [CharP k 2] :
 
 end Triangular
 
+variable [Smooth G.hom] [ConnectedSpace G.left]
+
 /-- **Existence form** for a solvable `G`: the coordinate representation has a triangular basis
 (`SchemeLinear.solvable_coordinate_triangular_basis`), and the torus section of
 `torus_section_of_triangular` exists for it. -/
@@ -169,17 +177,10 @@ theorem exists_torus_section [CharP k 2]
       TriangularPoints.upper (TriangularCharacters.arrays G
         (AffineFiniteCoordinate.basis (k := k) (NaiveOrthogonal.globalRing G)) c
         (SchemeLinear.coordinateRepresentation k G) X p).inverse,
-      letI : ∀ i, IsMonHom (TriangularCharacters.character G
-          (AffineFiniteCoordinate.basis (k := k) (NaiveOrthogonal.globalRing G)) c
-          (SchemeLinear.coordinateRepresentation k G) ht i) :=
-        TriangularCharacters.character_isMonHom G _ c _ ht
-      letI := UnitCharacterImage.group G (TriangularCharacters.character G
-          (AffineFiniteCoordinate.basis (k := k) (NaiveOrthogonal.globalRing G)) c
-          (SchemeLinear.coordinateRepresentation k G) ht)
-      letI := algebra_isDomain G c ht
-      letI := UnitCharacterImage.laurentGroup G (TriangularCharacters.character G
-          (AffineFiniteCoordinate.basis (k := k) (NaiveOrthogonal.globalRing G)) c
-          (SchemeLinear.coordinateRepresentation k G) ht)
+      letI := genericCharacterGroupGTS G c ht
+      letI := genericImageGroupGTS G c ht
+      letI := genericDomainGTS G c ht
+      letI := genericLaurentGroupGTS G c ht
       ∃ σ : AffineEtaleReduction.affine (A := k) (MonoidAlgebra k (Multiplicative
           (Fin (UnitCharacterImage.latticeRank G (TriangularCharacters.character G
             (AffineFiniteCoordinate.basis (k := k) (NaiveOrthogonal.globalRing G)) c

@@ -1,9 +1,6 @@
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelIntersectionChartStability
 import LocalDensityMass.Foundations.ReductiveGroups.OrbitsAndWeights.AffineChartSubgroupOrbit
 import LocalDensityMass.Foundations.ReductiveGroups.OrbitsAndWeights.StableChartOrbitFixed
-import LocalDensityMass.Foundations.ReductiveGroups.OrbitsAndWeights.ExteriorFlagOrbitProper
-import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelTorusComparison
-import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelTorusDictionary
 
 /-! The same affine cover proves constancy at each rational translate.
 The universal point of the acting group then belongs to every Borel. -/

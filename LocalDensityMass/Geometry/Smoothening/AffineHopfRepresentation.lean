@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentAffineGroupMorphism
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentAffineSchemeCoordinates
 
 /-! Gamma-Spec group representation from proved whole algebra laws.
 The source invariant application constructs all operation laws internally. -/

@@ -1,4 +1,6 @@
-import LocalDensityMass.Foundations.Representations.CharacteristicTwoUnipotence
+import Mathlib.FieldTheory.Finite.Basic
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Henselian
 
 /-! Finite two-group orbit arguments for genuine linear representations.
 No triangularization or scheme-unipotence certificate is assumed. -/

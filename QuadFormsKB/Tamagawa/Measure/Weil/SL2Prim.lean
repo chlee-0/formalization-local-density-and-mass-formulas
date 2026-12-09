@@ -1,5 +1,6 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.SL2Section
 import QuadFormsKB.Analysis.NFEulerProduct
+import QuadFormsKB.Tamagawa.Measure.Weil.AdelicMinkowski
 
 /-!
 # Almost every vector of $\mathbb A_F^2$ is primitive

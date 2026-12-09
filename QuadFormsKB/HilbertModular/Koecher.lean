@@ -28,6 +28,7 @@ $i\infty$ for every $\gamma$); this needs convergence of $\sum_{\nu \gg 0}|a_\nu
 -/
 import QuadFormsKB.Analysis.MinkowskiPoisson
 import QuadFormsKB.HilbertModular.Congruence
+import Mathlib.RingTheory.Henselian
 
 open Matrix NumberField NumberField.InfinitePlace NumberField.mixedEmbedding Complex
 open scoped MatrixGroups Real nonZeroDivisors

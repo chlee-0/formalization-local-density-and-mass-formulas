@@ -1,4 +1,7 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.KernelPointEquivalence
+import LocalDensityMass.Foundations.AffineGeometry.Points.RationalDomainFixedPoints
+import LocalDensityMass.Geometry.Kernel.IdentityComponent.IdentityKernelGroupCore
+import LocalDensityMass.Geometry.Kernel.IdentityComponent.LangPointCorrection
 
 /-! Rational SOURCE fixed-point descent and Pi kernel correction.
 Lang surjectivity remains an explicit separate obligation. -/

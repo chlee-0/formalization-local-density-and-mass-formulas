@@ -1,5 +1,7 @@
 import LocalDensityMass.Foundations.Unipotence.WittTwoScheme
-import LocalDensityMass.Foundations.HopfAlgebras.AffinePrimitiveAdditiveMap
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateCompositionBasic
+import LocalDensityMass.Geometry.Smoothening.AdditiveGroupScheme
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 /-! The closed additive subgroup of the whole two-coordinate Witt scheme.
 Its equation is x=0. The square kernel x^2=0 is deliberately kept distinct. -/

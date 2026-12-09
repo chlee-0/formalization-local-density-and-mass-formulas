@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.Representations.AffineRepresentationCoaction
+import LocalDensityMass.Foundations.Unipotence.SchemeLinearUnipotence
 
 /-! Scheme group isomorphisms transport whole rational unipotence. -/
 noncomputable section

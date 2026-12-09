@@ -1,4 +1,6 @@
 import LocalDensityMass.Geometry.WallForm.WallBinaryFamily
+import LocalDensityMass.Foundations.AffineGeometry.Points.FixedIntegralPoints
+import LocalDensityMass.Geometry.WallForm.WallFactorization
 
 /-! Exact canonical reflection products for integral points.
 This identifies their component image; coverage of all geometric

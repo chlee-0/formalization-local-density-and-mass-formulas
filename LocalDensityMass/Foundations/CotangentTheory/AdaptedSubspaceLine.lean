@@ -1,6 +1,4 @@
 import LocalDensityMass.Foundations.Representations.AlternatingLineStabilizer
-import LocalDensityMass.Lattice.LoweringBasisExtensionBasic
-import LocalDensityMass.Foundations.LinearAlgebra.MatrixConjugationBasic
 import LocalDensityMass.Foundations.HopfAlgebras.CoactionTriangularMatrices
 
 /-! A base-field basis adapted to a finite subspace, its whole

@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.FiniteGroups.FiniteAlgebraHom
-import LocalDensityMass.Foundations.FlatDescent.RationalPointScalarDescent
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.FiniteFunctionGroupReflectionCore
 
 /-! Genuine finite points from finite algebra generators, and the ordinary
 kernel/fibre cardinal product of a surjective group homomorphism. -/

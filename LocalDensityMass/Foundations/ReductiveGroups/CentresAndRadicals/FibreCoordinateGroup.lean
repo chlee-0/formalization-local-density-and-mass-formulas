@@ -1,8 +1,6 @@
 import LocalDensityMass.Foundations.ReductiveGroups.CentresAndRadicals.ResidueGroupComultiplication
 import LocalDensityMass.Foundations.FlatDescent.LeftTensorGroupPoints
-import LocalDensityMass.Foundations.FlatDescent.AffineFieldFlatness
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.RightInvariantAffineGroupFactor
-import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateIdentity
 
 /-! # The pulled-back coordinate group is the base-changed group
 

@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Smoothening.SmoothInitialCenterFactorization
+import LocalDensityMass.Geometry.Smoothening.DilatationSchemeFactorization
 
 /-! Smooth affine opens supply the local full-centre condition on every
 smooth scheme. The existing flat-section uniqueness/sheaf gluing constructs

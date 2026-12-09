@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveEnvelopingPrimitiveEquivalence
-import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryEnvelopingPrimitiveRecovery
+import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryEnvelopingEvaluation
 
 noncomputable section
 open scoped TensorProduct

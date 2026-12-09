@@ -1,5 +1,5 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.QuatThetaBound
-import QuadFormsKB.Literature.LocalGlobal.HasseMinkowskiNFMain
+import QuadFormsKB.Tamagawa.Measure.Weil.QuatVolumeConstant
 
 /-!
 # Weil's comparison of residues for $A = \mathbb H[F,a,b]$ division: $c_A = \rho_F$

@@ -171,14 +171,13 @@ local instance borelFiniteType :
     LocallyOfFiniteType (affine (A := K) (FiniteTypeCommHopfAlgCat.quotient L I)).hom :=
   locallyOfFiniteType L I
 
-local instance borelCoordinateGroup : GrpObj (affine (A := K) (NaiveOrthogonal.globalRing GQ)) :=
-  AffineCoordinateModel.coordinateGroup K GQ
-local instance borelCoordinateFinite : Algebra.FiniteType K (NaiveOrthogonal.globalRing GQ) :=
-  AffineCoordinateModel.coordinateFinite K GQ
-local instance borelScalarGroup : GrpObj (Unitriangular.glObject K 1) := NaiveOrthogonal.groupObject 0
+/- The coordinate instances are `GenericTorusSection`'s own constants, not copies. -/
+attribute [local instance] GenericTorusSection.genericCoordinateGroupGTS
+  GenericTorusSection.genericCoordinateFiniteGTS GenericTorusSection.genericScalarGroupGTS
 
 /-- **The torus section of a Borel candidate quotient** (characteristic two):
-`exists_torus_section` for `G = affine (L/I)`, whose binders are supplied above. -/
+`exists_torus_section` for `G = affine (L/I)`, whose binders are supplied above. The `letI` terms are
+`GenericTorusSection`'s instance constants. -/
 theorem exists_torus_section [CharP K 2] (hI : HopfIdeal.IsBorelCandidate K L I) :
     letI := smooth hI
     letI := connectedSpace hI
@@ -191,17 +190,10 @@ theorem exists_torus_section [CharP K 2] (hI : HopfIdeal.IsBorelCandidate K L I)
       TriangularPoints.upper (TriangularCharacters.arrays GQ
         (AffineFiniteCoordinate.basis (k := K) (NaiveOrthogonal.globalRing GQ)) c
         (SchemeLinear.coordinateRepresentation K GQ) X p).inverse,
-      letI : ∀ i, IsMonHom (TriangularCharacters.character GQ
-          (AffineFiniteCoordinate.basis (k := K) (NaiveOrthogonal.globalRing GQ)) c
-          (SchemeLinear.coordinateRepresentation K GQ) ht i) :=
-        TriangularCharacters.character_isMonHom GQ _ c _ ht
-      letI := UnitCharacterImage.group GQ (TriangularCharacters.character GQ
-          (AffineFiniteCoordinate.basis (k := K) (NaiveOrthogonal.globalRing GQ)) c
-          (SchemeLinear.coordinateRepresentation K GQ) ht)
-      letI := GenericTorusSection.algebra_isDomain GQ c ht
-      letI := UnitCharacterImage.laurentGroup GQ (TriangularCharacters.character GQ
-          (AffineFiniteCoordinate.basis (k := K) (NaiveOrthogonal.globalRing GQ)) c
-          (SchemeLinear.coordinateRepresentation K GQ) ht)
+      letI := GenericTorusSection.genericCharacterGroupGTS GQ c ht
+      letI := GenericTorusSection.genericImageGroupGTS GQ c ht
+      letI := GenericTorusSection.genericDomainGTS GQ c ht
+      letI := GenericTorusSection.genericLaurentGroupGTS GQ c ht
       ∃ σ : AffineEtaleReduction.affine (A := K) (MonoidAlgebra K (Multiplicative
           (Fin (UnitCharacterImage.latticeRank GQ (TriangularCharacters.character GQ
             (AffineFiniteCoordinate.basis (k := K) (NaiveOrthogonal.globalRing GQ)) c

@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.LocalizedStandardRepresentatives
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.IntegralAffineTargetCharts
 
 /-! Same ANY-field phi chart localized unit-leading reduction/
 whole receiving polynomial surjectivity/unique standard representatives for

@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.OrthogonalDicksonRank
 import LocalDensityMass.Foundations.OrthogonalGroups.EvenQuadraticGeneration
+import LocalDensityMass.Foundations.OrthogonalGroups.EvenOrthogonalNormalFixedSpace
 
 /-! Moved-space parity is an orthogonal point-group character.
 No component, continuity or Dickson-scheme certificate is assumed here. -/

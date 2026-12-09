@@ -1,6 +1,4 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.HyperbolicReducedKernelMap
-import LocalDensityMass.Geometry.Components.KernelComparison.KernelComponentMapCore
-import LocalDensityMass.Foundations.Smoothness.FiniteEtaleGroupQuotient
 
 /-! The maps on the component groups under one-plane extension. -/
 

@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.Unipotence.FiniteAdditiveProductCoordinates
 import LocalDensityMass.Foundations.Representations.CharacterSeriesTermination
+import LocalDensityMass.Geometry.Smoothening.ProductGroupSchemes
 
 /-! The finite character map and its entire polynomial
 coordinates. Mono is derived from all-scheme separation, not point detection. -/

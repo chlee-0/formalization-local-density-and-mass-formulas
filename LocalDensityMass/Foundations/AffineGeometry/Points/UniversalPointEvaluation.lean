@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.AffineGeometry.Coordinates.UniversalPointCoordinates
 import LocalDensityMass.Geometry.Smoothening.GenericCotangentRank
+import LocalDensityMass.Foundations.AffineGeometry.Points.UniversalPointBasic
 
 /-! Entire evaluation and counit of the same universal point.
 These maps do not assert preservation of a canonical sublattice or define phi. -/

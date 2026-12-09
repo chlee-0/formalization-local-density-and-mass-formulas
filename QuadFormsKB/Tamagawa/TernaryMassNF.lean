@@ -12,6 +12,7 @@ $J$ (`exists_isGenNF_of_mem`). So $\Gamma\backslash G/K'$ is the set of left ide
 See Voight 2021, §§17.4–17.7, 26.5; Weil 1982, §3.7(a). Port of `TernaryMass` with ideals in place of scalars.
 -/
 import QuadFormsKB.Tamagawa.TernaryGlueNF
+import QuadFormsKB.Tamagawa.TernaryIndexNF
 
 open NumberField IsDedekindDomain Matrix Quaternion WithZero MulAction
 open scoped RestrictedProduct

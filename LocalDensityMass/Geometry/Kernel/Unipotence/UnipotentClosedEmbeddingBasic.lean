@@ -1,6 +1,8 @@
 import LocalDensityMass.Foundations.Representations.FaithfulCoordinateRationalRepresentation
 import LocalDensityMass.Foundations.FlatDescent.SelfTensorGroup
 import LocalDensityMass.Foundations.Unipotence.UnitriangularEmbeddingCriterionBasic
+import LocalDensityMass.Foundations.HopfAlgebras.CoactionTriangularMatrices
+import LocalDensityMass.Foundations.Unipotence.GeometricUnitriangularGroupFactor
 
 /-! Universal rational unipotence constructs a closed unitriangular
 group embedding for every affine finite-type group over ANY field. The same

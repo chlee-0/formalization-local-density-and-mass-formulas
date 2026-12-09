@@ -1,7 +1,6 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.IdeleChart
 import QuadFormsKB.Tamagawa.IdeleClass
 import QuadFormsKB.Weil.ProductFormulas
-import QuadFormsKB.Analysis.DifferentLocal
 
 /-!
 # The idele → ideal map $\mathbb A_f^\times\to I_F$

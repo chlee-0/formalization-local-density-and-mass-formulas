@@ -10,7 +10,7 @@
 
 See Weil 1982, Thm 2.3.1 (∏_v r_v = 1); §3.7, pp. 64-65 [unverified page].
 -/
-import QuadFormsKB.Tamagawa.Measure.Weil.GnatNSBox
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatNSFib
 
 open MeasureTheory Measure Set Function Topology NumberField NumberField.InfinitePlace IsDedekindDomain Filter
 open scoped ENNReal NNReal Quaternion

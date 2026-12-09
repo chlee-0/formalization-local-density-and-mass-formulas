@@ -10,8 +10,8 @@
 
 
 -/
-import QuadFormsKB.Literature.HasseNorm.Infinite
 import QuadFormsKB.Literature.LocalGlobal.SquaresLocalGlobal
+import QuadFormsKB.Literature.HasseNorm.Places
 
 open Module NumberField IsDedekindDomain WithZero
 open scoped nonZeroDivisors

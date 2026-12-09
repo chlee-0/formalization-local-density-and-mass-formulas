@@ -1,7 +1,6 @@
 import LocalDensityMass.Foundations.ReductiveGroups.OrbitsAndWeights.CyclicClosedDualOrbit
 import LocalDensityMass.Foundations.ReductiveGroups.OrbitsAndWeights.ProjectiveOrbitAffineRestriction
 import LocalDensityMass.Foundations.ReductiveGroups.OrbitsAndWeights.ProjectiveOrbitLinearChartCover
-import LocalDensityMass.Foundations.ReductiveGroups.OrbitsAndWeights.RetainedOrbitWeightSpecialization
 
 /-! The orbit charts from the cyclic carrier's closed dual orbit. -/
 
@@ -95,50 +94,47 @@ theorem exists_closedDual_normalizer_affine_chart_cover
     (B : HopfIdeal k G) (hB : HopfIdeal.IsBorelOverAlgClosed k G B) (hBT : B ≤ T)
     (m : M) (hm : Module.IsUnimodular k m)
     (hline : (k ∙ m).stabilizerHopfIdeal G = B) :
-    let W := cyclicSubcomodule (k := k) (H := G) m
-    let _ : AddCommGroup W := Module.addCommMonoidToAddCommGroup k
-    let _ : Module.Finite k W := cyclicSubcomodule_finite (H := G) m
-    let w := cyclicVector (k := k) (H := G) m
-    let hw := cyclicVector_isUnimodular (H := G) m hm
-    ∃ (i : X) (θ : Module.Dual k W) (hψ : Module.IsUnimodular k (θ.comp (proj i)))
+    ∃ (i : X) (θ : Module.Dual k (cyclicSubcomodule (k := k) (H := G) m))
+        (hψ : Module.IsUnimodular k (θ.comp (proj i)))
         (b : Module.Dual k M),
       let ψ := θ.comp (proj i)
       let φ (n : N) := b.comp (act[M] n.val⁻¹)
-      let φW (n : N) := ψ.comp (act[W] n.val⁻¹)
+      let φW (n : N) := ψ.comp (act[(cyclicSubcomodule (k := k) (H := G) m)] n.val⁻¹)
       IsClosed (Set.range (orbit ψ hψ)) ∧
-      b.comp W.subtype.toLinearMap = ψ ∧
-      (∀ n : N, (φ n).comp W.subtype.toLinearMap = φW n ∧
+      b.comp (cyclicSubcomodule (k := k) (H := G) m).subtype.toLinearMap = ψ ∧
+      (∀ n : N,
+        (φ n).comp (cyclicSubcomodule (k := k) (H := G) m).subtype.toLinearMap = φW n ∧
         Comodule.matrixCoefficient (C := G) (φ n) m =
-          Comodule.matrixCoefficient (C := G) (φW n) w ∧
-        orbit m hm ⁻¹ᵁ chart[M] (φ n) = orbit w hw ⁻¹ᵁ chart[W] (φW n)) ∧
+          Comodule.matrixCoefficient (C := G) (φW n) (cyclicVector (k := k) (H := G) m) ∧
+        orbit m hm ⁻¹ᵁ chart[M] (φ n) =
+          orbit (cyclicVector (k := k) (H := G) m)
+              (cyclicVector_isUnimodular (H := G) m hm) ⁻¹ᵁ
+            chart[(cyclicSubcomodule (k := k) (H := G) m)] (φW n)) ∧
       (∀ g : P, ∃ n : N, φ n (act[M] g m) ≠ 0) ∧
       (⨆ n, ιorbit m hm ⁻¹ᵁ chart[M] (φ n)) = ⊤ ∧
       ∀ n : N, IsAffineOpen (ιorbit m hm ⁻¹ᵁ chart[M] (φ n)) ∧
         Function.Surjective ((ιorbit m hm).app (chart[M] (φ n))) := by
   dsimp only
-  let W := cyclicSubcomodule (k := k) (H := G) m
-  letI : AddCommGroup W := Module.addCommMonoidToAddCommGroup k
-  letI : Module.Finite k W := cyclicSubcomodule_finite (H := G) m
-  let w : W := cyclicVector (k := k) (H := G) m
-  let hw : Module.IsUnimodular k w := cyclicVector_isUnimodular (H := G) m hm
-  have hWline : (k ∙ w).stabilizerHopfIdeal G = B :=
+  have hWline : (k ∙ (cyclicVector (k := k) (H := G) m)).stabilizerHopfIdeal G = B :=
     (cyclicVector_stabilizer (H := G) m).trans hline
   obtain ⟨σ, i, a, ha, x, θ, hψ, hσ, hwa, hxf, hx, hη, hdual⟩ :=
     exists_cyclic_projected_covector_closedOrbit G π hπ hG hT B hB hBT m hm hline
   let ψ := θ.comp (proj i)
-  let f := W.subtype
+  let f := (cyclicSubcomodule (k := k) (H := G) m).subtype
   have hf : Function.Injective f.toLinearMap := by
     intro x y hxy
     apply Subtype.ext
     simpa only [f, Comodule.Hom.coe_toLinearMap, Subcomodule.subtype_apply] using hxy
-  have hfw : f w = m := by
-    change (w : M) = m
+  have hfw : f (cyclicVector (k := k) (H := G) m) = m := by
+    change ((cyclicVector (k := k) (H := G) m) : M) = m
     exact cyclicVector_coe (H := G) m
-  obtain ⟨b, hb, hcompare⟩ := exists_ambient_chart_extension G f hf m hm w hw hfw ψ
+  obtain ⟨b, hb, hcompare⟩ := exists_ambient_chart_extension G f hf m hm
+    (cyclicVector (k := k) (H := G) m) (cyclicVector_isUnimodular (H := G) m hm) hfw ψ
   let φ (n : N) := b.comp (act[M] n.val⁻¹)
   have hnonzero (g : P) : ∃ n : N, φ n (act[M] g m) ≠ 0 := by
     obtain ⟨n, hn⟩ := exists_normalizer_chart_covector_ne_zero
-      G π hπ w hw hT B hB hBT hWline σ hσ g a ha hwa θ hη x hxf hx
+      G π hπ (cyclicVector (k := k) (H := G) m) (cyclicVector_isUnimodular (H := G) m hm)
+      hT B hB hBT hWline σ hσ g a ha hwa θ hη x hxf hx
     have he := congrArg g.ofConv (hcompare n.val).2.1
     simp only [Comodule.apply_matrixCoefficient] at he
     exact ⟨n, fun hz => hn (he.symm.trans hz)⟩

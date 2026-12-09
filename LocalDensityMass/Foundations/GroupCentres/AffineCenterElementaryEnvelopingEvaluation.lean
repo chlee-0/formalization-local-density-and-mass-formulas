@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveEnvelopingEvaluation
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryCharacterClosed
-import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementarySkewModule
 
 noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MonoidalCategory CartesianMonoidalCategory

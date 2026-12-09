@@ -1,6 +1,6 @@
 import LocalDensityMass.Foundations.FlatDescent.ResidueTensorComparisonBasic
 import LocalDensityMass.Geometry.Residual.ScalarResidualQuotient
-import LocalDensityMass.Foundations.FlatDescent.ResidueTensorScalarTowerBasic
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-! Residue-field tensor quotients of the same canonical spaces.
 The residue inclusion, scalar action and full quadratic polynomial agree. -/

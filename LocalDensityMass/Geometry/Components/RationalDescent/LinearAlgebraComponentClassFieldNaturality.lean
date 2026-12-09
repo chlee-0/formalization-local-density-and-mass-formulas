@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.ComponentClassFieldNaturality
+import LocalDensityMass.Geometry.Components.RationalDescent.LinearAlgebraComponentClassFieldEquivalence
 
 /-! Same component group identity/tower laws. All point extensions
 use retained scalar pullback groups and the canonical tensor isomorphism;

@@ -1,8 +1,5 @@
 import LocalDensityMass.Geometry.Residual.ReducedResidualQuadraticTargetBasic
-import LocalDensityMass.Geometry.Residual.ResidualQuadraticTargetCoordinates
-import LocalDensityMass.Foundations.AffineGeometry.Coordinates.ReducedCoordinatesBasic
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.FullResidualReflections
-import LocalDensityMass.Geometry.Smoothening.SmoothFieldReduced
 
 
 

@@ -26,6 +26,7 @@ Def. 16.3.1 (reduced norm of a lattice), Prop. 26.3.9 and (26.3.12) (multiplicat
 local-global bijection for ideals of prime-power norm); locators checked in the author's PDF.
 -/
 import QuadFormsKB.Tamagawa.QuatOrderIdeals
+import QuadFormsKB.Tamagawa.QuatOrderGlobal
 
 open NumberField IsDedekindDomain Quaternion
 

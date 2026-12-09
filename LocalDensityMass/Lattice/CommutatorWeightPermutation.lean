@@ -1,5 +1,6 @@
 import LocalDensityMass.Lattice.CommutatorWeightTransport
 import LocalDensityMass.Foundations.Representations.RepresentationPureCharacter
+import LocalDensityMass.Foundations.Representations.FiniteSubgroupStabilizer
 
 /-! Permutations of the finite nonzero character-weight type. -/
 noncomputable section

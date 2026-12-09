@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.FlagVarieties.Families.FlagDiagonalGroup
-import LocalDensityMass.Geometry.Smoothening.AffineHopf
+import LocalDensityMass.Foundations.FlagVarieties.Families.FlagCommutativeContainment
 import Mathlib.RingTheory.Bialgebra.GroupLike
 
 

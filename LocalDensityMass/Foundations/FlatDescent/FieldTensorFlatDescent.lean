@@ -1,4 +1,3 @@
-import LocalDensityMass.Geometry.Residual.ResidualSchemeSurjectivity
 import LocalDensityMass.Geometry.Components.RationalDescent.ComponentAffineFieldBaseChange
 
 /-! Field tensor flatness reflects through a linear scalar retraction.

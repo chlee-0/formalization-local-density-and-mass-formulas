@@ -33,8 +33,8 @@ $w(M) = [K_0' : K_M\cap K_0']/[K_M : K_M\cap K_0']$ (`locWeight`), $W_\mathfrak 
 See Weil 1982, §3.4 [unverified]; Kitaoka 1993, §5.6 and §6.8 [unverified]; O'Meara 1963, §§91–93, pp. 239–279 (background);
 Hanke 2004, §3 (local densities by counting) [unverified]. Indices are 0-based ($e_0$ is the first basis vector).
 -/
-import QuadFormsKB.Tamagawa.OrbitCount
-import QuadFormsKB.Tamagawa.LocalOrbitalGlobal
+import QuadFormsKB.Tamagawa.LocalOrbital
+import QuadFormsKB.Tamagawa.OrbitOpenness
 
 open Matrix MulAction
 

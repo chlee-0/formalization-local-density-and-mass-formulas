@@ -1,8 +1,5 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.ResidualKernelSmoothSmoothness
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.ResidualReducedKernelTopology
-import LocalDensityMass.Geometry.Smoothening.AffineReducedFieldSmooth
-import LocalDensityMass.Geometry.Smoothening.SmoothFieldReduced
-import LocalDensityMass.Foundations.Unipotence.AffineAdditiveTorsorScheme
 
 /-! Exact U=(ker phi)_red comparison AFTER whole-kernel dimension addition.
 The canonical quotient map remains the entire inverse. The tangent-space criterion stays explicit. -/

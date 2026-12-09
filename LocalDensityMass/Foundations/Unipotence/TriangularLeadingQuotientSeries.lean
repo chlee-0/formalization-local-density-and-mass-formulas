@@ -1,5 +1,7 @@
-import LocalDensityMass.Foundations.Unipotence.TriangularLeadingQuotientExtension
 import LocalDensityMass.Foundations.GroupSchemes.LeadingGlobalSeries
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ClosedFieldInvariantQuotient
+import LocalDensityMass.Foundations.HopfAlgebras.TauCetiGammaPullbackInitial
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupKernelFactorPullback
 
 /-! Successor maps for the same supplied finite series. The closed steps remain, while the invariant quotients receive group maps. -/
 noncomputable section

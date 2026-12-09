@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.Unipotence.WittTwoPoints
-import LocalDensityMass.Geometry.Smoothening.AdditiveGroupScheme
+import LocalDensityMass.Foundations.Smoothness.AffineEtaleReduction
 import Mathlib.Tactic.FinCases
 
 /-! The affine polynomial Witt extension, represented on all schemes.

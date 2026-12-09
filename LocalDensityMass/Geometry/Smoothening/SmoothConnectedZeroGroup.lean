@@ -1,6 +1,7 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ZeroDimensionalGroup
 import LocalDensityMass.Geometry.Smoothening.AffineReducedFieldSmooth
 import LocalDensityMass.Geometry.Smoothening.SmoothFieldReduced
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 /-! The zero branch for an arbitrary smooth connected affine group over its
 field. Reducedness and finite type are derived. No triviality, affine

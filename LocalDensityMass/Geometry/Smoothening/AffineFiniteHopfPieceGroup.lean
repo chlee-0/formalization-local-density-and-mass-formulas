@@ -1,4 +1,6 @@
 import LocalDensityMass.Geometry.Smoothening.AffineFiniteHopfPiece
+import LocalDensityMass.Geometry.Smoothening.AffineHopfRepresentation
+import LocalDensityMass.Geometry.Smoothening.AffineHopfSubalgebraBasic
 
 /-! Represented GROUPS of the constructed finite Hopf pieces, and their
 group projections. No quotient or flatness certificate. -/

@@ -13,7 +13,7 @@
 
 See Weil 1982, §2.3 (Haar uniqueness behind Thm 2.3.1) [unverified page].
 -/
-import QuadFormsKB.Tamagawa.Measure.Weil.GnatComparison
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqGlobal
 
 open MeasureTheory Measure Set Function Topology NumberField
 open scoped ENNReal NNReal

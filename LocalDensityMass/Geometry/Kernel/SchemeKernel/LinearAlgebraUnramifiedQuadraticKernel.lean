@@ -1,6 +1,5 @@
-import LocalDensityMass.Lattice.UnramifiedLatticeBasic
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.IntegralReflection
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.QuadraticKernelDivisibilityBasic
+import LocalDensityMass.Lattice.UnramifiedNormLattice
 
 /-! Complete divisibility prefix is in Basic. All imports
 and the later squared-basis proof are retained without mathematical edits. -/

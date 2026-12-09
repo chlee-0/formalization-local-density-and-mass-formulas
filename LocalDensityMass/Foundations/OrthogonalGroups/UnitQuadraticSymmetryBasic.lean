@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.CharacteristicTwoSymmetry
-import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticIsometryPointNaturalityBasic
 
 /-! Exact existing unit-symmetry statements and proofs, with a focused import closure. -/
 noncomputable section

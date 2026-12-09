@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.LatticeTheory.GenericScaledLog
+import LocalDensityMass.Foundations.AffineGeometry.Points.GenericNormPoint
 
 /-! Source logarithmic tensor sentence on same B_s tensor square.
 The exact coefficient map retains R on the left and every tensor leg. -/

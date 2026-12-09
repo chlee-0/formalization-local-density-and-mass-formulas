@@ -15,6 +15,7 @@
 See Weil 1982, §2.4, Thm 2.4.4 [unverified page].
 -/
 import QuadFormsKB.Tamagawa.Measure.Weil.GnatQuat
+import QuadFormsKB.Tamagawa.Measure.Weil.PDCentre
 
 open MeasureTheory Measure Set Function Topology NumberField
 open scoped ENNReal NNReal

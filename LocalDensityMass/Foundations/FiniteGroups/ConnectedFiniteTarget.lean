@@ -1,4 +1,8 @@
-import LocalDensityMass.Geometry.Residual.QuotientReductivity
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalIsoBasic
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ReducedAffineGroupAlgebraBasic
+import LocalDensityMass.Foundations.FiniteGroups.FiniteSchemeGlobalFinite
+import LocalDensityMass.Foundations.Smoothness.FiniteEtaleGeometricSplit
+import LocalDensityMass.Geometry.Components.ComponentSchemes.SplitComponentUniversal
 
 /-! Entire maps from connected reduced affine schemes to finite targets are
 constant after a rational anchor. The finite target may be nonreduced. -/

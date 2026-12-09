@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.CotangentTheory.AdaptedGlobalDifferentialSquare
+import LocalDensityMass.Foundations.CotangentTheory.AdaptedSuccessorRelations
 
 /-! Finite divided rows and all saturated relations are compared in the same
 identity coordinates. No finite ideal or linear span is asserted saturated. -/

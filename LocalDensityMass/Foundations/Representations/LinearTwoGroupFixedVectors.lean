@@ -1,4 +1,6 @@
-import LocalDensityMass.Foundations.Representations.AffineTwoGroupFixedVectors
+import LocalDensityMass.Foundations.FiniteGroups.FiniteFixedSpaceCompactness
+import LocalDensityMass.Foundations.Representations.TwoGroupFixedVectors
+import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic
 
 /-! Fixed vectors for geometric matrix two-groups. The actor group need not
 be defined over the finite ground field: only its faithful finite

@@ -5,8 +5,6 @@ Authors: Jonathan Hanke
 -/
 import QuadFormsKB.Tamagawa.LocalOrbital
 import QuadFormsKB.Tamagawa.OrbitHensel
-import QuadFormsKB.Tamagawa.OrbitCount
-import QuadFormsKB.Tamagawa.OrthFq
 import Mathlib.LinearAlgebra.CrossProduct
 
 /-!

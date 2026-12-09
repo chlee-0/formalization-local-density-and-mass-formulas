@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.FlatDescent.AffineMorphismDescent
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.KernelCharacterDifference
 import LocalDensityMass.Foundations.FiniteGroups.IntegralCyclicScheme
 
 /-! Affine group cokernel UP from whole kernel and same Gamma FF.

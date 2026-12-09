@@ -21,7 +21,6 @@ So the base case is now exactly Weil's comparison of residues for the standard o
 -/
 import QuadFormsKB.Tamagawa.LatticeChangeGlobal
 import QuadFormsKB.Tamagawa.QuaternionZeta
-import QuadFormsKB.Literature.LocalGlobal.FieldGeneral
 
 open Matrix NumberField Filter Topology
 

@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineReducedFieldGeometry
 import LocalDensityMass.Geometry.Residual.ResidualTargetGeometryBasic
+import LocalDensityMass.Geometry.Smoothening.AffineReducedFieldSmooth
 
 /-! Product geometry and entire phi coordinate kernels.
 Geometric reducedness and smoothness do not assert flatness of phi. -/

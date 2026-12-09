@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.FiniteGroups.FiniteConstantClosedCoordinates
 import LocalDensityMass.Geometry.Components.KernelComparison.ComponentExactnessSmoothnessAndCentre
+import LocalDensityMass.Manuscript.Section04.ConstantComponentScheme
 
 /-! Same U component constancy through the whole component-kernel
 comparison. The smoothness and centre criteria enter as explicit hypotheses.

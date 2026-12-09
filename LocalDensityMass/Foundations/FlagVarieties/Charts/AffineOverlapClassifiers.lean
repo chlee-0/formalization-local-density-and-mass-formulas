@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Charts.AffinePivotRefinement
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineOverlapClassifiers
+import LocalDensityMass.Foundations.FlagVarieties.Charts.FlagGraphChart
 
 /-! Overlap compatibility and global classifier gluing for every rank and basis. -/
 noncomputable section

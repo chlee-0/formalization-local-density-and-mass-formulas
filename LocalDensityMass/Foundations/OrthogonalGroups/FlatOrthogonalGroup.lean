@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.FlatOrthogonalClosure
+import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
 
 /-! Group structure on the flat closure. Universal flat coordinate
 algebras construct the operations; arbitrary scalar targets remain allowed. -/

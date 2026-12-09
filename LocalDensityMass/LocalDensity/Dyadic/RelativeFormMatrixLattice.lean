@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.LocalFields.FiniteExtension
 import LocalDensityMass.LocalDensity.Odd.GramTransverseProductIndex
 
 noncomputable section

@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.FlatDescent.DenseGroupFlatness
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.InjectiveFieldCoordinates
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineReducedFieldBasic
 import LocalDensityMass.Foundations.FlatDescent.FaithfulAffineEqualizer
 
 /-! Dense whole-coordinate images in reduced affine groups of finite type over finite

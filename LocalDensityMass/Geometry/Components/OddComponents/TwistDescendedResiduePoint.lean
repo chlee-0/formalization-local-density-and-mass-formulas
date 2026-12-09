@@ -1,6 +1,4 @@
 import LocalDensityMass.Geometry.Components.OddComponents.TwistResidueDescentPoint
-import LocalDensityMass.Geometry.Components.OddComponents.TwistDescendedPoints
-import LocalDensityMass.Foundations.AffineGeometry.Coordinates.ResidueAffineGroupCoordinates
 
 /-! The κ-point of the descended twist in `lem:auxiliary-plane-twist`.
 

@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Residual.ResidualHyperbolicActors
+import LocalDensityMass.Foundations.OrthogonalGroups.EvenOrthogonalNormalFixedSpace
+import LocalDensityMass.Geometry.Residual.SymplecticComplement
 
 /-! Whole quadratic complement extension and its even symmetry words.
 These constructions retain Q, rather than merely its characteristic-two polar

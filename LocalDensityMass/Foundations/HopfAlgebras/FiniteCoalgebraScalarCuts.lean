@@ -1,8 +1,9 @@
-import LocalDensityMass.Foundations.HopfAlgebras.CoalgebraSubspaceRestriction
 import Mathlib.RingTheory.Coalgebra.TensorProduct
 import Mathlib.RingTheory.Coalgebra.Convolution
 import Mathlib.RingTheory.Artinian.Module
 import Mathlib.LinearAlgebra.Dual.Lemmas
+import Mathlib.RingTheory.HopkinsLevitzki
+import Mathlib.RingTheory.TensorProduct.Finite
 
 /-! Scalar extension of finite coalgebra embeddings and their
 finite Artinian convolution duals. Splittings are linear, not coalgebra maps. -/

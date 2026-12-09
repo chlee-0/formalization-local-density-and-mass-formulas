@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Residual.ResidualRegularPoint
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisMorphismCore
+import LocalDensityMass.Geometry.Residual.ResidualProductGeometry
 
 /-! Same residual target component group and projection.
 These declarations do not require source-kernel component comparisons. -/

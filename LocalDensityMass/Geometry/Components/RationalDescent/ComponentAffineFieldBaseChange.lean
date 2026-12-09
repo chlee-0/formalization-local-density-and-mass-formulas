@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.GroupFiberNeighborhood
+import Mathlib.AlgebraicGeometry.Morphisms.SchemeTheoreticallyDominant
 
 /-! Arbitrary field pullbacks of affine component maps. Right
 scalar tensor coordinates equal scheme/group pullbacks, with both

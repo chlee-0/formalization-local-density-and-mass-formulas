@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.Unipotence.WittTwoDiagonalObstruction
 import LocalDensityMass.Foundations.Unipotence.ProductQuotientWittFactor
 
 /-! Product and faithfully flat quotient propagation of the Witt

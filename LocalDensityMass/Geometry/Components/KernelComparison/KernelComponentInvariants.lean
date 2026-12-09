@@ -1,5 +1,5 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.UComponentProjectionCore
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentInvariantAlgebra
+import LocalDensityMass.Geometry.Components.KernelComparison.ResidualKernelComponents
 
 /-! Galois invariant finite-etale kappa algebras for the U/full kernel. These are constructed descent candidates; scalar surjectivity,
 projections and represented component group models remain separate. -/

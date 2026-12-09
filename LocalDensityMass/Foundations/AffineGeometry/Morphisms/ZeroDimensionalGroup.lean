@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.GroupGammaUnitFibre
+import LocalDensityMass.Foundations.FiniteGroups.AffineGlobalFiniteType
 import Mathlib.RingTheory.HopkinsLevitzki
 import Mathlib.RingTheory.Spectrum.Prime.Noetherian
 import Mathlib.Topology.Separation.Connected

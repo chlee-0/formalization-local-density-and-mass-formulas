@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Smoothening.AffineFiniteHopfPieceGroup
+import Mathlib.RingTheory.Ideal.Quotient.Operations
+import Mathlib.RingTheory.Noetherian.Defs
 
 /-! Entire augmentation fibre ideals and their finite selection in a noetherian
 receiving ring. No flatness, quotient or stabilization certificate is assumed. -/

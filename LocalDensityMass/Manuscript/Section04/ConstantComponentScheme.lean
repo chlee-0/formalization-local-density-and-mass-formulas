@@ -1,6 +1,4 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ConstantComponentAlgebraCore
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.FiniteFunctionGroupReflectionCore
-import LocalDensityMass.Foundations.FlatDescent.ScalarFiberTestPoints
 
 /-! The constant finite group scheme of the same component
 group is isomorphic to the target, including all scheme tests and Pi. -/

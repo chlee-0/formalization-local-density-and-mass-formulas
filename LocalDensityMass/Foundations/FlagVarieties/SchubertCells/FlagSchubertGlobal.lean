@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertOverlap
+import LocalDensityMass.Foundations.FlagVarieties.Families.FlagRationalAction
 
 /-! Whole global rank loci from the same closed graph receivers.
 No affine cells, Schubert filtration, invariant slice or fixed point is assumed. -/

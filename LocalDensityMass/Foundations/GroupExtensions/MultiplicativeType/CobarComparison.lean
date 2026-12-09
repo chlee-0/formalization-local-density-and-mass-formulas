@@ -1,6 +1,7 @@
 import LocalDensityMass.Foundations.GroupExtensions.SquareZero.SquareZeroComparison
 import LocalDensityMass.Foundations.GroupExtensions.HochschildCohomology.HochschildMultiplicativeType
 import LocalDensityMass.Foundations.GroupExtensions.HochschildCohomology.HochschildDiagonalizable
+import LocalDensityMass.Foundations.GroupExtensions.HochschildCohomology.HochschildComplex
 
 /-! The same adjoint coefficient occurs in B.2.6 and Remark B.2.4.
 Only the parenthesization of its tensor cochains changes. -/

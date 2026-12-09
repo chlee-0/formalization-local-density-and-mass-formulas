@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FlatDescent.FlatPointDimension
+import LocalDensityMass.Geometry.Smoothening.CotangentKrullBound
 import Mathlib.RingTheory.KrullDimension.Polynomial
 
 /-! Dimension at a rational point of affine space, as used in the smooth chart argument.

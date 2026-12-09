@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ResidualConstantComponentsSmoothness
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ResidualComponentDicksonPoints
 
 /-! Residue field finite-etale residual component group scheme coordinates,
 indexed by positive even factors and matched with the Dickson point

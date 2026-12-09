@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionResidualVectorLocalization
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.NaiveReflection
 
 /-! The localized vector norm inverse is the stored coefficient
 of the same universal tensor reflection. -/

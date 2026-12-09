@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertReceiverOrder
+import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertStability
 
 /-! First nonempty whole filtration intersection in same closed orbit.
 No source or receiver is reduced. Rational stability is the LOCAL7782 formulation. -/

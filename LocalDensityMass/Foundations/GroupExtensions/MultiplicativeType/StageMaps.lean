@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.GroupExtensions.MultiplicativeType.AdicTower
-import LocalDensityMass.Foundations.GroupExtensions.MultiplicativeType.SplitCoordinates
 import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.BaseChange
 
 /-! The affine coordinate maps in (B.3.1) and their adjacent transitions. -/

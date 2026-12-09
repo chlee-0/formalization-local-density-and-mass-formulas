@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.TerminalIntrinsicKernelRange
 import LocalDensityMass.Geometry.Residual.TensorResidualProjectionBasic
+import LocalDensityMass.Geometry.Kernel.Quotients.TerminalKernelNormAction
 
 /-! Exact quotient descent using the generic equivalence,
 intrinsic range, and the same quotient projection. -/

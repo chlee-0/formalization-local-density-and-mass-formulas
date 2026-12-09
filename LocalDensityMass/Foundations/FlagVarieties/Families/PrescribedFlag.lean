@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.FlagVarieties.PrescribedCharacterFlag
 import LocalDensityMass.Foundations.FlagVarieties.Families.LineCharacter
-import LocalDensityMass.Foundations.FlagVarieties.Families.SolvableFlags
 
 /-! Milne 17.9: a complete character flag through the same Chevalley
 line, in its same represented carrier. No flag scheme or orbit

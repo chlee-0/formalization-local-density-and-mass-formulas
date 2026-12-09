@@ -21,7 +21,7 @@ import QuadFormsKB.Tamagawa.TernarySOMassNF
 import QuadFormsKB.Tamagawa.TernaryLocalFactorNF
 import QuadFormsKB.Tamagawa.TernaryCovolNF
 import QuadFormsKB.Tamagawa.LatticeLocalGenNF
-import QuadFormsKB.Tamagawa.TauFour
+import QuadFormsKB.Tamagawa.MassSOLatNF
 
 open NumberField IsDedekindDomain Matrix Quaternion Real
 open scoped nonZeroDivisors

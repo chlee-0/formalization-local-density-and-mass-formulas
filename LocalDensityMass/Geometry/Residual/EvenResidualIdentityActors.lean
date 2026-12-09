@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticSymmetryFamily
 import LocalDensityMass.Geometry.Residual.OddResidualIdentityProjection
+import LocalDensityMass.Geometry.Residual.EvenResidualNormalUnipotence
 
 /-! Connected quadratic symmetry families lift TWO-symmetry actors
 into same H0, with both entire triangles. Normality is

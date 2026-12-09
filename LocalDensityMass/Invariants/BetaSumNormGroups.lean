@@ -1,6 +1,4 @@
 import LocalDensityMass.Lattice.JordanScalarNormWeight
-import LocalDensityMass.Foundations.LocalFields.SignedValuation
-import LocalDensityMass.Foundations.GroupSchemes.SquareApproximation
 import Mathlib.RingTheory.Localization.Integer
 
 /-! Arithmetic for `lem:beta-sum-norm-groups`. The norm groups use the Gram form on

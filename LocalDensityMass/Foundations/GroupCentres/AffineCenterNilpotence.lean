@@ -1,6 +1,6 @@
-import LocalDensityMass.Foundations.GroupCentres.AffineCenterUnipotence
-import LocalDensityMass.Geometry.Kernel.Unipotence.UnipotentUnitriangularEmbedding
 import LocalDensityMass.Foundations.Unipotence.UnitriangularSchemeNilpotence
+import LocalDensityMass.Foundations.GroupCentres.AffineCenterReduction
+import LocalDensityMass.Geometry.Kernel.Unipotence.UnipotentClosedEmbeddingBasic
 
 /-! A rationally unipotent affine group and its connected reduced
 centre have a common finite central-series bound on every scheme test. -/

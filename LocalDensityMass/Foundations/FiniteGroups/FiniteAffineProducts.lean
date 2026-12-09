@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Residual.GeometricResidualSurjectivity
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-! Finite products over an affine scheme are affine and locally of
 finite type when their factors are. Empty support is the same base. -/

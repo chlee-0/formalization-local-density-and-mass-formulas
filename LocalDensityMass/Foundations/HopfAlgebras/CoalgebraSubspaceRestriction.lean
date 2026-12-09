@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlatDescent.TensorSubalgebraIntersection
 import Mathlib.RingTheory.Coalgebra.Hom
+import Mathlib.LinearAlgebra.Basis.VectorSpace
 
 /-! Restrict the same coalgebra to a tensor-stable linear subspace.
 The splitting is linear only. No algebra or coalgebra retraction is assumed. -/

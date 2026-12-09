@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.FiniteGroups.FiniteSchemeProductInclusion
-import LocalDensityMass.Foundations.FlagVarieties.Families.IncidenceAction
+import LocalDensityMass.Foundations.Unipotence.WittTwoAdditiveSubgroup
 
 /-! Finite incidence intersection and its whole universal test property. -/
 noncomputable section

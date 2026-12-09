@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Charts.AffineGraphCrossChart
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineSplitFramePivots
+import LocalDensityMass.Foundations.FlagVarieties.Charts.FlagGraphChart
 
 /-! Affine split-frame pivot cover for every rank and basis. -/
 noncomputable section

@@ -1,5 +1,4 @@
 import LocalDensityMass.Lattice.ExteriorFiltration
-import LocalDensityMass.Foundations.LatticeTheory.ModularIteration
 import Mathlib.FieldTheory.Perfect
 import Mathlib.LinearAlgebra.ExteriorPower.Basis
 

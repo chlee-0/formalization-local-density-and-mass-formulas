@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticTensorActionBasic
-import LocalDensityMass.Foundations.Representations.TensorActionScalarNaturalityBasic
 import LocalDensityMass.Geometry.Residual.ResidualQuadraticTargetCoordinates
 
 /-! Whole quadratic and two-array receiving point group homomorphisms. -/

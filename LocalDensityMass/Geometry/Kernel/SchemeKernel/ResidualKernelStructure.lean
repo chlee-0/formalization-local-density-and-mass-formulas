@@ -1,5 +1,5 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.ResidualKernelFinitePoints
-import LocalDensityMass.Foundations.FiniteGroups.FiniteFieldPointSupport
+import LocalDensityMass.Foundations.FiniteGroups.FiniteReducedProducts
 
 /-! Same reduced phi kernel is normal on all scheme tests through its universal conjugation factor; finite-field supports give finite order. -/
 noncomputable section

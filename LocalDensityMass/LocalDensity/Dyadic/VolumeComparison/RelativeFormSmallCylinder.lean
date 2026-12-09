@@ -4,7 +4,6 @@ import LocalDensityMass.LocalDensity.Dyadic.RelativeFormRestrictedImage
 import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.IntegralBall
 import LocalDensityMass.LocalDensity.Dyadic.Cover
 import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.CylinderAnalyticChart
-import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.DyadicGramTubeIntegral
 
 noncomputable section
 

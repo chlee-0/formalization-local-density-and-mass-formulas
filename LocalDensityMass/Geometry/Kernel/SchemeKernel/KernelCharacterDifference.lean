@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FlatDescent.AffineGaExtensionDescent
+import LocalDensityMass.Foundations.HopfAlgebras.AffinePrimitiveAdditiveMap
 
 /-! Push the whole kernel-pair difference along a kernel
 character. The kernel may be nonreduced. No Ga kernel,section or cocycle is

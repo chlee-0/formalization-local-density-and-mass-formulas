@@ -1,5 +1,5 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentTensorPointsCore
-import LocalDensityMass.Geometry.Components.RationalDescent.LinearAlgebraComponentFieldTowerCoordinates
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentFieldTowerCoordinates
 
 /-! Identity/tower group compatibility via all-test pullback point groups.
 The existing tensorGroup structures are retained. No group is transferred along

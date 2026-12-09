@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.Smoothness.FiniteEtaleIdempotents
+import LocalDensityMass.Foundations.Smoothness.EtaleReductionFamily
 import Mathlib.RingTheory.Artinian.Ring
 import Mathlib.RingTheory.LocalRing.Quotient
 

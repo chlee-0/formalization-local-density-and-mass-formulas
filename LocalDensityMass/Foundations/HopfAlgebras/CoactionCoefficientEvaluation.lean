@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.Unipotence.SchemeLinearUnipotence
+import LocalDensityMass.Foundations.HopfAlgebras.CoactionInvariantDescent
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry Module

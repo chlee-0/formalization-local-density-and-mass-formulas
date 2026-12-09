@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.LocalFields.SpecialLiftedAdic
+import Mathlib.RingTheory.Ideal.Operations
+import Mathlib.RingTheory.Nilpotent.Basic
 
 /-! An algebra endomorphism congruent to identity modulo a nilpotent
 ideal square is bijective. Its difference raises powers. No dimension,

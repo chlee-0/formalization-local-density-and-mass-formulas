@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.GroupSchemes.GenericLeadingRelations
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.LocalizedGenericEmbedding
+import LocalDensityMass.Foundations.CommutativeAlgebra.GenericPolynomialRelations
 
 /-! The principal chart localization and its polynomial coefficient
 maps retain both old scalar maps and the entire generic evaluation square. -/

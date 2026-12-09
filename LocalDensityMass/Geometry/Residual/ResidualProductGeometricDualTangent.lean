@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Residual.ResidualProductPointDualTangent
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.GroupFiberNeighborhood
 
 /-! Receiving dual-number fibres of the same scalar pullback.
 This is the geometric tangent-fibre comparison, before any smoothness criterion. -/

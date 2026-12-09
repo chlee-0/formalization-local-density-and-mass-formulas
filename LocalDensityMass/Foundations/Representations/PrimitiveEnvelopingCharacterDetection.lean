@@ -1,7 +1,5 @@
 import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveEnvelopingPrimitiveEquivalence
-import LocalDensityMass.Geometry.Components.RationalDescent.FrobeniusEnvelopingCommutativeGroup
 import LocalDensityMass.Foundations.HopfAlgebras.AffinePrimitiveAdditiveMap
-import LocalDensityMass.Foundations.AffineGeometry.Coordinates.RightInvariantAffineCoordinates
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry

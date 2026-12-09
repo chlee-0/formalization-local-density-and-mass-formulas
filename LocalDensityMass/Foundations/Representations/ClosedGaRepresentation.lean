@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.Representations.ClosedSubgroupRepresentation
-import LocalDensityMass.Foundations.Representations.FiniteCoordinateRepresentation
 import LocalDensityMass.Foundations.Representations.ClosedGaStabilizer
 
 /-! The finite coordinate representation of an arbitrary affine

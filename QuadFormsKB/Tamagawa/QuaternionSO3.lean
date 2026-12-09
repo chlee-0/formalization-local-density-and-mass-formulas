@@ -30,7 +30,6 @@ See Weil 1982, §3.7(a); Voight, *Quaternion Algebras* (2021), §4.5 and Prop. 4
 Vignéras 1980, Ch. I, §3 [unverified]; Cartan–Dieudonné in the form of Lam 2005, Ch. I (reflections).
 -/
 import QuadFormsKB.Tamagawa.Quaternion
-import QuadFormsKB.Literature.LocalGlobal.FieldGeneral
 
 open Quaternion Matrix
 

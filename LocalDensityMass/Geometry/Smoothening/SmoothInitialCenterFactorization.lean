@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Smoothening.SmoothAffineChainFactorization
+import LocalDensityMass.Geometry.Smoothening.SmoothTestCenterFactorization
 
 /-! Smooth affine tests at the FIRST specialized h full centre.
 Finite étale whole points and constructed finite residue realizations

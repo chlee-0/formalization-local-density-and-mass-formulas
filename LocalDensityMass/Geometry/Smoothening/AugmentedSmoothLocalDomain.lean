@@ -1,4 +1,8 @@
-import LocalDensityMass.Geometry.Smoothening.SmoothTestFiberNilpotence
+import LocalDensityMass.Foundations.CommutativeAlgebra.AugmentationIdealGeneration
+import LocalDensityMass.Foundations.CommutativeAlgebra.PolynomialCompletionDomain
+import LocalDensityMass.Foundations.FiniteGroups.SecondOrderParameters
+import LocalDensityMass.Foundations.LocalFields.AdicQuotientAutomorphism
+import LocalDensityMass.Foundations.LocalFields.LiftedAdicComparison
 
 /-! A formally smooth noetherian local algebra over a field, with augmentation and essentially finite type, injects into constructed polynomial
 completion coordinates. Domainhood is derived, not assumed. -/

@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisRecovery
+import LocalDensityMass.Geometry.Components.KernelComparison.KernelComponentInvariants
+import LocalDensityMass.Geometry.Components.KernelComparison.KernelGeometricComponents
 
 /-! Finite normal fields/actions and whole scalar recovery for same
 kernel invariant algebras. Projections/group quotient remain separate. -/

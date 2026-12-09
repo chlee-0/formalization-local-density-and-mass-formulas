@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.OrthogonalGroups.IntegralIsometry
+import LocalDensityMass.Foundations.OrthogonalGroups.RankFourRadical
 import Mathlib.LinearAlgebra.QuadraticForm.Prod
 import Mathlib.LinearAlgebra.Basis.Prod
 

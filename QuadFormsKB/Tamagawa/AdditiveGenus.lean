@@ -1,7 +1,7 @@
 import QuadFormsKB.Tamagawa.AdditiveZeta
-import QuadFormsKB.Tamagawa.MassFormula
 import QuadFormsKB.HilbertModular.GenusTheta
 import QuadFormsKB.Tamagawa.ZetaResidue
+import QuadFormsKB.HilbertModular.ThetaGenusInv
 
 /-!
 # Weil's additive zeta function of a genus and its residue $\rho_F\tau(SO)\hat\Phi(0)/2$

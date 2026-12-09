@@ -1,6 +1,3 @@
-import QuadFormsKB.Tamagawa.Measure.Weil.AdditiveChart
-import QuadFormsKB.Tamagawa.Measure.Weil.AdditiveScaling
-import QuadFormsKB.Tamagawa.Measure.Weil.Ideles
 import QuadFormsKB.Tamagawa.Measure.Weil.SL2Finite
 import Mathlib.MeasureTheory.Measure.RegularityCompacts
 import Mathlib.Topology.UniformSpace.Uniformizable

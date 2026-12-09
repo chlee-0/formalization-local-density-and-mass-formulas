@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.OrthogonalGroups.IntegralIsometry
 import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonal
 
 /-! Change integral coordinates on both arrays of the naive group. -/

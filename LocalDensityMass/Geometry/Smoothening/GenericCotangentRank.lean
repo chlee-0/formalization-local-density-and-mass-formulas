@@ -1,6 +1,5 @@
 import LocalDensityMass.Geometry.Smoothening.OrthogonalTangentRank
 import LocalDensityMass.Geometry.Smoothening.SmootheningGenericFiber
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGroupTranslation
 
 /-! Transport the generic identity cotangent rank through the
 naive/flat-closure/FIRST/chain comparison, with counits and coordinates.

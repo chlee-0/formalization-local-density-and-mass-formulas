@@ -1,5 +1,6 @@
-import QuadFormsKB.Tamagawa.Measure.Weil.SplitSL1Finite
 import QuadFormsKB.Tamagawa.Measure.Weil.QuatNrdFibration
+import QuadFormsKB.Tamagawa.Measure.Weil.SL2Measure
+import QuadFormsKB.Tamagawa.Measure.Weil.SplitSL1Iso
 
 /-!
 # $\psi_*\mu_{\mathrm{SL}_1} = \mu_T$ for split $D$: the reduction to one box

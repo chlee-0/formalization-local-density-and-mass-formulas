@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FlagVarieties.Families.FlagRationalSubspaces
+import LocalDensityMass.Foundations.FlagVarieties.Families.FlagStabilizerConnected
 
 /-! The regular action on the same extracted rational subspaces.
 All coefficient normalization uses the affine global-section Iso. -/

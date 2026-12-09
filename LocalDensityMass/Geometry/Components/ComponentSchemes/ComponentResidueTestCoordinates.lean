@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Components.ComponentSchemes.GeometricComponentPointHom
+import LocalDensityMass.Foundations.FlatDescent.ScalarFiberTestPoints
 
 /-! Whole projections and scalar-test coordinates of source
 pullback points. No comparison or group-operation certificate is supplied. -/

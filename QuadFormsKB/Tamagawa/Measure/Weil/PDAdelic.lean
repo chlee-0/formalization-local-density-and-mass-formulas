@@ -18,9 +18,8 @@ See Weil 1982, §3.7(a), p. 63 ($SO_3 \cong D^\times/G_m$ as algebraic groups, h
 products as in Weil 1982, §1.2 [unverified page].
 -/
 import QuadFormsKB.Tamagawa.Measure.Weil.PDLocal
-import QuadFormsKB.Tamagawa.Measure.Weil.MuTamSO
-import QuadFormsKB.Tamagawa.Measure.Weil.QuatTamagawaGlobal
 import QuadFormsKB.Tamagawa.QuaternionZeta
+import QuadFormsKB.Tamagawa.Measure.AdelicSO
 
 open Matrix Quaternion NumberField IsDedekindDomain WithZero Topology Filter
 open scoped RestrictedProduct

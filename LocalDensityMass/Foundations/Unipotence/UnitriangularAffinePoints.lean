@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.Unipotence.UnitriangularScheme
-import LocalDensityMass.Foundations.HopfAlgebras.AffineGroupCoalgebra
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry

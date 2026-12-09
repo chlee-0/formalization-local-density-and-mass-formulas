@@ -1,8 +1,8 @@
 import LocalDensityMass.Geometry.Components.OddComponents.TwistedOrbitImagesCore
-import LocalDensityMass.Geometry.Components.RationalDescent.FrobeniusDescent
 import LocalDensityMass.Foundations.FlatDescent.RationalScalarHomDescentCore
 import LocalDensityMass.Foundations.AffineGeometry.Points.AffineClosurePointLifts
 import LocalDensityMass.Foundations.FlatDescent.RationalScalarInjectionCore
+import LocalDensityMass.Foundations.FlatDescent.AffineFieldFlatness
 
 /-! Finite-field Lang correction for affine group maps. Frobenius,
 whole coordinates, kernel lifts and the quotient triangle are retained. -/

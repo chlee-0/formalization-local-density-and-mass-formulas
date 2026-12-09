@@ -1,5 +1,7 @@
 import LocalDensityMass.Geometry.Residual.SymplecticFiniteQuotient
 import LocalDensityMass.Geometry.Residual.ResidualSupportedFactorBasic
+import LocalDensityMass.Geometry.Residual.OddResidualNormalUnipotence
+import LocalDensityMass.Geometry.Residual.ResidualIdentityFactor
 
 /-! Same odd residual factors are geometrically connected. Their
 supported product morphisms factor through H0, giving group sections and normal-image projection on every scheme test. -/

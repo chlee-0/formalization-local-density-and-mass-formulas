@@ -1,7 +1,6 @@
 import LocalDensityMass.Foundations.HopfAlgebras.CoactionInvariantDescent
 import LocalDensityMass.Foundations.Representations.GeometricTwoGroupFixedVectors
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinatePointEquiv
-import LocalDensityMass.Foundations.FlatDescent.FiniteFieldReducedTensorBasic
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry Module

@@ -1,5 +1,6 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.QuatZetaFinite
 import QuadFormsKB.Tamagawa.ArchTestFn
+import QuadFormsKB.Tamagawa.Measure.Weil.QuatTamagawaGlobal
 
 /-!
 # The zeta integral of $\mathbb H[F,a,b]$, multiplicatively, and its residue

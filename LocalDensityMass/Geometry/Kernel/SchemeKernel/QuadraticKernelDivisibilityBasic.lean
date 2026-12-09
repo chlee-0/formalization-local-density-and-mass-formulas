@@ -1,5 +1,4 @@
-import LocalDensityMass.Lattice.UnramifiedLatticeBasic
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.IntegralReflection
+import LocalDensityMass.Lattice.UnramifiedLatticeBaseChange
 
 /-! Exact quadratic AND polar kernel base change, via the integral
 basis and its étale squared basis. No saturation or inverse two. -/

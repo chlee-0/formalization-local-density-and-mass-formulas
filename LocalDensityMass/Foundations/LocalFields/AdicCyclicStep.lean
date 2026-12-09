@@ -1,4 +1,7 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.AdicSquareZeroKernel
+import LocalDensityMass.Foundations.FiniteGroups.SquareZeroCyclicLift
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothness
+import LocalDensityMass.Lattice.UnramifiedLatticeBasic
 
 /-! Terminal smooth-group odd-prime order lifts across every
 positive successor adic quotient of a local finite etale extension. This is a

@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.GroupSchemes.SpecialIdentityTransfer
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.SpecialIdentityLocalization
 
 /-! Counit-kernel completions. Krull separation derives injection for
 noetherian local source rings without a domain hypothesis. Completion domainhood

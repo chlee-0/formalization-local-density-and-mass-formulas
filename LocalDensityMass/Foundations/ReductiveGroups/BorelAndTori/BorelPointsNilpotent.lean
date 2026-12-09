@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelTorusComparison
 import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.KernelSectionNilpotence
 import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.SectionCentrality
 
@@ -33,12 +32,9 @@ variable {K : Type u} [Field K] [IsAlgClosed K]
   (G : Over (NaiveOrthogonal.Base (A := K))) [GrpObj G] [IsAffine G.left] [LocallyOfFiniteType G.hom]
   [Smooth G.hom] [ConnectedSpace G.left]
 
-local instance bpnCoordinateGroup :
-    GrpObj (AffineEtaleReduction.affine (A := K) (NaiveOrthogonal.globalRing G)) :=
-  AffineCoordinateModel.coordinateGroup K G
-local instance bpnCoordinateFinite : Algebra.FiniteType K (NaiveOrthogonal.globalRing G) :=
-  AffineCoordinateModel.coordinateFinite K G
-local instance bpnScalarGroup : GrpObj (Unitriangular.glObject K 1) := NaiveOrthogonal.groupObject 0
+/- `GenericTorusSection`'s instance constants, not copies (see that file). -/
+attribute [local instance] GenericTorusSection.genericCoordinateGroupGTS
+  GenericTorusSection.genericCoordinateFiniteGTS GenericTorusSection.genericScalarGroupGTS
 
 variable {N : ℕ} (c : Basis (Fin N) K (AffineCoordinateModel.space K G))
   (ht : ∀ (X : Over (NaiveOrthogonal.Base (A := K))) (p : X ⟶ G),
@@ -53,25 +49,18 @@ local notation "bG" => AffineFiniteCoordinate.basis (k := K) (NaiveOrthogonal.gl
 local notation "rG" => SchemeLinear.coordinateRepresentation K G
 local notation "χG" => TriangularCharacters.character G bG c rG ht
 
-local instance bpnCharacterGroup (i : Fin N) : IsMonHom (χG i) :=
-  TriangularCharacters.character_isMonHom G bG c rG ht i
-local instance bpnImageGroup :
-    GrpObj (AffineEtaleReduction.affine (A := K) (UnitCharacterImage.algebra G χG)) :=
-  UnitCharacterImage.group G χG
+attribute [local instance] GenericTorusSection.genericCharacterGroupGTS
+  GenericTorusSection.genericImageGroupGTS
 
 local notation "qG" => UnitCharacterImage.projection G χG
 
-local instance bpnProjectionGroup : IsMonHom qG := UnitCharacterImage.projection_group G χG
-local instance bpnKernelGroup : GrpObj (GroupSchemeKernel.object qG) :=
-  GroupSchemeKernel.groupObject qG
-local instance bpnUTGroup : GrpObj (Unitriangular.object K N) := Unitriangular.groupObject K N
-local instance bpnDomain : IsDomain (UnitCharacterImage.algebra G χG) :=
-  GenericTorusSection.algebra_isDomain G c ht
+attribute [local instance] GenericTorusSection.genericProjectionGroupGTS
+  GenericTorusSection.genericKernelGroupGTS GenericTorusSection.genericUTGroupGTS
+  GenericTorusSection.genericDomainGTS
 
 local notation "RG" => MonoidAlgebra K (Multiplicative (Fin (UnitCharacterImage.latticeRank G χG) → ℤ))
 
-local instance bpnLaurentGroup : GrpObj (AffineEtaleReduction.affine (A := K) RG) :=
-  UnitCharacterImage.laurentGroup G χG
+attribute [local instance] GenericTorusSection.genericLaurentGroupGTS
 
 /-- **Nilpotent points from a central torus section** (no characteristic premise): a group section `σ`
 of `qG` over the Laurent torus whose points `y ≫ e.hom ≫ σ` are central in `W ⟶ G` makes `W ⟶ G`
@@ -110,8 +99,8 @@ variable {K : Type u} [Field K] [IsAlgClosed K] (L : FiniteTypeCommHopfAlgCat.{u
 local notation "GQ" => affine (A := K) (FiniteTypeCommHopfAlgCat.quotient L J)
 
 attribute [local instance] BorelQuotientGeometry.borelIsAffine
-  BorelQuotientGeometry.borelFiniteType BorelQuotientGeometry.borelCoordinateGroup
-  BorelQuotientGeometry.borelCoordinateFinite BorelQuotientGeometry.borelScalarGroup
+  BorelQuotientGeometry.borelFiniteType GenericTorusSection.genericCoordinateGroupGTS
+  GenericTorusSection.genericCoordinateFiniteGTS GenericTorusSection.genericScalarGroupGTS
 
 set_option maxHeartbeats 800000 in
 /-- **Nilpotent `K`-points of the centralizer Borel candidate** (characteristic two): for the centralizer containment in characteristic two data
@@ -127,17 +116,10 @@ theorem borel_points_isNilpotent [CharP K 2]
   letI := BorelQuotientGeometry.points_isSolvable hJ
   have hC4c := BorelTorusComparison.exists_reference_comparison L J hJ
   obtain ⟨N, c, ht, hσ⟩ := hC4c
-  letI : ∀ i, IsMonHom (TriangularCharacters.character GQ
-      (AffineFiniteCoordinate.basis (k := K) (NaiveOrthogonal.globalRing GQ)) c
-      (SchemeLinear.coordinateRepresentation K GQ) ht i) :=
-    TriangularCharacters.character_isMonHom GQ _ c _ ht
-  letI := UnitCharacterImage.group GQ (TriangularCharacters.character GQ
-      (AffineFiniteCoordinate.basis (k := K) (NaiveOrthogonal.globalRing GQ)) c
-      (SchemeLinear.coordinateRepresentation K GQ) ht)
-  letI := GenericTorusSection.algebra_isDomain GQ c ht
-  letI := UnitCharacterImage.laurentGroup GQ (TriangularCharacters.character GQ
-      (AffineFiniteCoordinate.basis (k := K) (NaiveOrthogonal.globalRing GQ)) c
-      (SchemeLinear.coordinateRepresentation K GQ) ht)
+  letI := GenericTorusSection.genericCharacterGroupGTS GQ c ht
+  letI := GenericTorusSection.genericImageGroupGTS GQ c ht
+  letI := GenericTorusSection.genericDomainGTS GQ c ht
+  letI := GenericTorusSection.genericLaurentGroupGTS GQ c ht
   obtain ⟨σ, hσm, -, -, hσq, θ, hθ, hθσ, -, hcmp⟩ := hσ
   obtain ⟨a, ha, hconj⟩ := hcmp _ hT hJT
   have hker := ReferenceTorusCentrality.ker_eq_torus L π hπ hIJ θ hθ ha hconj

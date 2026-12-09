@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertNormalization
-import LocalDensityMass.Foundations.FlagVarieties.Families.FamilyIncidence
+import LocalDensityMass.Foundations.FlagVarieties.Families.FiniteFlagStabilizer
+import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertQuotient
 
 /-! Whole incidence among the normalized moving column stages.
 The pivot-open and affine flag-cell identification are not asserted here. -/

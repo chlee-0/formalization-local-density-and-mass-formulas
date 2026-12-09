@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.FrobeniusEnvelopingConilpotence
-import LocalDensityMass.Foundations.FiniteGroups.FiniteCoordinateSubcomodule
 
 /-! Nonzero whole-coaction invariants from mixed conilpotence. -/
 noncomputable section

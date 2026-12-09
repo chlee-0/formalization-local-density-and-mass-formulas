@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.GroupCentres.EtaleCenterDescent
 import LocalDensityMass.Foundations.ReductiveGroups.CentresAndRadicals.StableIdealDescent
+import Mathlib.FieldTheory.Finite.Basic
 
 /-! Effective descent of coefficient-stable relations by finite-support
 minimization. No finite-dimensionality or averaging by a group order. -/

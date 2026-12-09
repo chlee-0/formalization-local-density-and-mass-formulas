@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.TwistedDefectDescent
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.AffineFaithfulFlatReflection
 
 /-! # The layer conjugation law from a faithfully flat cover (background for Milne 17.61)
 

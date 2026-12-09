@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentSchemeOperations
+import LocalDensityMass.Foundations.FlatDescent.TensorFixedScalarDescent
 
 /-! Geometric field points detect maps from split finite-etale algebras.
 Nilpotence is used only for differences of idempotents; reducedness of

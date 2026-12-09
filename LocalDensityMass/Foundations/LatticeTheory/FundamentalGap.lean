@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.LocalFields.SignedValuation
-import LocalDensityMass.Invariants.DefectApproximation
 
 /-! The source fundamental-gap expression and norm-generator changes.
 No Jordan splitting or completeness assertion is encoded in these carriers. -/

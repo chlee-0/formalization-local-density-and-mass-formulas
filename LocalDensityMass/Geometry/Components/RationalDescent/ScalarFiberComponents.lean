@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGroupFunctoriality
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentPointGroup
 
 /-! Scalar automorphisms of geometric pullbacks and their component
 permutations. The scalar map fixes the base, with no component or

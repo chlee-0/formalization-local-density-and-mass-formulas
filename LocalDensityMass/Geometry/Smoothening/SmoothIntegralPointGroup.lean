@@ -1,5 +1,5 @@
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.UnramifiedReflection
 import LocalDensityMass.Geometry.Smoothening.SmoothIntegralPointGroupBasic
+import LocalDensityMass.Foundations.LatticeTheory.GeometricIntegralLifts
 
 /-! Smooth-algebra isometries reduce by a hom into the same
 geometric group. Entire coordinates and both pullback projections agree

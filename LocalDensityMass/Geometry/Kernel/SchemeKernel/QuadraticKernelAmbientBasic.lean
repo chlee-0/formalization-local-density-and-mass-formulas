@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.QuadraticKernelDivisibilityBasic
+import LocalDensityMass.Lattice.UnramifiedLatticeBasic
 
 /-! The same Z_i has its exact unsaturated unramified tensor image.
 Local fields, residue structures and squared bases are constructed. -/

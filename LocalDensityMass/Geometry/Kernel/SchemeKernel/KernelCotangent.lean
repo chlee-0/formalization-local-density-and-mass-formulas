@@ -1,5 +1,9 @@
 import LocalDensityMass.Geometry.Kernel.IdentityComponent.IdentityKernel
 import LocalDensityMass.Manuscript.Section06.ExteriorCotangentEquivalence
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.GroupGammaUnitFibre
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.IntegralMuScheme
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.RightInvariantAffineGroupFactor
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisHopfCore
 
 /-! The same integral psi kernel and source cotangent dual. -/
 noncomputable section

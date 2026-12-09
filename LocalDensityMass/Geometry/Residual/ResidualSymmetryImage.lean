@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Residual.ResidualSymmetryLifts
+import LocalDensityMass.Manuscript.Section05.ReflectionImages
 
 /-! Every receiving nonsingular residual direction has a source preimage
 with its independent eq5a symmetry and all other identity arrays. -/

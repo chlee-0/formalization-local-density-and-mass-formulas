@@ -1,5 +1,4 @@
-import LocalDensityMass.Geometry.Smoothening.CotangentKrullBound
-import LocalDensityMass.Foundations.CotangentTheory.LocalConormalCoordinates
+import LocalDensityMass.Geometry.Smoothening.GenericCotangentRank
 import Mathlib.RingTheory.Kaehler.Polynomial
 import Mathlib.RingTheory.Kaehler.JacobiZariski
 import Mathlib.RingTheory.Smooth.StandardSmoothOfFree

@@ -1,7 +1,6 @@
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelPointsNilpotent
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.TorusCentralizerBorel
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.NilpotentBorelInduction
-import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.CentralizerTorusConnected
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.CentralizerBorelCharTwo
 
 /-! # Solvability of a torus centralizer from a Borel subgroup with nilpotent points (background for Milne 17.61(a))

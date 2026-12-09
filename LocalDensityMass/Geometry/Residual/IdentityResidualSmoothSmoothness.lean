@@ -2,7 +2,6 @@ import LocalDensityMass.Geometry.Residual.SymplecticNormalFixedSpace
 import LocalDensityMass.Geometry.Kernel.Quotients.ResidualKernelQuotient
 import LocalDensityMass.Geometry.Residual.ResidualProductSmoothDescent
 import LocalDensityMass.Geometry.Kernel.IdentityComponent.GroupKernelGlobalDimension
-import LocalDensityMass.Geometry.Smoothening.FiniteFieldReducedGroupSmooth
 
 /-! Restrict the residual product map to the identity groups.
 The whole G0-to-H0 unit kernel remains intact, before any reduction. -/

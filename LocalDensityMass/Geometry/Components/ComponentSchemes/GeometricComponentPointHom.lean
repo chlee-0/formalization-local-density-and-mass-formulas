@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentResidueGroup
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGeometricPointDetection
 
 /-! Entire geometric comparison coordinates and their point
 homomorphism, from same idempotents and component projection. -/

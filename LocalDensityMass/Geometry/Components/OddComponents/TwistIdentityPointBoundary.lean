@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Components.OddComponents.TwistRestrictedResidueDatum
+import LocalDensityMass.Geometry.Components.OddComponents.TwistCoordinateAction
 
 /-! Separate application of the factored point from
 conversion to affine coordinates and right translation. -/

@@ -1,7 +1,6 @@
 import LocalDensityMass.Foundations.Smoothness.EtaleInitialCoefficients
 import LocalDensityMass.Foundations.FlatDescent.StageTensorForms
 import LocalDensityMass.Foundations.FlatDescent.StableTensor
-import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
 
 /-! Finite-etale isometry coefficients in every same source A-stage. -/
 noncomputable section

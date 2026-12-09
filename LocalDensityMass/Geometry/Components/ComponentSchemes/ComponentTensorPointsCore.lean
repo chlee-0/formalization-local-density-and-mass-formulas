@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.FlatDescent.ScalarFiberTestPoints
-import LocalDensityMass.Geometry.Components.RationalDescent.ComponentAffineFieldBaseChange
 
 noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MonoidalCategory CartesianMonoidalCategory

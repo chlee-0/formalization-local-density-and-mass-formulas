@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FlagVarieties.Orbits.FlagOrbitBoundary
+import LocalDensityMass.Foundations.FlagVarieties.Orbits.FlagOrbitDimension
 
 /-! Finite global closure dimension and strict boundary-versus-closure drop.
 Equality of the closure dimension with the orbit dimension remains separate. -/

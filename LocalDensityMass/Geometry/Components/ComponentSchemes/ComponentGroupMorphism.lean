@@ -1,5 +1,7 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGroupOperationsBasic
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentAffineGroupMorphism
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentSchemeOperations
+import LocalDensityMass.Geometry.Components.KernelComparison.ComponentComparisonCoordinates
 
 /-! Entire residue coordinate group-operation diagrams for the same
 comparison and retained source and invariant-target groups. -/

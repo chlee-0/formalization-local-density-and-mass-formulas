@@ -2,6 +2,7 @@ import LocalDensityMass.Foundations.FiniteGroups.IntegralCyclicScheme
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGroupReductionBasic
 import LocalDensityMass.Foundations.GroupCentres.GeometricCenterFactor
 import LocalDensityMass.Geometry.Smoothening.AffineReducedFieldSmooth
+import LocalDensityMass.Foundations.FiniteGroups.FiniteReducedProducts
 
 /-! Same affine nilradical reduction over a closed field, with group and closed inclusion. No finite-base-field instance is used. -/
 noncomputable section

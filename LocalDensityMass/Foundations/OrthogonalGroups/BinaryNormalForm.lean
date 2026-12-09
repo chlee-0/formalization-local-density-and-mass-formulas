@@ -1,4 +1,4 @@
-import LocalDensityMass.Lattice.HyperbolicRemoval
+import LocalDensityMass.Foundations.OrthogonalGroups.IntegralIsometry
 import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
 
 /-! Rank-two normal-form existence from unimodularity and

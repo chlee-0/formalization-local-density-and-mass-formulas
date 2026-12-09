@@ -1,4 +1,5 @@
 import LocalDensityMass.Invariants.FiniteExponentDivisibility
+import LocalDensityMass.Foundations.FlatDescent.FlatClosure
 
 /-! Finite polynomial presentations and finite support-direction relations
 in the same generic tensor. Support control is not leading-term generation. -/

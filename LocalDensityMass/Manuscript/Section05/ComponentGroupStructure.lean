@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.ReductiveGroups.CentresAndRadicals.ReductiveCentreCharTwo
-import LocalDensityMass.Foundations.GroupCentres.QuotientCentreCentre
 import LocalDensityMass.Foundations.Smoothness.TangentSmoothness
 import LocalDensityMass.Foundations.GroupSchemes.TopIndependence
 import LocalDensityMass.Foundations.GroupCentres.SpecialFibreSmoothnessAndCentre

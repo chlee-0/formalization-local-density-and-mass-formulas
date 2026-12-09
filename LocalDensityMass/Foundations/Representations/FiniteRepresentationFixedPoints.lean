@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.FlatDescent.RationalTargetPointDescent
+import LocalDensityMass.Foundations.FiniteGroups.FiniteFunctionPointLabels
+import LocalDensityMass.Foundations.FiniteGroups.FiniteRestriction
 
 /-! Same representations have identical fixed groups through surjective
 restriction, and through the finite Frobenius generator. -/

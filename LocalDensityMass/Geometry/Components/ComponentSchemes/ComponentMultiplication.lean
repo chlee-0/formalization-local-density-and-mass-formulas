@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.ComponentProductScalarRecovery
+import LocalDensityMass.Foundations.FlatDescent.ScalarRecovery
 
 /-! Descended component comultiplication on same invariant κ-algebra.
 The full group object/source operation diagrams are separate. -/

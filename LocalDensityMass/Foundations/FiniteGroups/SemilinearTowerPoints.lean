@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.FiniteGroups.SemilinearTowers
+import LocalDensityMass.Foundations.FlatDescent.SemilinearTensorTowers
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentClassFieldNaturality
 
 /-! Whole scalar point naturality from the tensor pullback projections.
 The same point groups and canonical tower are retained. -/

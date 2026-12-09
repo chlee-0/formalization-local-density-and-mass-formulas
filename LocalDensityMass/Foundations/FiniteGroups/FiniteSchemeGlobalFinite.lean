@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalIsoBasic
+import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
 import Mathlib.AlgebraicGeometry.Morphisms.Finite
 
 noncomputable section

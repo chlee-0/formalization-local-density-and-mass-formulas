@@ -1,4 +1,6 @@
-import LocalDensityMass.Foundations.OrthogonalGroups.ReducedOddTransvectionCoordinates
+import LocalDensityMass.Foundations.OrthogonalGroups.CharacteristicTwoSymmetry
+import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticOrthogonalAffinePoints
+import LocalDensityMass.Foundations.OrthogonalGroups.ReducedQuadraticGroup
 
 /-! Same reduced H_i field-point group acts faithfully through its full
 forward/inverse matrices. Entire old coordinate and symmetry values are retained. -/

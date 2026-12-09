@@ -1,16 +1,5 @@
-import LocalDensityMass.Geometry.Kernel.Unipotence.ExteriorFiltrationKernel
-import LocalDensityMass.Invariants.NormCongruenceIndex
-import LocalDensityMass.Invariants.NormIndexGapMinimum
-import LocalDensityMass.Lattice.ExteriorFiltrationInjective
-import LocalDensityMass.Lattice.NormLatticeAdaptedBasisExists
-import LocalDensityMass.LocalDensity.Dyadic.PhysicalIntersection
-import LocalDensityMass.Manuscript.Section06.ExteriorCotangentEquivalence
-import LocalDensityMass.Manuscript.Section06.ExteriorLatticeBasis
-import LocalDensityMass.Manuscript.Section06.IntegralLieLattice
 import LocalDensityMass.Manuscript.Section06.NormLinearization
-import LocalDensityMass.Manuscript.Section06.PhysicalLatticeLength
 import LocalDensityMass.Manuscript.Section06.VolumeComparison
-import LocalDensityMass.Manuscript.Section06.VolumeExponent
 import LocalDensityMass.Manuscript.Section06.VolumeExponentOverFiniteExtensions
 
 /-! # Statements of §6 -/

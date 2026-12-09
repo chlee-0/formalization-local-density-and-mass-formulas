@@ -1,7 +1,5 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.MuTamSO
 import QuadFormsKB.Tamagawa.TernaryTamagawaNF
-import QuadFormsKB.Tamagawa.TernaryBadLocal
-import QuadFormsKB.Tamagawa.TernaryRamDyadic
 
 /-!
 # `TamagawaNumberTwoAdelic` in the definite case

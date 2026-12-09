@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.HopfAlgebras.TauCetiGamma
+import TauCeti.AlgebraicGeometry.AffineGroupScheme.Basic
 
 /-! Pullback comparison for the fully faithful Hopf spectrum functor.
 The bundled base carries the scalar structure on the global

@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticTensorActionBasic
 import LocalDensityMass.Geometry.Residual.ResidualReceivingActionBasic
-import LocalDensityMass.Foundations.Representations.TensorActionScalarNaturalityBasic
 
 /-! Smooth-scalar-map law and whole comparison with the source operator. -/
 noncomputable section

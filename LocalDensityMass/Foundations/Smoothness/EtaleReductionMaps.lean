@@ -1,4 +1,6 @@
-import LocalDensityMass.Geometry.Components.KernelComparison.ResidualKernelComponents
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineReductionTopology
+import LocalDensityMass.Foundations.FiniteGroups.AffineGlobalFiniteType
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 /-! Etale maps lift uniquely across the whole nilradical
 quotient. No component, point-density or infinitesimal-lifting certificate. -/

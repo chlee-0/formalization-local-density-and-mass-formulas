@@ -1,6 +1,7 @@
 import LocalDensityMass.Foundations.HopfAlgebras.AffineFiniteCoalgebraCore
 import LocalDensityMass.Foundations.AffineGeometry.Points.AffineGroupPointProductTest
 import LocalDensityMass.Foundations.Representations.SchemeLinearRepresentation
+import LocalDensityMass.Foundations.FlatDescent.AffineFieldFlatness
 
 /-! Every constructed finite coordinate subcomodule has a genuine scheme
 representation. Matrix multiplication is derived from the already proved whole

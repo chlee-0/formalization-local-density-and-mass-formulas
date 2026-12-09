@@ -1,7 +1,7 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.ScalarFiberKernelNaturality
-import LocalDensityMass.Geometry.Residual.ResidualUnipotence
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineReductionTopology
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ClopenComponentEquivalenceCore
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGroupReductionBasic
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGroupFunctoriality
 
 /-! Nilradical reduction preserves the entire underlying space, also
 on every scheme base change. Component group compatibility is through the

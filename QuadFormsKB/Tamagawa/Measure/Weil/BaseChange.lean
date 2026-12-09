@@ -1,5 +1,5 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.BaseChangeInfinite
-import QuadFormsKB.Tamagawa.Measure.Weil.Ideles
+import QuadFormsKB.Tamagawa.Measure.Weil.BaseChangeFinite
 
 /-!
 # Base change of adeles: $K\otimes_k\mathbb A_k\cong\mathbb A_K$

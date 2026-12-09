@@ -1,4 +1,6 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentCompositeGroupPoints
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentCoordinates
+import LocalDensityMass.Geometry.Components.RationalDescent.FieldSchemeComponentQuotient
 
 /-! Same residue recovery is a group isomorphism in both
  directions. All-test projections identify the old geometric comparison;

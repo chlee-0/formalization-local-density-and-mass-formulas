@@ -1,5 +1,7 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.FrobeniusEnvelopingUnipotence
-import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryEnvelopingConilpotence
+import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveEnvelopingEvaluation
+import LocalDensityMass.Foundations.Unipotence.WittTwoAdditiveSubgroup
+import LocalDensityMass.Geometry.Smoothening.AffineCenterElementaryHopf
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry

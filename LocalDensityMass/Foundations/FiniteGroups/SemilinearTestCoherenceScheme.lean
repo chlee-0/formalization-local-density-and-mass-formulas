@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FiniteGroups.SemilinearTestCoherence
+import LocalDensityMass.Foundations.FiniteGroups.SemilinearTestGroupsScheme
 
 /-! Whole scalar identity/composition on all tests, through structure isomorphisms. Full Pi, groups and reflections retained. -/
 noncomputable section

@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Kernel.IdentityComponent.KernelIdentityAlternatingLine
 import LocalDensityMass.Foundations.Representations.PrimitiveLineCharacter
+import LocalDensityMass.Geometry.Kernel.Unipotence.IdentityKernelUnipotenceBasic
 
 /-! one-dimensional character of the U0 alternating
 line, its universal unipotent triviality and fixedness of the same vector.

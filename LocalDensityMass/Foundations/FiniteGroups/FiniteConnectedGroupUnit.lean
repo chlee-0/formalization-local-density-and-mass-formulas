@@ -1,4 +1,9 @@
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.GeometricKernelIdentityRadical
+import LocalDensityMass.Foundations.FiniteGroups.FiniteSchemeGlobalFinite
+import LocalDensityMass.Foundations.Representations.GeometricUnitriangularFixedVectors
+import LocalDensityMass.Foundations.Smoothness.FiniteEtaleGeometricSplit
+import LocalDensityMass.Geometry.Components.ComponentSchemes.SplitComponentUniversal
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelLift
+import LocalDensityMass.Geometry.Residual.SymplecticNormalFixedSpace
 
 /-! Finite reduced connected algebras over a closed field are scalar. finite smooth connected affine group schemes are the unit scheme. A closed
 subgroup killed by a finite group map is finite through its whole unit fibre. -/

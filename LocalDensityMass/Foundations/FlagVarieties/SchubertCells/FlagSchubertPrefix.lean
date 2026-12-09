@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertReference
+import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertPivot
 
 /-! Coordinate-prefix reference subspaces in the same carrier.
 These split frames do not construct the flag pivot opens or cells. -/

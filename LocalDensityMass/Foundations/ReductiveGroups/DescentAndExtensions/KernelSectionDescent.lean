@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.TwistedDefectDescent
 import LocalDensityMass.Foundations.FlatDescent.AffineMorphismDescent
-import LocalDensityMass.Geometry.Smoothening.ProductGroupSchemesBasic
 
 /-! # The kernel-corrected map descends to a homomorphic section (background for Milne 17.61)
 

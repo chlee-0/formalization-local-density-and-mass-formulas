@@ -1,6 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Orbits.FlagOrbitLocallyClosed
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.ProjectiveChartKernelPair
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelLift
+import LocalDensityMass.Foundations.FlagVarieties.Orbits.FlagOrbitImage
 
 /-! Whole stabilizer fibres and kernel pairs of the connected-H flag orbit maps. -/
 noncomputable section

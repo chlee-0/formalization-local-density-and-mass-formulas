@@ -1,5 +1,7 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.OddRadicalStabilizer
-import LocalDensityMass.Foundations.OrthogonalGroups.EvenPolarNondegeneracyBasic
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineReductionTopology
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.PolarKernelScalarExtensionBasic
+import LocalDensityMass.Geometry.Residual.ResidualQuadraticTargetCoordinates
 
 /-! Same odd residual space: radical witness and reduced-test action.
 No algebraic closure, normalized receiving vector or scheme equivalence is supplied. -/

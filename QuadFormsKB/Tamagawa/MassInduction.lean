@@ -44,7 +44,7 @@ In particular this file does not use the `TamagawaNumberTwo` (which is definitio
   So the step is meaningful from complement rank $3$ on, i.e. it proves the mass formula in rank $n+1 \ge 4$ from rank
   $n \ge 3$.
 -/
-import QuadFormsKB.Tamagawa.RepMass
+import QuadFormsKB.Tamagawa.SplitForm
 
 open NumberField IsDedekindDomain Matrix MulAction
 open scoped RestrictedProduct

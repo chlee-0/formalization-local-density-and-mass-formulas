@@ -1,4 +1,6 @@
 import LocalDensityMass.Invariants.QuotientBorelFlagSchubertGaussianInduction
+import LocalDensityMass.Foundations.FlagVarieties.Families.FlagValuative
+import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertUnitMinors
 
 /-! Factor field flags through their Schubert cell maps.
 The field statement is separate from detection of all underlying Scheme points. -/

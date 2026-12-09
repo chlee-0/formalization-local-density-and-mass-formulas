@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelQuotientGeometry
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.TorusCharacterLattice
-import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineClosedCoordinateSurjectivity
 
 /-! # The Borel torus dictionary (background for Milne 17.61)
 
@@ -176,8 +175,8 @@ local notation "GQ" => affine (A := K) (FiniteTypeCommHopfAlgCat.quotient L I)
 
 /- Use the same instances as `BorelQuotientGeometry.exists_torus_section`. -/
 attribute [local instance] BorelQuotientGeometry.borelIsAffine
-  BorelQuotientGeometry.borelFiniteType BorelQuotientGeometry.borelCoordinateGroup
-  BorelQuotientGeometry.borelCoordinateFinite BorelQuotientGeometry.borelScalarGroup
+  BorelQuotientGeometry.borelFiniteType GenericTorusSection.genericCoordinateGroupGTS
+  GenericTorusSection.genericCoordinateFiniteGTS GenericTorusSection.genericScalarGroupGTS
 
 set_option maxHeartbeats 800000 in
 /-- **The reference torus of a Borel candidate** (characteristic two): ONE bundle `N, c, ht, σ` with
@@ -195,17 +194,10 @@ theorem exists_reference_torus [CharP K 2] (hI : HopfIdeal.IsBorelCandidate K L 
       TriangularPoints.upper (TriangularCharacters.arrays GQ
         (AffineFiniteCoordinate.basis (k := K) (NaiveOrthogonal.globalRing GQ)) c
         (SchemeLinear.coordinateRepresentation K GQ) X p).inverse,
-      letI : ∀ i, IsMonHom (TriangularCharacters.character GQ
-          (AffineFiniteCoordinate.basis (k := K) (NaiveOrthogonal.globalRing GQ)) c
-          (SchemeLinear.coordinateRepresentation K GQ) ht i) :=
-        TriangularCharacters.character_isMonHom GQ _ c _ ht
-      letI := UnitCharacterImage.group GQ (TriangularCharacters.character GQ
-          (AffineFiniteCoordinate.basis (k := K) (NaiveOrthogonal.globalRing GQ)) c
-          (SchemeLinear.coordinateRepresentation K GQ) ht)
-      letI := GenericTorusSection.algebra_isDomain GQ c ht
-      letI := UnitCharacterImage.laurentGroup GQ (TriangularCharacters.character GQ
-          (AffineFiniteCoordinate.basis (k := K) (NaiveOrthogonal.globalRing GQ)) c
-          (SchemeLinear.coordinateRepresentation K GQ) ht)
+      letI := GenericTorusSection.genericCharacterGroupGTS GQ c ht
+      letI := GenericTorusSection.genericImageGroupGTS GQ c ht
+      letI := GenericTorusSection.genericDomainGTS GQ c ht
+      letI := GenericTorusSection.genericLaurentGroupGTS GQ c ht
       ∃ σ : AffineEtaleReduction.affine (A := K) (MonoidAlgebra K (Multiplicative
           (Fin (UnitCharacterImage.latticeRank GQ (TriangularCharacters.character GQ
             (AffineFiniteCoordinate.basis (k := K) (NaiveOrthogonal.globalRing GQ)) c
@@ -237,17 +229,10 @@ theorem exists_reference_torus [CharP K 2] (hI : HopfIdeal.IsBorelCandidate K L 
   have hC4a := BorelQuotientGeometry.exists_torus_section L I hI
   obtain ⟨N, c, ht, hσ⟩ := hC4a
   refine ⟨N, c, ht, ?_⟩
-  letI : ∀ i, IsMonHom (TriangularCharacters.character GQ
-      (AffineFiniteCoordinate.basis (k := K) (NaiveOrthogonal.globalRing GQ)) c
-      (SchemeLinear.coordinateRepresentation K GQ) ht i) :=
-    TriangularCharacters.character_isMonHom GQ _ c _ ht
-  letI := UnitCharacterImage.group GQ (TriangularCharacters.character GQ
-      (AffineFiniteCoordinate.basis (k := K) (NaiveOrthogonal.globalRing GQ)) c
-      (SchemeLinear.coordinateRepresentation K GQ) ht)
-  letI := GenericTorusSection.algebra_isDomain GQ c ht
-  letI := UnitCharacterImage.laurentGroup GQ (TriangularCharacters.character GQ
-      (AffineFiniteCoordinate.basis (k := K) (NaiveOrthogonal.globalRing GQ)) c
-      (SchemeLinear.coordinateRepresentation K GQ) ht)
+  letI := GenericTorusSection.genericCharacterGroupGTS GQ c ht
+  letI := GenericTorusSection.genericImageGroupGTS GQ c ht
+  letI := GenericTorusSection.genericDomainGTS GQ c ht
+  letI := GenericTorusSection.genericLaurentGroupGTS GQ c ht
   obtain ⟨σ, hσm, hσmono, hσc, hσq⟩ := hσ
   refine ⟨σ, hσm, hσmono, hσc, hσq, ?_⟩
   -- Apply the coordinate and torus quotient lemmas to the closed group map `σ ≫ iB`.

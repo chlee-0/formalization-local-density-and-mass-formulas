@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.LatticeTheory.ModularNormalization
-import LocalDensityMass.Lattice.JordanRanks
 import TauCeti.LinearAlgebra.Matrix.Block
 import Mathlib.LinearAlgebra.Matrix.BilinearForm
 import Mathlib.LinearAlgebra.Dimension.StrongRankCondition

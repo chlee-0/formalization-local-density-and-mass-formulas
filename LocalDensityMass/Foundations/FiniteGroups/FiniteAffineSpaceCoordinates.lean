@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.Unipotence.FiniteAdditiveProductCoordinates
+import LocalDensityMass.Foundations.FlatDescent.ScalarFiberTestPoints
 
 /-! Underlying scheme coordinates for finite products of additive lines.
 These are universal product maps, independent of any group law on a source. -/

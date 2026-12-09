@@ -1,5 +1,5 @@
-import LocalDensityMass.Lattice.CompleteFlagBasis
-import LocalDensityMass.Foundations.Representations.ProjectiveConeAction
+import LocalDensityMass.Foundations.Smoothness.AffineEtaleReduction
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 /-! A literal affine graph chart and its universal split subspace. This is
 one chart for the prospective flag parameter scheme, not its gluing or a

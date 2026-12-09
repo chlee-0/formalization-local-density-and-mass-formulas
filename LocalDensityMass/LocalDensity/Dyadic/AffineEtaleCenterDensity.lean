@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.CotangentTheory.AffineInvariantDifferential
+import LocalDensityMass.Geometry.Smoothening.AffineDilatationChain
 
 /-! Zariski density of the finite étale reductions in the same geometric
 center, and of their images in its residue contraction. These are points

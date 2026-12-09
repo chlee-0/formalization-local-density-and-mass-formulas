@@ -1,5 +1,4 @@
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.KernelIdentitySmooth
-import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisDomainCore
+import LocalDensityMass.Geometry.Kernel.IdentityComponent.KernelIdentityCore
 
 /-! The component projection of U and its scheme-theoretic identity fibre
 for the component torsor. -/

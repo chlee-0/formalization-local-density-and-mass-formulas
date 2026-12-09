@@ -1,6 +1,7 @@
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentSchemeGroup
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateCompositionBasic
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentAffineTensorBasic
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentAlgebraPointGroup
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 /-! Entire Gamma-Spec coordinate laws for the affine comparison maps. -/
 noncomputable section

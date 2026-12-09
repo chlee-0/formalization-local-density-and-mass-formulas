@@ -1,6 +1,4 @@
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionCoordinatePoint
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionUniversalUnitTriangle
-import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticOrthogonalAffinePoints
 
 /-! The reduced target is compared with full matrices through its
 inclusion. No receiving reducedness is used. -/

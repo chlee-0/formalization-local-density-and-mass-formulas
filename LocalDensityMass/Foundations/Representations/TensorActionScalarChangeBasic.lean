@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticScalarExtension
-import LocalDensityMass.Foundations.FlatDescent.ResidueTensorScalarTowerBasic
+import Mathlib.RingTheory.TensorProduct.Free
 
 /-! Scalar change of tensor automorphisms and their whole projection and
 quadratic laws. Receiving algebras need no smoothness, flatness or reducedness. -/

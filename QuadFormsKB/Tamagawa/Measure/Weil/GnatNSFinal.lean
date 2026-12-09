@@ -23,6 +23,7 @@ identities at single places, each a comparison of explicit local volumes.
 See Weil 1982, Thm 2.3.1 (local ratios, ∏_v r_v = 1); §3.7, pp. 64-65 [unverified page].
 -/
 import QuadFormsKB.Tamagawa.Measure.Weil.GnatNSGood
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatMeasureFinal
 
 open MeasureTheory Set NumberField NumberField.InfinitePlace IsDedekindDomain Module
 open scoped ENNReal ComplexOrder

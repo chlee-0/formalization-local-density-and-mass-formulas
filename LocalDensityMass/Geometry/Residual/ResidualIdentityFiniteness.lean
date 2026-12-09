@@ -1,4 +1,6 @@
 import LocalDensityMass.Foundations.FlatDescent.FiniteFaithfulTensorDescent
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.ResidualKernelFiniteness
+import LocalDensityMass.Geometry.Residual.ResidualIdentityFlatness
 
 /-! Same Q=Spec(B)-to-H0 is finite and faithfully flat.
 The whole kernel and both kernel-pair projections are retained. -/

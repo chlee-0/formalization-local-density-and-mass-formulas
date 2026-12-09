@@ -1,6 +1,5 @@
 import LocalDensityMass.Geometry.Smoothening.AffineCenterElementaryHopf
-import LocalDensityMass.Foundations.GroupSchemes.IdentityCentralPowerPositive
-import LocalDensityMass.Geometry.Smoothening.AffineHopf
+import LocalDensityMass.Foundations.GroupSchemes.IdentityCentralPowerReduction
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry MonoidalCategory

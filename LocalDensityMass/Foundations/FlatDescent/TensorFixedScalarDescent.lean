@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FlatDescent.ScalarRecovery
+import LocalDensityMass.Foundations.FlatDescent.FiniteSemilinearDescent
 
 /-! Entire scalar-fixed tensor coordinates recover the algebra over
 a perfect field. Arbitrary vector-space dimension and zero algebras retained. -/

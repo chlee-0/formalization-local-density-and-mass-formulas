@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ProjectiveOrbitSliceOverlap
 import LocalDensityMass.Foundations.FlatDescent.ProjectiveTargetPullback
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.ProjectiveChartKernelPairLocalized
 
 noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry Module

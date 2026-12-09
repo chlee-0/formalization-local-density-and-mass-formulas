@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ClosedGaTorsor
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ClosedGaDimension
-import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineGaExtensionPolynomial
 import LocalDensityMass.Foundations.Unipotence.GaExtensionSection
 import LocalDensityMass.Foundations.Unipotence.GaExtensionSectionComparison
 

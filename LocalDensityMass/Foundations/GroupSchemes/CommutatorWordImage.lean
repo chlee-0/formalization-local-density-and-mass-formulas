@@ -1,6 +1,6 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.DenseConstructibleOpen
-import LocalDensityMass.Foundations.GroupSchemes.CommutatorClosureMinimality
 import LocalDensityMass.Foundations.FlatDescent.AffineGroupFlatNeighborhood
+import LocalDensityMass.Foundations.GroupSchemes.ConnectedCommutatorWordClosure
 
 /-! Dense constructible finite word image and its point lifts. -/
 noncomputable section

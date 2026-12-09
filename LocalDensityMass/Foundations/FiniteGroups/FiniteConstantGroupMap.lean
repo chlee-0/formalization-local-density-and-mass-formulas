@@ -1,6 +1,5 @@
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.FiniteFunctionGroupReflection
-import LocalDensityMass.Foundations.FiniteGroups.FiniteFunctionPointLabels
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernel
+import LocalDensityMass.Foundations.FiniteGroups.FiniteFunctionPointLabelsCore
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelBasic
 
 /-! Whole finite-function pullbacks of genuine finite group homomorphisms. -/
 noncomputable section

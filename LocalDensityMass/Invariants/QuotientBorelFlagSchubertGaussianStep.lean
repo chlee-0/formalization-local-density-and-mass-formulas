@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertUnitMinors
+import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertRecovery
 
 /-! One field Gaussian pivot step in the same carrier.
 The full compatible pivot induction and cell cover are not asserted. -/

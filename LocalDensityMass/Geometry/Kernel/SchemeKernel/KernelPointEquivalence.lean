@@ -1,5 +1,4 @@
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.LangFieldTestsCore
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.IdentityKernelGroup
+import LocalDensityMass.Foundations.FlatDescent.ScalarFiberTestPoints
 
 /-! Point kernels and field tests; complete scalar coordinates. -/
 noncomputable section

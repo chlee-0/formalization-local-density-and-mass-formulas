@@ -1,4 +1,6 @@
-import LocalDensityMass.Foundations.FlatDescent.TensorSubalgebraIntersection
+import Mathlib.LinearAlgebra.Basis.Defs
+import Mathlib.LinearAlgebra.DFinsupp
+import Mathlib.LinearAlgebra.TensorProduct.Associator
 
 /-! Finite coaction coefficients satisfy the whole matrix coalgebra equation.
 The basis and coaction are ordinary linear data; no coefficient law is received. -/

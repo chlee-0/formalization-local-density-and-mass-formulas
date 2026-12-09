@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.Unipotence.SchemeLinearUnipotence
 import LocalDensityMass.Foundations.Representations.GeometricTwoGroupFixedVectors
-import LocalDensityMass.Foundations.FlatDescent.FiniteFieldReducedTensorBasic
 
 /-! Geometric two-groups give universal rational unipotence over a
 finite characteristic-two field. Whole invariant equations descend to k. -/

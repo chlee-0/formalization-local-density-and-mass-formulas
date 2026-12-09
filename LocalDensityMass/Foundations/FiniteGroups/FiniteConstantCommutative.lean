@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FiniteGroups.FiniteConstantGroupMap
+import LocalDensityMass.Geometry.Components.ComponentSchemes.FiniteFunctionComponentGroupCore
 
 /-! Commutativity of a constant group scheme follows from whole tensor
 coefficients; it applies on arbitrary nonreduced and nonaffine tests. -/

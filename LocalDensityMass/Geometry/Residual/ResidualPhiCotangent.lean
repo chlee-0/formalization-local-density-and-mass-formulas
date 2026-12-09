@@ -1,5 +1,4 @@
-import LocalDensityMass.Geometry.Residual.ResidualProduct
-import LocalDensityMass.Foundations.CotangentTheory.AffineIdentityDifferential
+import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticGroupMorphism
 
 /-! Component of phi, its identity counit and cotangent map. -/
 noncomputable section

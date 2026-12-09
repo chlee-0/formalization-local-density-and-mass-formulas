@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FlatDescent.FlatClosure
+import Mathlib.RingTheory.Etale.Basic
 
 /-! Saturated affine dilatation coordinates. The equations π X_j = g_j are
 followed by the literal torsion-free closure; smoothening is not assumed. -/

@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.OrthogonalGroups.UnitQuadraticSymmetryNaturality
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionUnitNorm
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionReceivingUnitCoefficient
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionResidualVectorBinding

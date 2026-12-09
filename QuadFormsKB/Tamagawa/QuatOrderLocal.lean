@@ -19,6 +19,7 @@ $D = (a,b)_K$ ($a, b \in R$) a **division** algebra ($\operatorname{nrd}(x) = 0 
 See Voight, *Quaternion Algebras* (2021), §13.3 (Prop. 13.3.4, Remark 13.3.6, 13.3.7–13.3.10).
 -/
 import QuadFormsKB.Tamagawa.QuatOrder
+import Mathlib.Algebra.GCDMonoid.IntegrallyClosed
 
 open Polynomial Quaternion
 

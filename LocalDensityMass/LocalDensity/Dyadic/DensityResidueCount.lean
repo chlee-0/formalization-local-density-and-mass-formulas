@@ -1,7 +1,7 @@
 import LocalDensityMass.LocalDensity.Dyadic.FirstResiduePoints
 import LocalDensityMass.LocalDensity.Dyadic.DensitySmoothPointCount
-import LocalDensityMass.Manuscript.Section06.VolumeComparison
 import LocalDensityMass.LocalDensity.Dyadic.Density
+import LocalDensityMass.Manuscript.Section06.PhysicalLatticeLength
 
 /-! First residue points and the smooth normalized count.
 This sequence is not identified with the all-matrix density sequence. -/

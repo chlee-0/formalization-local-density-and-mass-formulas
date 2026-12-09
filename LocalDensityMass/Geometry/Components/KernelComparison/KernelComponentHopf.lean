@@ -1,5 +1,4 @@
-import LocalDensityMass.Geometry.Components.ComponentSchemes.UComponentProjectionCore
-import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisGroup
+import LocalDensityMass.Geometry.Components.KernelComparison.KernelComponentInvariants
 
 /-! Residue field Hopf operations and component target GROUPS
 for same U/full kernel. Group-map/universal quotient laws are separate. -/

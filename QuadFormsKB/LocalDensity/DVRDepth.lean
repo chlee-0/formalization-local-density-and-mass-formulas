@@ -25,6 +25,8 @@ finiteness of $B_{\mathbb T}$ (p. 372). See the docstrings.
 **Depends on** `DVRLevel.lean` (and through it `DVRDyadic.lean`, `DVRGeneral.lean`).
 -/
 import QuadFormsKB.LocalDensity.DVRLevel
+import QuadFormsKB.LocalDensity.DVRDyadic
+import QuadFormsKB.LocalDensity.DVRExplicit
 
 namespace QuadFormsKB.LocalDensity.DVR
 

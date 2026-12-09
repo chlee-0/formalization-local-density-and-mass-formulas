@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Kernel.Quotients.KernelIdentityFppfQuotient
+import LocalDensityMass.Foundations.FlatDescent.InvariantAffineDescent
 
 /-! Residual H0 and restriction of same invariant
 quotient residual factor. Connectedness is derived, not supplied. -/

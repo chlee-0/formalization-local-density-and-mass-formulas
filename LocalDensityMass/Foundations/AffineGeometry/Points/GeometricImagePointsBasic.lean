@@ -1,4 +1,14 @@
-import LocalDensityMass.Foundations.FiniteGroups.AffineGlobalFiniteType
+import Mathlib.Algebra.GCDMonoid.IntegrallyClosed
+import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
+import Mathlib.Data.Int.ConditionallyCompleteOrder
+import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
+import Mathlib.LinearAlgebra.QuadraticForm.Basis
+import Mathlib.LinearAlgebra.QuadraticForm.IsometryEquiv
+import Mathlib.LinearAlgebra.QuadraticForm.TensorProduct
+import Mathlib.LinearAlgebra.Quotient.Bilinear
+import Mathlib.RingTheory.DedekindDomain.AdicValuation
+import Mathlib.RingTheory.Ideal.Quotient.Index
 
 /-! Finite-type geometric points lift from entire prime-space images.
 The equality retained is of full algebra maps, not component labels. No

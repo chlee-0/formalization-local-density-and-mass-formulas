@@ -1,6 +1,6 @@
-import Mathlib.AlgebraicGeometry.PullbackCarrier
 import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisCoordinatesCore
-import LocalDensityMass.Foundations.FlatDescent.TensorFixedScalarDescent
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisRecoveryCore
+import Mathlib.AlgebraicGeometry.PullbackCarrier
 
 /-! Base-field coordinates and their true geometric triangle.
 All coordinates are recovered from fixed tensors, including nonreduced sources. -/

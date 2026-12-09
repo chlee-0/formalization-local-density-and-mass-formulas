@@ -1,5 +1,6 @@
-import LocalDensityMass.Foundations.HopfAlgebras.ScalarLoweringCoaction
+import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveBaseChange
 import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+import Mathlib.RingTheory.Coalgebra.GroupLike
 
 /-! Group-like spanning plus group-like triviality gives whole scalar
 coordinate generation. The same scalar map is recovered by linear descent. -/

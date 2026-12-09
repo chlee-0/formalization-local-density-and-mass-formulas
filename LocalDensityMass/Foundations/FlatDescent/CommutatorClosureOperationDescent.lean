@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.CommutatorClosureCoordinates
+import LocalDensityMass.Foundations.GroupSchemes.CommutatorWordOperations
 
 /-! The same quotient ideal is stable under product,inverse,
 and universal conjugation. Injective finite words reflect whole coordinates. -/

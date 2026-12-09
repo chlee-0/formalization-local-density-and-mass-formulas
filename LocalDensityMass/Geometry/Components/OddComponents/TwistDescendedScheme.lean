@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Components.OddComponents.TwistCoordinateAction
-import LocalDensityMass.Geometry.Smoothening.GroupSmoothness
 import Mathlib.RingTheory.Etale.Descent
 
 /-! The descended ring in `lem:auxiliary-plane-twist`. The map a ↦ σ(a)R

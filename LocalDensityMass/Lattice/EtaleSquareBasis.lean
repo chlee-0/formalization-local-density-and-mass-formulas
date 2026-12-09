@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.LocalFields.LocalEtaleFraction
+import Mathlib.RingTheory.Smooth.Flat
+import Mathlib.RingTheory.Unramified.Field
 
 /-! In a finite étale algebra over a local ring with finite residue field of
 characteristic two, the squares of an integral basis form another integral

@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Families.GlobalDomainComparison
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.GlobalQuotientComparison
+import LocalDensityMass.Foundations.FlagVarieties.Charts.FlagGraphChart
 
 /-! Entire global quotient comparison for every rank and basis. -/
 noncomputable section

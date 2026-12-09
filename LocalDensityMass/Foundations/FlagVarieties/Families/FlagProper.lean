@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.FlagVarieties.Families.FlagValuative
-import LocalDensityMass.Foundations.LocalFields.ValuationDomination
 import Mathlib.AlgebraicGeometry.Morphisms.Proper
 import Mathlib.AlgebraicGeometry.ValuativeCriterion
 

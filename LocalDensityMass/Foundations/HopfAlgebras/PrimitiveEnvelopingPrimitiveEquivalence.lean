@@ -1,6 +1,6 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.FrobeniusEnvelopingHopf
 import LocalDensityMass.Geometry.Components.RationalDescent.FrobeniusEnvelopingPrimitiveRecovery
-import LocalDensityMass.Lattice.PrimitiveEnvelopingBasis
+import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveEnvelopingEvaluation
 
 /-! The P(v) in Milne14.43--14.44, with both primitive modules. -/
 noncomputable section

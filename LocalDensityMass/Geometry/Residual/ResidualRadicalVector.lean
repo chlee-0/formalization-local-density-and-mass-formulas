@@ -1,4 +1,11 @@
-import LocalDensityMass.Foundations.OrthogonalGroups.RadicalTransvectionLift
+import LocalDensityMass.Foundations.FiniteGroups.FiniteSupport
+import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticScalarExtension
+import LocalDensityMass.Invariants.QuadraticParity
+import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Henselian
+import Mathlib.RingTheory.HopkinsLevitzki
 
 /-! Odd residual spaces supply a normalized geometric polar
 radical vector. No caller-selected line or inverse-two normalization. -/

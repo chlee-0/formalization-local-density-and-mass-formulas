@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.GroupSchemes.CommutatorWordImage
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalMapBasic
+import LocalDensityMass.Foundations.AffineGeometry.Points.GeometricImagePointsCore
+import LocalDensityMass.Foundations.GroupSchemes.CommutatorClosureMinimality
 
 /-! Milne6.20(b) for the same commutator quotient. Only closed-field points are generated. No arbitrary-test word surjectivity. -/
 noncomputable section

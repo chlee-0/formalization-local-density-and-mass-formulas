@@ -1,5 +1,4 @@
-import LocalDensityMass.Geometry.Components.ComponentSchemes.UComponentProjectionCore
-import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisDomain
+import LocalDensityMass.Geometry.Components.KernelComparison.KernelComponentRecovery
 
 /-! Residue field projections for same full kernel and U.
 Whole geometric coordinate and true base-change squares are constructed internally. -/

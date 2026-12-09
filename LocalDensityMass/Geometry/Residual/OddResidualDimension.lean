@@ -1,6 +1,6 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.OddFixedQuadraticDimension
-import LocalDensityMass.Geometry.Smoothening.OddFixedCotangentRank
 import LocalDensityMass.Geometry.Residual.EvenResidualDimension
+import LocalDensityMass.Foundations.GroupSchemes.OddFixedGroup
 
 /-! Same odd reduced H_i dimension, through fixed quotient and
 dimension homeomorphism. Both parities retain the source rings. -/

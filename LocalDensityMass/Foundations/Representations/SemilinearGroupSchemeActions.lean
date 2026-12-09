@@ -1,4 +1,6 @@
 import LocalDensityMass.Foundations.Representations.SemilinearSchemeActions
+import LocalDensityMass.Foundations.FiniteGroups.SemilinearFieldTestTowersScheme
+import LocalDensityMass.Foundations.FiniteGroups.SemilinearTestCoherenceScheme
 
 /-! Source/TARGET semilinear actions on arbitrary schemes, with field-fibre group maps, Pi, terminal normalization and field change. -/
 noncomputable section

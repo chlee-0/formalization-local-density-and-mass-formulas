@@ -1,6 +1,7 @@
 import LocalDensityMass.Geometry.Residual.SymplecticGeneration
 import LocalDensityMass.Foundations.OrthogonalGroups.OddTransvectionRange
 import LocalDensityMass.LocalDensity.Dyadic.DensityResidualGroupPoints
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.PolarKernelScalarExtensionBasic
 
 /-! Finite-field odd full orthogonal groups act as the full polar-isometry group
 of their radical quotient. The finite Frobenius square root replaces the

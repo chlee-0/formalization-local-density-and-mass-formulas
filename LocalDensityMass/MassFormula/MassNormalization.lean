@@ -1,5 +1,4 @@
 import LocalDensityMass.MassFormula.NormalizedTamagawaVolume
-import LocalDensityMass.MassFormula.GanYuArchimedeanDegrees
 
 noncomputable section
 

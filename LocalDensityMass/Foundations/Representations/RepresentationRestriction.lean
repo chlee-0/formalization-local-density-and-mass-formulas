@@ -1,5 +1,6 @@
-import LocalDensityMass.Lattice.RepresentationCharacterWeights
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalMapBasic
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateIdentity
+import LocalDensityMass.Foundations.Representations.SchemeLinearRepresentation
 
 /-! Restriction along a subgroup morphism, with whole coaction and every-scalar operator comparisons. -/
 noncomputable section

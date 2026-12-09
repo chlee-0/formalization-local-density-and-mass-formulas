@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.HopfAlgebras.CocommutativeComoduleLine
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGeometricPointDetection
 
 /-! Tensor products of domains over a closed field. Rational
 specialization detects a nonzero coefficient of each of TWO entire tensors. -/

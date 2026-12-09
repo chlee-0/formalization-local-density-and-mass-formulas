@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticGroupMorphism
 import LocalDensityMass.Geometry.Smoothening.ProductGroupSchemesBasic
 
 /-! Categorical products of group objects and their entire test-point

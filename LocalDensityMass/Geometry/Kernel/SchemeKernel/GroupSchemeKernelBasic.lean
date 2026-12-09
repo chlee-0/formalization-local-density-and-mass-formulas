@@ -1,8 +1,9 @@
-import LocalDensityMass.Foundations.Smoothness.AffineEtaleReduction
+import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
 import Mathlib.AlgebraicGeometry.Pullbacks
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
+import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 
 /-! The unit pullback represents the all-scheme group kernel.
 The whole morphism is retained. No point-surjectivity premise is used. -/

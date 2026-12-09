@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.StageDiagonalCorrection
 import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.DiagonalizableCrossedHom
+import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.DiagonalDefectCoboundary
 
 /-! # `P ∘ σ'` descends to `D(X)` and is principal (background for Milne 17.61)
 

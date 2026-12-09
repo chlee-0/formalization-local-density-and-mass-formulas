@@ -1,8 +1,6 @@
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.HyperbolicReflection
 import LocalDensityMass.Geometry.Components.ComponentSchemes.HyperbolicComponentMap
-import LocalDensityMass.Foundations.LatticeTheory.EvenIntegralWord
 import LocalDensityMass.Geometry.Components.OddComponents.OddComponentBetaSmoothnessAndCentre
-import LocalDensityMass.Foundations.GroupSchemes.ResidueGroupCarrierOperationsBasic
 
 /-! Compatibility of the reflection classes with the one-plane extension. -/
 

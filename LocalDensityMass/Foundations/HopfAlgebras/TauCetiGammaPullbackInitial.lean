@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.HopfAlgebras.TauCetiGammaPullback
+import LocalDensityMass.Foundations.HopfAlgebras.TauCetiGamma
 
 /-! The Over formulation is separately from the dictionary
 core. It retains the exact imported structures and globalPullback. -/

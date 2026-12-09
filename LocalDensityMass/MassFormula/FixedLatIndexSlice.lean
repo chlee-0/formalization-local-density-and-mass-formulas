@@ -5,7 +5,6 @@ Authors: Jonathan Hanke
 -/
 import QuadFormsKB.Tamagawa.SiegelLat
 import QuadFormsKB.Tamagawa.LatCovolNF
-import QuadFormsKB.Tamagawa.QuatEpsteinNF
 import Mathlib.NumberTheory.Height.NumberField
 import Mathlib.NumberTheory.NumberField.ProductFormula
 

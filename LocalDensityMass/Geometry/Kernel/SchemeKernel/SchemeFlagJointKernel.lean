@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.FlagVarieties.SchemeFlagDiagonal
 import LocalDensityMass.Foundations.Representations.MultiplicativeCharacterIntersection
+import LocalDensityMass.Foundations.Unipotence.UnitriangularScheme
 
 /-! The entire finite joint diagonal kernel and its regular map to
 EXISTING unitriangular matrices. Both arrays and the representation

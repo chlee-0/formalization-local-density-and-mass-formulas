@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.LatticeTheory.NormedDyadicField
 import LocalDensityMass.LocalDensity.Odd.GanYuDensityFormula
 import Mathlib.Analysis.Normed.Unbundled.SpectralNorm
 import Mathlib.Analysis.Normed.Module.FiniteDimension

@@ -13,7 +13,8 @@ $\Phi$ = `nsPEquiv` : $P\cong SO(\langle1,-ad,-bd,abd\rangle)(\mathbb A_F)$.
 
 See Weil 1982, §2.1 (uniqueness of Haar measure), Thm 2.3.1 [unverified page].
 -/
-import QuadFormsKB.Tamagawa.Measure.Weil.GnatMeasureFinal
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatComparison
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatMeasureHaar
 
 open MeasureTheory Measure Set Function Topology NumberField
 open scoped ENNReal NNReal Quaternion

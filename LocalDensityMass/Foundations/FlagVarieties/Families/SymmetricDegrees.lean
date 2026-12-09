@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.GroupSchemes.ProjectiveSymmetricDegrees
 import LocalDensityMass.Foundations.FlagVarieties.Families.HomogeneousEvaluation
-import LocalDensityMass.Foundations.FlagVarieties.Charts.ProjectiveCharts
 /-! Same Borel localized quotient chart maps and exact common-chart fibres. -/
 noncomputable section
 open CategoryTheory AlgebraicGeometry

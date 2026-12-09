@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.AffineGeometry.Points.IdentityPointLocalization
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.SpecialIdentityLocalization
 
 /-! A finite kernel vanishing at the counit special localization has a
 single unit-counit annihilator. Its principal-open comparison is an

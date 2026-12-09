@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.Representations.RationalCoactionRepresentation
 import LocalDensityMass.Lattice.CoactionAdaptedBasis
+import LocalDensityMass.Foundations.Unipotence.SchemeLinearUnipotence
 
 /-! Stable quotients of a rational representation are rational
 representations on the same quotient space. Their whole coaction and all-algebra

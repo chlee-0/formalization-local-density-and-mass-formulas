@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Residual.GeometricReductivity
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.ResidualKernelFiniteness
+import LocalDensityMass.Geometry.Residual.ResidualIdentityFlatness
 
 /-! The same U⁰ is the maximum smooth connected closed
 normal rational-unipotent subgroup of the same Gtilde⁰. Closed-field

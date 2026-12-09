@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.GroupSchemes.CommutatorClosureGroup
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalMapBasic
 
 /-! Base-field inner automorphisms on same commutator quotient. -/
 noncomputable section

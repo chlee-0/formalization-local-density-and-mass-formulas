@@ -1,4 +1,6 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ConnectedOpenGroupImage
+import LocalDensityMass.Geometry.Residual.ResidualFaithfulFlatness
+import LocalDensityMass.Geometry.Residual.ResidualIdentityFactor
 
 /-! Residual identity maps retain their full triangles.
 Flatness and scheme surjectivity are constructed from prior geometry; arbitrary-test point surjectivity is not asserted. -/

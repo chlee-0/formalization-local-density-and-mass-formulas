@@ -1,5 +1,4 @@
 import LocalDensityMass.Lattice.OddQuotientJordanPairing
-import LocalDensityMass.Invariants.QuadraticParity
 
 /-! Transport of the polar radical on the occupied norm image. -/
 

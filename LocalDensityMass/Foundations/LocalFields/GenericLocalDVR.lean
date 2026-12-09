@@ -1,4 +1,6 @@
-import LocalDensityMass.Lattice.IdentityDualImageBasis
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentResidueRingBasic
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothness
+import LocalDensityMass.Geometry.Smoothening.SmoothFieldReduced
 import Mathlib.RingTheory.TensorProduct.Quotient
 import Mathlib.RingTheory.Localization.Ideal
 import Mathlib.RingTheory.Localization.Submodule

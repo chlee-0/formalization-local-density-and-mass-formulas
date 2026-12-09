@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertQuotient
+import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertOverlap
 
 /-! Reference quotient-frame comparisons for the same whole rank receivers.
 No flag pivot cell or fixed point is constructed. -/

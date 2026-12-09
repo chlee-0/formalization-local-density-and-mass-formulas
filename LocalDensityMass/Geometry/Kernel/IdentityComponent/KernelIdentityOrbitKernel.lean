@@ -1,6 +1,6 @@
 import LocalDensityMass.Geometry.Kernel.IdentityComponent.KernelIdentityLineCharacter
-import LocalDensityMass.Geometry.Kernel.Quotients.KernelIdentityInvariantKernel
 import LocalDensityMass.Foundations.Representations.RepresentationOrbit
+import LocalDensityMass.Geometry.Kernel.Quotients.KernelInvariantFibreStabilization
 
 /-! Same-B orbit coefficients and the whole invariant
 projection kernel isomorphism with U0, including all scheme tests. -/

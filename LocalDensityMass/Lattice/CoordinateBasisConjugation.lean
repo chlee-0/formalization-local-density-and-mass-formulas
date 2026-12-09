@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.Unipotence.UnitriangularScheme
 import LocalDensityMass.Foundations.LinearAlgebra.MatrixConjugationBasic
+import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
 
 /-! Scalar change of ordered basis preserves the complete GL group,
 both inverse arrays and every scalar map, including zero dimensions/rings. -/

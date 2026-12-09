@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.UnramifiedReflection
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionComponents
 
 /-! A family over a receiving scalar algebra is compared to the geometric source using its chosen receiving-to-closure map. The relative
 fibre, not the possibly disconnected full base-fibre, is retained. -/

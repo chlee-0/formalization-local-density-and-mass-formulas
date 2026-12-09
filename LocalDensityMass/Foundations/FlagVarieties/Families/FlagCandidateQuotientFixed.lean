@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.FlagVarieties.Families.FlagQuotientCompleteness
 import LocalDensityMass.Foundations.FlagVarieties.Orbits.OrbitLeftAction
+import LocalDensityMass.Foundations.FlagVarieties.Families.FlagCandidateFlag
 
 /-! Candidate actions and fixed points in same complete quotient.
 No chosen Borel, quotient, whole receiver or stabilizer is replaced. -/

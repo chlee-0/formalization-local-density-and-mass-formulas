@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.SeriesEndpoints
 import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.LayerConjugacy
+import LocalDensityMass.Foundations.FlagVarieties.Families.FlagBorelConjugacy
 
 /-! # Two tori over the same quotient are conjugate (background for Milne 17.61)
 

@@ -28,9 +28,8 @@ $y \in \mathcal O_v$.
 See Voight, *Quaternion Algebras* (2021), Lemma 10.4.3 (maximality is local; for localizations), Lemma 9.5.3 (lattices and
 their completions), Thm. 9.4.9 (local-global dictionary for lattices), Prop. 13.3.4, Cor. 10.5.5 (locators checked in the author's PDF); Weil 1982, §3.1 (the local orders $\mathcal O_v$ of his zeta function).
 -/
-import QuadFormsKB.Tamagawa.QuatOrderLocal
-import QuadFormsKB.Tamagawa.MatOrder
 import QuadFormsKB.LocalDensity.NFBridge
+import QuadFormsKB.Tamagawa.QuatOrder
 import Mathlib.RingTheory.Valuation.LocalSubring
 
 open NumberField IsDedekindDomain Quaternion Polynomial

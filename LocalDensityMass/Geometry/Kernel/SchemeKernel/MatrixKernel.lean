@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.FlatDescent.StableTensor
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.LatticeTensorKernelIntegral
 
 /-! Exact kernels of the receiving matrix maps, without flatness. -/

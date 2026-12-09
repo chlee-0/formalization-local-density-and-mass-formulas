@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Components.OddComponents.TwistIntegralIsometry
-import LocalDensityMass.Foundations.OrthogonalGroups.IsometryAlgebraMapBasic
 import Mathlib.LinearAlgebra.Matrix.Reindex
 
 /-! Extension of the integral model in `lem:beta-hyperbolic-extension`.

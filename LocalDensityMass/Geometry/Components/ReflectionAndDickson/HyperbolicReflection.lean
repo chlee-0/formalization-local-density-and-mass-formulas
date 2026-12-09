@@ -1,6 +1,5 @@
 import LocalDensityMass.Lattice.HyperbolicModelExtension
 import LocalDensityMass.Lattice.HyperbolicOnePlaneSplitting
-import LocalDensityMass.Geometry.Components.ComponentSchemes.IntegralComponentGeneration
 
 /-! The integral reflection extends by the identity on the added plane. -/
 

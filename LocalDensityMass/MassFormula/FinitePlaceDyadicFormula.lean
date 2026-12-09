@@ -1,6 +1,5 @@
 import LocalDensityMass.MassFormula.DyadicCompletionDensity
-import LocalDensityMass.MassFormula.PadicCompletionIntegers
-import LocalDensityMass.MassFormula.PlaceResidueCharacteristic
+import LocalDensityMass.MassFormula.PadicCompletion
 
 noncomputable section
 

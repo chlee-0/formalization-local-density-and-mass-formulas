@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.FiniteGroups.FiniteFieldPointSupportCore
+import Mathlib.FieldTheory.IsAlgClosed.Basic
+import Mathlib.RingTheory.Henselian
 
 /-! Genuine primitive prime-order roots from a geometric polynomial; no extra
 roots-of-unity import or root-existence certificate is used. -/

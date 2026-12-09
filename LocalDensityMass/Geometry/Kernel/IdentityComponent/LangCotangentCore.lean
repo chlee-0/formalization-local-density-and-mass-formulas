@@ -1,7 +1,7 @@
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.FiniteFunctionGroupReflectionCore
 import LocalDensityMass.Geometry.Components.RationalDescent.FiniteFieldSchemeFrobeniusCore
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGroupTranslation
 import LocalDensityMass.Geometry.Kernel.IdentityComponent.LangFieldTestsCore
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentAffineFieldBaseChange
 
 /-! Whole cotangent maps of twisted orbit morphisms. A factor with zero
 point differential can be frozen at its point value. The remaining

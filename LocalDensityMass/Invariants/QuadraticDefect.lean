@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.LatticeTheory.FractionalInvariants
+import LocalDensityMass.Foundations.LocalFields.IdealValuation
+import Mathlib.RingTheory.FractionalIdeal.Operations
 
 /-! The source quadratic-defect ideal is the intersection of all square
 errors in the fraction field. Its normalized quotient is integral; its DVR

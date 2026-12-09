@@ -1,4 +1,3 @@
-import LocalDensityMass.LocalDensity.Basic.LinearHaarLatticeIndex
 import LocalDensityMass.LocalDensity.Odd.GramTransverseProductIndex
 import Mathlib.MeasureTheory.Measure.Haar.Unique
 

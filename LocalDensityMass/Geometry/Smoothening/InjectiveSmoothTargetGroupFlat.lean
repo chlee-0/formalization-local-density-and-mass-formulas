@@ -1,7 +1,6 @@
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.InjectiveFieldCoordinates
 import LocalDensityMass.Foundations.FlatDescent.DenseGroupFlatness
 import LocalDensityMass.Geometry.Smoothening.AffineReducedFieldSmooth
-import LocalDensityMass.Geometry.Smoothening.SmoothFieldReduced
 import Mathlib.AlgebraicGeometry.Morphisms.Smooth
 
 /-! An affine group map with injective full coefficients to a smooth

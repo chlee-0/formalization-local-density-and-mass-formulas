@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.NonsingularStabilizerKernel
+import LocalDensityMass.Foundations.OrthogonalGroups.OddQuadraticGeneration
 
 /-! Whole even quadratic symmetry generation, from hyperplane
 restriction, odd generation there, and the entire two-element restriction kernel. -/

@@ -16,7 +16,7 @@ $2^n\prod_i a_i = u^2 \det H$, $u$ a unit); and, for general $Q$ at $\pi \nmid 2
 (`DVR.localDensity_ge_*_of_unimodular`). Also Remark 3.1.1 over a DVR (`DVR.isGoodType_diag_iff_hessian`).
 **Depends on** `DVRLowerBounds.lean`.
 -/
-import QuadFormsKB.LocalDensity.DVRDyadic
+import QuadFormsKB.LocalDensity.DVRTable2
 
 namespace QuadFormsKB.LocalDensity.DVR
 

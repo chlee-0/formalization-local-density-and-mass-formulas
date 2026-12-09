@@ -25,8 +25,8 @@ See Weil 1982, §3.7, p. 65 [unverified page] ($SO_4\cong(D^\times\times D^\time
 Knus–Merkurjev–Rost–Tignol, *The Book of Involutions*, §15 [unverified] ($D_2 = A_1\times A_1$).
 -/
 import QuadFormsKB.Tamagawa.Measure.Weil.GnatSO4
-import QuadFormsKB.Tamagawa.Measure.Weil.PDGlobal
 import QuadFormsKB.Tamagawa.Measure.Weil.GnatTamagawa
+import QuadFormsKB.Tamagawa.Measure.Weil.PDArch
 
 open Matrix Quaternion NumberField IsDedekindDomain WithZero Topology
 

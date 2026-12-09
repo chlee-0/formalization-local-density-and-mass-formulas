@@ -1,5 +1,4 @@
-import LocalDensityMass.Foundations.GroupCentres.AffineEtaleCenterGroup
-import LocalDensityMass.Geometry.Components.RationalDescent.FrobeniusDescent
+import LocalDensityMass.Foundations.GroupCentres.AffineEtaleCenter
 
 /-! Exact scalar-isomorphism formation and semilinear actions for full finite
 étale centers of genuine affine groups. Proper-extension formation is separate. -/

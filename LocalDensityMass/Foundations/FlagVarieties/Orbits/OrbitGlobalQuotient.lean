@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.FlagVarieties.Orbits.OrbitGlobalPair
-import LocalDensityMass.Foundations.FlatDescent.AffineCoverMorphismDescent
 noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MonoidalCategory CartesianMonoidalCategory Topology
 open scoped CategoryTheory.MonObj TensorProduct

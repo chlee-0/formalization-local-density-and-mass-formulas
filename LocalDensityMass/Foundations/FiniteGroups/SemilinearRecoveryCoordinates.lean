@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.FiniteGroups.SemilinearClasses
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentAffineFieldBaseChange
+import LocalDensityMass.Geometry.Components.RationalDescent.TensorScalarComponentGroups
 
 /-! Whole semilinear scalar recovery diagrams and field point coordinates.
 Ordinary algebra maps and inverses retain every tensor coefficient. -/

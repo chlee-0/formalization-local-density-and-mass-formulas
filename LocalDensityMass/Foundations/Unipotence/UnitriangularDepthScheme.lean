@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.Unipotence.UnitriangularSchemeNilpotence
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelLift
+import LocalDensityMass.Foundations.Unipotence.UnitriangularNilpotence
+import LocalDensityMass.Foundations.Unipotence.UnitriangularScheme
 
 /-! Whole closed coefficient-depth subschemes of EXISTING UT.
 The quotient represents the depth subgroup over every algebra;

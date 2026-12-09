@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.GroupGammaUnitDimension
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGroupUnitDimension
 
 /-! Dimension addition for the binary product of affine finite-type

@@ -1,4 +1,6 @@
-import LocalDensityMass.Foundations.FlagVarieties.CoactionLoweringFlagsBasic
+import Mathlib.LinearAlgebra.FreeModule.PID
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Henselian
 
 /-! Finite bases adapted to the lowering filtration.
 All vectors stay in the same ambient representation space. -/

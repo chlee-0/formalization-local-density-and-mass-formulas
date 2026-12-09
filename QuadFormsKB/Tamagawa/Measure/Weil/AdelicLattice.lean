@@ -1,5 +1,5 @@
-import QuadFormsKB.Tamagawa.Measure.Weil.GaussLattice
 import QuadFormsKB.Tamagawa.Measure.Weil.SL2Approx
+import QuadFormsKB.Tamagawa.Measure.Weil.AdelicMinkowski
 
 /-!
 # Lattices cut out by open subgroups of $\mathbb A_f^\iota$, and their covolume

@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Residual.TensorResidualProjectionBasic
+import LocalDensityMass.Geometry.Residual.ScalarResidualQuotientBasic
 
 /-! Whole tensor quotient presentation, projection and surjection. -/
 noncomputable section

@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.FrobeniusEnvelopingConilpotence
-import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryEnvelopingPrimitiveRecovery
+import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveEnvelopingEvaluation
+import LocalDensityMass.Geometry.Components.RationalDescent.AffineCenterElementaryFrobenius
 
 noncomputable section
 open scoped TensorProduct

@@ -1,5 +1,4 @@
 import LocalDensityMass.Lattice.ExteriorFiltration
-import LocalDensityMass.Geometry.WallForm.WallForm
 
 /-! Physical exterior square with the same exterior
 ambient and Gram. -/

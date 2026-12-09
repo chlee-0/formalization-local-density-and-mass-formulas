@@ -1,9 +1,7 @@
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterScalar
-import LocalDensityMass.Foundations.GroupCentres.CenterScalarDimension
 import LocalDensityMass.Foundations.GroupCentres.ZeroCenterCommutator
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterNilpotence
-import LocalDensityMass.Geometry.Smoothening.AffineReducedFieldSmooth
-import LocalDensityMass.Geometry.Smoothening.SmoothFieldReduced
+import LocalDensityMass.Foundations.GroupCentres.AffineCenterUnipotence
 
 /-! Positive whole-centre dimension in an arbitrary rationally unipotent affine
 group,using its closure-field scalar group and honest closure-connectedness.

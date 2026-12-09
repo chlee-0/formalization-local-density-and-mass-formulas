@@ -1,5 +1,4 @@
 import LocalDensityMass.Lattice.JordanGramValue
-import LocalDensityMass.Foundations.LocalFields.SignedValuation
 
 noncomputable section
 open scoped BigOperators

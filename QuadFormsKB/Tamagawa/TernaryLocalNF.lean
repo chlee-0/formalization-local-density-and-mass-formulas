@@ -23,7 +23,6 @@ import QuadFormsKB.Tamagawa.TernaryLocalStab
 import QuadFormsKB.Tamagawa.OrderNormFormNF
 import QuadFormsKB.Tamagawa.IdealLocalGlobalNF
 import QuadFormsKB.Tamagawa.QuatZetaEuler
-import QuadFormsKB.Tamagawa.MassSOLatNF
 
 open NumberField IsDedekindDomain Matrix Quaternion WithZero
 

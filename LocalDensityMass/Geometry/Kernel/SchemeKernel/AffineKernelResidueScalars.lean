@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.AffineKernelResidueBasis
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.AffineKernelCoordinates
 
 /-! The kernel restriction supplies all residual scalar actions.
 These are derived actions, not supplied quotient or flatness certificates. -/

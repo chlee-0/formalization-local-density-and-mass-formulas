@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisUniversal
-import LocalDensityMass.Geometry.Components.KernelComparison.KernelComponentComparison
+import LocalDensityMass.Geometry.Components.KernelComparison.KernelComponentCoordinates
+import LocalDensityMass.Geometry.Components.KernelComparison.KernelComponentHopf
 
 /-! Universal finite-etale factors for same residue field full kernel and U.
 All coordinate preimages and factor group laws are constructed internally. -/

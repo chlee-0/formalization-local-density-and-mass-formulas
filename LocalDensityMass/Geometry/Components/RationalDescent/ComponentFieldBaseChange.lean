@@ -1,6 +1,4 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGroupMorphism
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentResidueRingBasic
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentInvariants
 import LocalDensityMass.Geometry.Components.RationalDescent.ComponentAffineFieldBaseChange
 
 /-! Same component algebra/comparison after arbitrary field extension.

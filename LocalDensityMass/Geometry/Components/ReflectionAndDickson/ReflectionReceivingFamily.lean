@@ -1,5 +1,5 @@
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionReceivingParameterPasting
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionRawFamilyPullback
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionReducedProductEquality
 
 /-! Receiving naturality for the same global reflection family.
 No receiving field/reducedness/flatness premise is used. -/

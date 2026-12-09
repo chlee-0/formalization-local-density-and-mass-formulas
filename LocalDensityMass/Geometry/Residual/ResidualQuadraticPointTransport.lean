@@ -1,5 +1,4 @@
-import LocalDensityMass.Geometry.Residual.ResidualQuadraticPointsBasic
-import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticOrthogonalPointTransport
+import LocalDensityMass.Geometry.Residual.ResidualQuadraticTargetCoordinates
 
 /-! Scalar words on the same residual point types. -/
 noncomputable section

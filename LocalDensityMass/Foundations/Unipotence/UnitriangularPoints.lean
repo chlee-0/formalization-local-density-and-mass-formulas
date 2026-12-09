@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateGroupEmbedding
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
+import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
 
 /-! Upper-unitriangular groups retain both inverse arrays over every
 commutative ring, including zero rings and zero matrix dimension. -/

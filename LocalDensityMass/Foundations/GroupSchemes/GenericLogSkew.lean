@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.FlatDescent.GenericNormTensorSquare
-import LocalDensityMass.Geometry.Smoothening.OrthogonalDualNumberTangent
 
 /-! Logarithmic Gram equation and skew MATRIX image.
 dual coordinates and square-zero kernel;exterior membership is separate. -/

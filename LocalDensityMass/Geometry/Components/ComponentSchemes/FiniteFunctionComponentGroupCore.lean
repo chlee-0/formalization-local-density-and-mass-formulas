@@ -1,4 +1,3 @@
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentAlgebraPointGroup
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentCoordinateOperations
 import LocalDensityMass.Geometry.Components.RationalDescent.ComponentMixedScalarRecovery
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentAffineGroupMorphismBasic

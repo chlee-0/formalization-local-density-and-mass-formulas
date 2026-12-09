@@ -31,6 +31,7 @@ $\beta_\pi(m) = r_{\pi^{2\mu+1}}(m)/q^{2\mu+1}$ for units $m$, depending only on
 **Depends on** `DyadicClosed.lean`, `DyadicArf.lean` (Hensel–Artin–Schreier, for the complete case).
 -/
 import QuadFormsKB.LocalDensity.DVRTable2
+import QuadFormsKB.LocalDensity.DVRExplicit
 
 namespace QuadFormsKB.LocalDensity.DVR
 

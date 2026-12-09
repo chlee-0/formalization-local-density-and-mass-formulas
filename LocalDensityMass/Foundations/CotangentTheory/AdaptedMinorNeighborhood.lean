@@ -276,34 +276,56 @@ attribute [local instance] Algebra.TensorProduct.rightAlgebra
 variable {N s : ℕ} (G : Algebra.Generators A B (Fin N))
   (a : Fin s ↪ Fin (equations G).1) (c : Fin s ↪ Fin N)
 variable (k : Type u) [Field k] [Algebra A k]
-local instance minorCenterClosureAlgebra : Algebra A (AlgebraicClosure k) :=
-  ((algebraMap k (AlgebraicClosure k)).comp (algebraMap A k)).toAlgebra
-local instance minorCenterClosureAlgebraK : Algebra k (AlgebraicClosure k) := AlgebraicClosure.instAlgebra k
-local instance minorCenterClosureSMulA : SMul A (AlgebraicClosure k) := Algebra.toSMul
-local instance minorCenterClosureSMulk : SMul k (AlgebraicClosure k) := Algebra.toSMul
+@[reducible] def minorCenterClosureAlgebra : Algebra A (AlgebraicClosure k) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebra k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebra
+@[reducible] def minorCenterClosureAlgebraK : Algebra k (AlgebraicClosure k) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebraK k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebraK
+@[reducible] def minorCenterClosureSMulA : SMul A (AlgebraicClosure k) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulA k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulA
+@[reducible] def minorCenterClosureSMulk : SMul k (AlgebraicClosure k) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulk k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulk
 local instance minorCenterClosureTower : IsScalarTower A k (AlgebraicClosure k) :=
   IsScalarTower.of_algebraMap_eq (fun _ => rfl)
-local instance minorCenterQuotientCommRing : CommRing (Quotient G a) := Ideal.Quotient.commRing _
-local instance minorCenterAmbientCommRing : CommRing (Ambient G a c) :=
-  inferInstanceAs (CommRing (Localization.Away (minorImage G a c)))
-local instance minorCenterCenterCommRing : CommRing (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) :=
-  Ideal.Quotient.commRing _
-local instance minorCenterCenterSMul : SMul (DescendedCenterRing (A := A) B k (AlgebraicClosure k))
-    (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) := ⟨(· * ·)⟩
-local instance minorCenterCenterDistrib : DistribMulAction
+@[reducible] def minorCenterQuotientCommRing : CommRing (Quotient G a) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.quotientCommRing G a
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.quotientCommRing
+@[reducible] def minorCenterAmbientCommRing : CommRing (Ambient G a c) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.ambientCommRing G a c
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.ambientCommRing
+@[reducible] def minorCenterCenterCommRing : CommRing (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.centerCommRing B k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.centerCommRing
+@[reducible] def minorCenterCenterSMul : SMul (DescendedCenterRing (A := A) B k (AlgebraicClosure k))
+    (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.centerSMul B k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.centerSMul
+@[reducible] def minorCenterCenterDistrib : DistribMulAction
     (DescendedCenterRing (A := A) B k (AlgebraicClosure k))
     (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) :=
-  (Semiring.toModule : Module _ _).toDistribMulAction
-local instance minorCenterCenterModule : Module (DescendedCenterRing (A := A) B k (AlgebraicClosure k))
-    (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) := Semiring.toModule
+  LocalDensityMass.IdentityJacobianChart.Canonical.centerDistrib B k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.centerDistrib
+@[reducible] def minorCenterCenterModule : Module (DescendedCenterRing (A := A) B k (AlgebraicClosure k))
+    (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) :=
+  LocalDensityMass.IdentityJacobianChart.Canonical.centerModule B k
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Canonical.centerModule
 
-local instance minorCenterCoordinateRing (u : Ambient G a c) :
-    CommRing (CoordinateAmbient G a c u) := inferInstanceAs (CommRing (Localization.Away u))
-local instance minorCenterCoordinateAmbientAlgebra (u : Ambient G a c) :
+@[reducible] def minorCenterCoordinateRing (u : Ambient G a c) :
+    CommRing (CoordinateAmbient G a c u) :=
+  LocalDensityMass.IdentityJacobianChart.Center.canonicalCoordinateRing G a c u
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Center.canonicalCoordinateRing
+@[reducible] def minorCenterCoordinateAmbientAlgebra (u : Ambient G a c) :
     Algebra (Ambient G a c) (CoordinateAmbient G a c u) :=
-  inferInstanceAs (Algebra (Ambient G a c) (Localization.Away u))
-local instance minorCenterCoordinateAlgebra (u : Ambient G a c) :
-    Algebra A (CoordinateAmbient G a c u) := inferInstanceAs (Algebra A (Localization.Away u))
+  LocalDensityMass.IdentityJacobianChart.Center.canonicalCoordinateAmbientAlgebra G a c u
+attribute [local instance]
+  LocalDensityMass.IdentityJacobianChart.Center.canonicalCoordinateAmbientAlgebra
+@[reducible] def minorCenterCoordinateAlgebra (u : Ambient G a c) :
+    Algebra A (CoordinateAmbient G a c u) :=
+  LocalDensityMass.IdentityJacobianChart.Center.canonicalCoordinateAlgebra G a c u
+attribute [local instance] LocalDensityMass.IdentityJacobianChart.Center.canonicalCoordinateAlgebra
 
 variable [IsDomain A]
 variable (F : Type u) [Field F] [Algebra A F] [IsFractionRing A F]
@@ -367,6 +389,16 @@ theorem fullMinorRawComparison_surjective (π : A) (hπ : π ≠ 0)
   (fullMinorEquiv G a c k F π hπ u v j he Δ).surjective.comp
     (AdaptedMinorLocalization.comparison_surjective A F _ π _ Δ)
 
+/-- The kernel of `fullMinorRawComparison`, as one constant: its instance arguments are checked once
+here, not again in every statement that mentions this kernel. -/
+def fullMinorRawKernel (π : A) (hπ : π ≠ 0)
+    (u : Ambient G a c) (v : CoordinateAmbient G a c u)
+    {d : ℕ} (j : Fin d ↪ Fin (centerGeneratorCount G a c k))
+    (he : AffineDilatation.centerIdeal A (Localization.Away v) π (fullFinalEquations G a c k u v) =
+      AffineDilatation.centerIdeal A (Localization.Away v) π (selectedFinalEquations G a c k u v j))
+    (Δ : Localization.Away v) :=
+  RingHom.ker (fullMinorRawComparison G a c k F π hπ u v j he Δ).toRingHom
+
 /-- Equivalence to the real full chart retains the entire localized raw kernel. -/
 theorem fullMinorRawComparison_kernel (π : A) (hπ : π ≠ 0)
     (u : Ambient G a c) (v : CoordinateAmbient G a c u)
@@ -374,9 +406,10 @@ theorem fullMinorRawComparison_kernel (π : A) (hπ : π ≠ 0)
     (he : AffineDilatation.centerIdeal A (Localization.Away v) π (fullFinalEquations G a c k u v) =
       AffineDilatation.centerIdeal A (Localization.Away v) π (selectedFinalEquations G a c k u v j))
     (Δ : Localization.Away v) :
-    RingHom.ker (fullMinorRawComparison G a c k F π hπ u v j he Δ).toRingHom =
+    fullMinorRawKernel G a c k F π hπ u v j he Δ =
       FlatClosure.ideal A F
         (AdaptedMinorLocalization.RawOpen A _ π (selectedFinalEquations G a c k u v j) Δ) := by
+  unfold fullMinorRawKernel
   calc
     _ = RingHom.ker (AdaptedMinorLocalization.comparison A F _ π
         (selectedFinalEquations G a c k u v j) Δ).toRingHom := by
@@ -431,8 +464,7 @@ def AdaptedMinorNeighborhood (hk : Function.Surjective (algebraMap A k))
       (adaptedCounit G a c hε u hu v hvunit) hdiv (finalJacobianMinor G a c k u v j t) hΔ ∧
     Function.Surjective (fullMinorRawComparison G a c k F π hπ u v j he
       (finalJacobianMinor G a c k u v j t)) ∧
-    RingHom.ker (fullMinorRawComparison G a c k F π hπ u v j he
-      (finalJacobianMinor G a c k u v j t)).toRingHom =
+    fullMinorRawKernel G a c k F π hπ u v j he (finalJacobianMinor G a c k u v j t) =
       FlatClosure.ideal A F (AdaptedMinorLocalization.RawOpen A _ π
         (selectedFinalEquations G a c k u v j) (finalJacobianMinor G a c k u v j t)) ∧
     IsUnit (rawSelectedMinorMatrix G a c k π u v j t) ∧

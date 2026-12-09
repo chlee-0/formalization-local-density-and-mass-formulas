@@ -1,7 +1,7 @@
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryPrimitiveImage
-import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveImageScheme
-import LocalDensityMass.Foundations.HopfAlgebras.IdentityCentralFirstPrimitive
-import LocalDensityMass.Foundations.Unipotence.IdentityCentralNonreducedWitt
+import LocalDensityMass.Foundations.Unipotence.WittTwoAdditiveSubgroup
+import LocalDensityMass.Geometry.Kernel.Unipotence.IdentityKernelUnipotenceBasic
+import LocalDensityMass.Geometry.Smoothening.IdentityCentralGammaHopf
 
 /-! Primitive images of whole closed subgroups of the E.
 Nonreduced subgroup geometry is retained;image faithful flatness is not supplied. -/

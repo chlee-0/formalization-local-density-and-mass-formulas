@@ -1,4 +1,3 @@
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.LinearAlgebraUnramifiedReflection
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.UnramifiedReflectionBasic
 import LocalDensityMass.Foundations.LatticeTheory.GeometricIntegralLifts
 

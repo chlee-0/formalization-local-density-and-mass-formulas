@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ProjectiveOrbitSlice
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.ProjectiveChartKernelPair
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.ProjectiveChartKernelPairLocalized
 
 /-! The inverse-coordinate source correction into the orbit slice.

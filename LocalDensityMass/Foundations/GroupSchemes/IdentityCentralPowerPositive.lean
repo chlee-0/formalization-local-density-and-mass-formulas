@@ -1,7 +1,6 @@
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterPowerPositivity
-import LocalDensityMass.Invariants.IdentityCentralPowerExponent
 import LocalDensityMass.Foundations.GroupSchemes.IdentityGeometricConstancy
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.PowerKernelPositiveDimension
+import LocalDensityMass.Foundations.GroupSchemes.IdentityCentralPowerReduction
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry MonoidalCategory

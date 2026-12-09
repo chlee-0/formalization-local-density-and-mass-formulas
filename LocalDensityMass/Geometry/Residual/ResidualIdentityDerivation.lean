@@ -1,8 +1,7 @@
 import LocalDensityMass.Geometry.Residual.ResidualQuotientCounit
 import LocalDensityMass.Geometry.Residual.ResidualQuadraticCotangent
 import LocalDensityMass.Geometry.Smoothening.OddFixedCotangent
-import LocalDensityMass.Geometry.Residual.EvenResidualCotangentRank
-import LocalDensityMass.Geometry.Smoothening.OddFixedCotangentRank
+import LocalDensityMass.Geometry.Smoothening.OddFixedTangentRank
 
 /-! Exact receiving-valued derivations for the same reduced factors. -/
 noncomputable section

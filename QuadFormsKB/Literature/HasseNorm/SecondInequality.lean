@@ -15,7 +15,6 @@ indices multiply to $4^{|S| + r_\infty}$ (`prod_index_sq`), and $[F_v^\times : N
 
 -/
 import QuadFormsKB.Literature.HasseNorm.KummerSquares
-import QuadFormsKB.Literature.LocalGlobal.HasseNormQuadratic
 
 open Module NumberField IsDedekindDomain WithZero
 open scoped nonZeroDivisors TensorProduct

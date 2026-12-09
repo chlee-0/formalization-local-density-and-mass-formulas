@@ -26,7 +26,7 @@ of numbers. The exponent $nr - r(r+1)/2 = \dim M_{n\times r} - \dim \mathrm{Sym}
 (Siegel 1935, §1; Kitaoka 1993, §5.6 [unverified]); it is truncated subtraction in `ℕ`, meaningful for $r \le n$.
 **Depends on** `DVRGeneral.lean` (and through it `Lemma32.lean`). Indices are 0-based.
 -/
-import QuadFormsKB.LocalDensity.DVRGeneral
+import QuadFormsKB.LocalDensity.DVR
 
 namespace QuadFormsKB
 

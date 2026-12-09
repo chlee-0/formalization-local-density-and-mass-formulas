@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.FiniteGroups.CyclicPrimeExclusion
+import LocalDensityMass.Foundations.Smoothness.AffineEtaleReduction
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 /-! Finite-dimensional faithful regular representations of field-point
  groups. Scheme embeddings and scalar compatibility are separate obligations. -/

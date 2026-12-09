@@ -1,5 +1,6 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.QuatZetaLocal
 import QuadFormsKB.Tamagawa.Measure.Weil.ChartMeasures
+import QuadFormsKB.Tamagawa.ZetaResidue
 
 /-!
 # The finite part of the zeta integral of $\mathbb H[F,a,b]$: the Euler product

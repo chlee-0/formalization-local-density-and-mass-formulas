@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Points.RationalDomainFixedPoints
+import LocalDensityMass.Geometry.Kernel.IdentityComponent.LangPointCorrection
 
 /-! Chosen geometric Pi lifts and exact kernel Lang correction criterion.
 Rational Pi surjectivity remains conditional on the kernel Lang map. -/

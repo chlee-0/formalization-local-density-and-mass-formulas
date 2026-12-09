@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FlatDescent.ScalarComparisonTowers
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.FunctionTowerCoordinates
 
 /-! Same function coordinate identity/tower maps retain full Pi
 recoveries, class transitions and direct/iterated group structures. -/

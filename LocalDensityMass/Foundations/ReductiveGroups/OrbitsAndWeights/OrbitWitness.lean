@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelConjugacy
+import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelConjugacySupport
+import TauCeti.Algebra.AlgebraicGroup.Solvable.Derived.Series
 
 /-! # The closed-orbit witnesses (background for Milne 17.61(a))
 

@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionResidualVectorPolynomial
+import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticProjectionBasic
 
 /-! Coordinate lifts for the residual symmetry calculation. -/
 noncomputable section

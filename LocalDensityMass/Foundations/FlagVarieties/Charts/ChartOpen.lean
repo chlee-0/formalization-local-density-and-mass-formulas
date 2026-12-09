@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.ProjectiveChartOpenOrbit
-import LocalDensityMass.Foundations.FlagVarieties.Charts.ChartCocycle
+import LocalDensityMass.Foundations.FlagVarieties.Charts.ProjectiveCharts
 
 /-! Principal opens of same Borel orbit source and chart overlaps. -/
 noncomputable section

@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Residual.OddResidualNormalUnipotence
+import LocalDensityMass.Geometry.Residual.SymplecticGeneration
 
 /-! Symplectic groups over algebraically closed characteristic-two
 fields have no nontrivial finite quotient. The proof uses the same transvections, scalar conjugation, and their proved generation. -/

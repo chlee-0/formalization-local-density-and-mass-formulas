@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.FlagVarieties.SubspaceGraphIncidence
-import LocalDensityMass.Foundations.FlagVarieties.Charts.GraphStabilizer
+import LocalDensityMass.Foundations.FlagVarieties.Charts.GraphInverse
 
 /-! Different-rank closed graph-chart incidence in same Chevalley carrier. -/
 noncomputable section

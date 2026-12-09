@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGroupReductionBasic
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
+import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
 
 /-! Complete product geometry,independent of etale factor consumers. -/
 noncomputable section

@@ -1,6 +1,7 @@
 import LocalDensityMass.Foundations.GroupCentres.AffineGroupCenter
 import LocalDensityMass.Foundations.AffineGeometry.Points.AffineGlobalPointsBasic
 import LocalDensityMass.Foundations.AffineGeometry.Points.AffineSchemeTestExt
+import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 
 /-! Categorical group and whole all-scheme centrality of the same centre quotient. No group/Hopf/coaction certificate is received. -/
 noncomputable section

@@ -1,6 +1,6 @@
-import LocalDensityMass.Foundations.GroupCentres.IdentityCenterUnipotence
 import LocalDensityMass.Geometry.Kernel.Unipotence.IdentityKernelUnitriangular
 import LocalDensityMass.Foundations.Unipotence.UnitriangularSchemeNilpotence
+import LocalDensityMass.Foundations.GroupCentres.IdentityCenterReduction
 
 /-! Same U⁰ and its reduced connected centre share ONE finite
 central-series bound on every scheme test,derived from embedding.

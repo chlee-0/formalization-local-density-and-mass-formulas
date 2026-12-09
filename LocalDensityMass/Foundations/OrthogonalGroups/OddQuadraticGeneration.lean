@@ -1,4 +1,6 @@
 import LocalDensityMass.Foundations.GroupSchemes.NonsingularPerp
+import LocalDensityMass.Foundations.OrthogonalGroups.OddTransvectionRange
+import LocalDensityMass.Geometry.Residual.SymplecticGeneration
 
 /-! Full quadratic symmetry generation from the normalized radical,
 faithful quotient homomorphism, and proved transvection generation. -/

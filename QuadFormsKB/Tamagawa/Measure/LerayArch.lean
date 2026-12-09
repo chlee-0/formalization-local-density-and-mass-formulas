@@ -1,4 +1,5 @@
 import QuadFormsKB.Tamagawa.Measure.LerayComplex
+import QuadFormsKB.Tamagawa.Measure.LerayReal
 
 /-!
 # The archimedean Leray measure for Weil's Tamagawa measure

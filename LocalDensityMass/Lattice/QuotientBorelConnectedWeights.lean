@@ -1,11 +1,5 @@
 import LocalDensityMass.Lattice.CommutatorConnectedWeights
 import LocalDensityMass.Foundations.FlagVarieties.Families.StabilizerClosed
-import LocalDensityMass.Lattice.QuotientBorelWeightTransport
-import LocalDensityMass.Lattice.QuotientBorelDerivedWeights
-import LocalDensityMass.Foundations.FlagVarieties.Families.DerivedGroup
-import LocalDensityMass.Foundations.FlagVarieties.Families.WordClosure
-import LocalDensityMass.Foundations.FlagVarieties.Families.Existence
-import LocalDensityMass.Geometry.Kernel.Quotients.QuotientKernelCentrality
 
 /-! Finite closed cosets and whole ambient stability on same Borel. -/
 noncomputable section

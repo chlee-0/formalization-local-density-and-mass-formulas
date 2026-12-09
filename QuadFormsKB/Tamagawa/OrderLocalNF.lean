@@ -10,7 +10,8 @@ local freeness (`LocFrame.exists`: fg torsion-free over the PID $R_v$). No basis
 See Voight, *Quaternion Algebras* (2021), Lemma 9.5.3, Lemma 10.4.3.
 -/
 import QuadFormsKB.Tamagawa.QuatOrderGlobal
-import QuadFormsKB.LocalDensity.NFBridge
+import QuadFormsKB.Tamagawa.MatOrder
+import QuadFormsKB.Tamagawa.QuatOrderLocal
 
 open NumberField IsDedekindDomain Quaternion
 

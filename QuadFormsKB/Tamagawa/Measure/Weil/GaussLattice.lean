@@ -1,4 +1,5 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.SL2Gauss
+import QuadFormsKB.Tamagawa.Measure.Weil.GLScaling
 
 /-!
 # Gaussians and lattices in $F_\infty^\iota$: Poisson summation and theta bounds

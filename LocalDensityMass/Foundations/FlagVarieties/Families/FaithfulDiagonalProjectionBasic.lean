@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Kernel.Unipotence.QuotientBorelFlagFaithfulTriangularKernel
+import LocalDensityMass.Foundations.FlagVarieties.Families.FlagDiagonalGroup
 
 noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry Module MonoidalCategory CartesianMonoidalCategory

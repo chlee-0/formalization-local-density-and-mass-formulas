@@ -1,4 +1,5 @@
 import QuadFormsKB.Analysis.MinkowskiPoisson
+import QuadFormsKB.Analysis.LocalFourier
 import Mathlib.Analysis.Complex.Isometry
 
 /-!

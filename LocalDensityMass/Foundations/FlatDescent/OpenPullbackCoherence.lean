@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FlatDescent.OpenModuleBaseChange
+import LocalDensityMass.Foundations.FlagVarieties.GraphSheafTestComposition
 
 /-! Coherence for the same restriction and Scheme-pullback comparisons. -/
 noncomputable section

@@ -1,5 +1,7 @@
-import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryGa
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ClosedGaAffine
+import LocalDensityMass.Foundations.FiniteGroups.FiniteFieldInvariantQuotient
+import LocalDensityMass.Foundations.GroupCentres.AffineCenterScalar
+import LocalDensityMass.Foundations.LatticeTheory.NormalGaInvariant
+import LocalDensityMass.Foundations.Unipotence.WittTwoAdditiveSubgroup
 
 /-! Scalar connectedness for the same normal invariant quotient.
 Only given source geometry is supplied; quotient geometry is derived. -/

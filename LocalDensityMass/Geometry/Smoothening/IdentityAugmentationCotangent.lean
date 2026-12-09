@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.CotangentTheory.IdentityDifferentialLength
+import LocalDensityMass.Foundations.CotangentTheory.AffineIdentityDifferential
 
 /-! The identity differential module is the augmentation ideal modulo its
 square. The equivalence is constructed from the given augmentation and universal

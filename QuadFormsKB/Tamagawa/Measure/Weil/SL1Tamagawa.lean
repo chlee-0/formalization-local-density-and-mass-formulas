@@ -1,5 +1,6 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.NormalFibration
 import QuadFormsKB.Tamagawa.Measure.Weil.NrdSurjective
+import QuadFormsKB.Tamagawa.Measure.Weil.QuatResidue
 
 /-!
 # The Tamagawa measure of $\mathrm{SL}_1(D)$ and the fibration $c_A' = \tau(\mathrm{SL}_1)\cdot\operatorname{vol}(F^\times\backslash\mathbb A^1)$

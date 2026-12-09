@@ -1,5 +1,7 @@
-import LocalDensityMass.Geometry.Residual.SymplecticGeneration
-import LocalDensityMass.Geometry.Residual.ResidualIdentityFiniteness
+import LocalDensityMass.Foundations.FiniteGroups.AffineGeometricFiniteness
+import LocalDensityMass.Foundations.Representations.GeometricTwoGroupFixedVectors
+import LocalDensityMass.Geometry.Residual.SymplecticTransvections
+import LocalDensityMass.Geometry.Smoothening.AffineReducedFieldSmooth
 
 /-! Fixed spaces of normal subgroups and the natural symplectic action.
 The zero space is included. No reductivity or radical assertion is an input. -/

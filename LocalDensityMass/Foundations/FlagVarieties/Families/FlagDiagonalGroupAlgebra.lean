@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.FlagVarieties.Families.FlagDiagonalGeometry
-import LocalDensityMass.Geometry.Smoothening.HopfSkewPrimitiveNormalization
-import LocalDensityMass.Foundations.Representations.IntegralCharacterTorsion
+import Mathlib.RingTheory.HopfAlgebra.GroupLike
 
 /-! Explicit group algebra of the same image and its characters.
 Every coordinate operation is retained before any split-torus or section claim. -/

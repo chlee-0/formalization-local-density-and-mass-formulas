@@ -1,5 +1,5 @@
-import LocalDensityMass.Geometry.Residual.CyclicResidualPair
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.ResidualKernelCoordinates
+import LocalDensityMass.Foundations.Representations.LinearAlgebraCyclicCharacterProjectors
 
 /-! Source-target residual action of the same complete integral group
 point, through both whole residue projections. -/

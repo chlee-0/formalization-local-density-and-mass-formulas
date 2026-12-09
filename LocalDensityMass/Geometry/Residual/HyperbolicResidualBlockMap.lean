@@ -3,7 +3,6 @@ import LocalDensityMass.Lattice.HyperbolicResidueNaturality
 import LocalDensityMass.Geometry.Residual.ResidualQuadraticTargetCoordinates
 import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticIsometryPointNaturalityBasic
 import LocalDensityMass.Geometry.Smoothening.QuadraticOrthogonalSmooth
-import LocalDensityMass.Foundations.Smoothness.AffineEtaleReduction
 
 /-! The represented extension of the old orthogonal action in Lemma H. -/
 

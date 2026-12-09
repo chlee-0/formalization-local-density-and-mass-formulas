@@ -18,8 +18,9 @@ $b_i \perp \xi$, so that $Q(g x) = \rho x_0^2 + Q'(x_1, \dots, x_{N-1})$, $g = (
 See Weil 1982, §4.5, p. 109 (coordinates adapted to $\xi_\rho$) [unverified]; O'Meara 1963, 42:1, p. 90, and 42:4, p. 91. Indices are
 0-based ($e_0$ is the first basis vector).
 -/
-import QuadFormsKB.Tamagawa.IdealEuler
 import QuadFormsKB.Tamagawa.OrbitOpenness
+import QuadFormsKB.Tamagawa.LocalOrbital
+import QuadFormsKB.Tamagawa.RepMass
 
 open Matrix MulAction
 

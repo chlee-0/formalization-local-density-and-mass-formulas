@@ -1,6 +1,6 @@
-import LocalDensityMass.Foundations.GroupCentres.AffineCenterPowerReduction
-import LocalDensityMass.Geometry.Kernel.Unipotence.UnipotentUnitriangularEmbedding
 import LocalDensityMass.Invariants.UnitriangularPowerExponent
+import LocalDensityMass.Foundations.GroupCentres.AffineCenterReduction
+import LocalDensityMass.Geometry.Kernel.Unipotence.UnipotentClosedEmbeddingBasic
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry

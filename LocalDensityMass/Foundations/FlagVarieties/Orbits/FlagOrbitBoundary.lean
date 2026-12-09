@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FlagVarieties.Orbits.FlagOrbitDimension
+import LocalDensityMass.Foundations.FlagVarieties.Orbits.FlagOrbitScheme
 
 /-! The orbit boundary and its strict chain bound in the same closure.
 A comparison with the dimension of the orbit itself is not supplied. -/

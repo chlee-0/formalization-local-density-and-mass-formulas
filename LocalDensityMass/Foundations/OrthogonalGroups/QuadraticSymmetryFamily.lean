@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.OrthogonalGroups.UnitQuadraticSymmetry
+import LocalDensityMass.Foundations.OrthogonalGroups.SymmetryScalarNaturality
+import LocalDensityMass.Foundations.OrthogonalGroups.UnitQuadraticSymmetryBasic
 
 /-! An affine nonsingular-vector open over a receiving field, with
 whole symmetry coordinates and every prescribed field evaluation.

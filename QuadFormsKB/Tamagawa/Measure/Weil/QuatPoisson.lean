@@ -1,5 +1,6 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.AdelicLattice
 import QuadFormsKB.Tamagawa.Measure.Weil.QuatZetaGlobal
+import QuadFormsKB.Tamagawa.Measure.Weil.GaussLattice
 
 /-!
 # The twisted Poisson formula on $\mathbb H_{\mathbb A}$

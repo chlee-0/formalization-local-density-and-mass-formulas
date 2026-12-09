@@ -1,5 +1,6 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.GL2LocalFibration
 import QuadFormsKB.Tamagawa.Measure.Weil.SL2Local
+import QuadFormsKB.Tamagawa.Measure.Weil.SL2Box
 
 /-!
 # The hypotheses of the local $\mathrm{GL}_2$ fibration at the places of a number field

@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FiniteGroups.IntegralSemilinearPoints
+import LocalDensityMass.Foundations.Representations.SemilinearPointAction
 
 /-! Entire integral and canonical reflection points are fixed by the
 same semilinear maps and left point action. -/

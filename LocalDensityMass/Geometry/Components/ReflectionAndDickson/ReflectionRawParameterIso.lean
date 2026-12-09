@@ -1,5 +1,3 @@
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionRawParameter
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionReducedProductEquality
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionRawFamily
 import LocalDensityMass.Foundations.Unipotence.AffineAdditiveTorsorScheme
 

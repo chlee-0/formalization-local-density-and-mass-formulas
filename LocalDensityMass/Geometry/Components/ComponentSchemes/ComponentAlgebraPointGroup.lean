@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentCoassociativity
+import Mathlib.RingTheory.TensorProduct.Maps
 
 /-! Coordinate groups from entire algebraic counit, antipode and
 coassociativity equations. Source consumers supply the proved equations. -/

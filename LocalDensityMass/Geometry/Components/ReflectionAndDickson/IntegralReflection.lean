@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.IntegralIsometry
-import LocalDensityMass.Invariants.VertexParity
 
 /-! H integral reflections from unit normalized norms. The special-fiber
 model map and unramified base-change comparison are separate obligations. -/

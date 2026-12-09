@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.Representations.ProjectiveSymmetricActionGrading
+import LocalDensityMass.Foundations.Representations.ProjectiveSymmetricAction
 
 /-! The regular action on the affine cone Spec(Sym(Vdual)).
 The affine-target adjunction constructs the universal scheme morphism directly;

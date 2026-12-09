@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.LocalizedStandardRepresentatives
+import LocalDensityMass.Foundations.LatticeTheory.UnitLeadingNormalForms
+import Mathlib.RingTheory.Flat.Basic
 
 /-! Basis from whole standard spanning and independence. The index set
 may be infinite or empty. No whole-module finiteness is assumed. -/

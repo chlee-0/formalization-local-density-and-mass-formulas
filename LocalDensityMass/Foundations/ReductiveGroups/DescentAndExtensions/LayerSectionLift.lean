@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.StageDiagonalCorrection
 import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.LayerCovarianceBinding
 
 /-! # Lifting a torus through one layer extension (background for Milne 17.61)

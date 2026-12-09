@@ -1,5 +1,7 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.UnramifiedBinaryFamily
 import LocalDensityMass.Geometry.Smoothening.SmoothIntegralPointGroup
+import LocalDensityMass.Geometry.Components.ComponentSchemes.IntegralComponentGeneration
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.UnramifiedReflection
 
 /-! The canonical reflections generate the terminal geometric component group
 (`prop3a`). Apply Wall factorization after lifting a point over a finite étale

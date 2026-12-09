@@ -1,4 +1,3 @@
-import QuadFormsKB.Tamagawa.Measure.Weil.PDLocal
 import QuadFormsKB.Tamagawa.Measure.LerayCongruence
 import QuadFormsKB.Tamagawa.Measure.Weil.PDGoodRatio
 

@@ -1,6 +1,4 @@
 import LocalDensityMass.Foundations.FlatDescent.AffineGroupQuotientDescent
-import LocalDensityMass.Foundations.Unipotence.GaGraphPushout
-import LocalDensityMass.Foundations.Unipotence.GaGraphQuotientScheme
 
 /-! The graph quotient has the universal property in affine commutative
 scheme groups. This is not a pushout claim for arbitrary scheme morphisms. -/

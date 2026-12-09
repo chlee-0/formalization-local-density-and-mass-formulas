@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Smoothening.SmoothFieldReduced
+import LocalDensityMass.Geometry.Smoothening.SmoothTestFiberNilpotence
 
 /-! Scheme-theoretic full-centre containment for smooth affine tests.
 The same special fibre is reduced by constructed rational local domains

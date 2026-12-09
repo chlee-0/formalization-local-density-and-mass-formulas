@@ -28,7 +28,6 @@ with $r_\pi(Q, t_0)$ from Hanke's Table 1 (`card_mod_pi_of_unimodular`).
   [unverified]).
 **Depends on** `FormDensitySelf.lean`, `DVRUnimodular.lean`. Indices 0-based ($x_0$ is the first coordinate).
 -/
-import QuadFormsKB.LocalDensity.FormDensitySelf
 import QuadFormsKB.LocalDensity.DVRUnimodular
 import QuadFormsKB.LocalDensity.NFFormDensity
 import Mathlib.LinearAlgebra.Matrix.Permutation

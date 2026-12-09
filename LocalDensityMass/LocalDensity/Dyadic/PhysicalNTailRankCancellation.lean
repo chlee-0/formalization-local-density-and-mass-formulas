@@ -1,5 +1,6 @@
 import LocalDensityMass.LocalDensity.Dyadic.PhysicalNTailExpansion
 import LocalDensityMass.Lattice.JordanRankTotal
+import LocalDensityMass.Invariants.NormIndexAtScale
 
 /-! Rank and norm-index cancellation after the finite tail sums.
 The gap-minimum summation and closed weighted N formula remain separate. -/

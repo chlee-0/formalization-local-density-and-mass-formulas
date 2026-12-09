@@ -1,4 +1,6 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.GeometricRegularOrthogonal
+import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticComplementExtension
+import LocalDensityMass.Lattice.GeometricHyperbolicSplitting
 
 /-! Recursive whole-space eigenbasis with distinct eigenvalues for regular
 geometric quadratic forms. The isometry remains an even symmetry word. -/

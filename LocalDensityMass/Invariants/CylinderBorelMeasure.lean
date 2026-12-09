@@ -1,5 +1,4 @@
 import LocalDensityMass.Invariants.SmoothStageCongruenceUniformity
-import LocalDensityMass.LocalDensity.Dyadic.DensityPointFibers
 import Mathlib.MeasureTheory.Constructions.BorelSpace.Basic
 import Mathlib.MeasureTheory.Measure.Typeclasses.Finite
 

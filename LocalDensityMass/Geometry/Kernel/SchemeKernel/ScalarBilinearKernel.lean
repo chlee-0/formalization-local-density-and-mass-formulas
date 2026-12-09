@@ -1,5 +1,6 @@
-import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticScalarExtension
 import Mathlib.LinearAlgebra.TensorProduct.Basis
+import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.LinearAlgebra.BilinearForm.TensorProduct
 
 /-! Exact bilinear kernel contraction over ALL receiving commutative algebras.
 Coefficient fields remain fields; the receiving algebra may be zero/nilpotent. -/

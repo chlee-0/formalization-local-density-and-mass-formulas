@@ -1,5 +1,4 @@
 import LocalDensityMass.Lattice.HyperbolicModelExtension
-import LocalDensityMass.Geometry.Components.ComponentSchemes.IntegralComponentGeneration
 
 /-! Integral points and their geometric components under the finite-family extension. -/
 noncomputable section

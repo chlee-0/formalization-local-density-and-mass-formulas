@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Components.OddComponents.TwistDescendedScheme
-import LocalDensityMass.Geometry.Components.OddComponents.TwistRingDescent
 
 /-! Points of the descended twist P in `lem:auxiliary-plane-twist`. Descend
 (G_M)_{A^(2)} by a ↦ σ(a)R. The equivalence `twistFixedPointEquiv` on A-points

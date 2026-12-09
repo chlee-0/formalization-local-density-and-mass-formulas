@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.RightInvariantAffineInverse
 import LocalDensityMass.Geometry.Kernel.Quotients.KernelIdentityInvariantQuotient
+import LocalDensityMass.Geometry.Kernel.IdentityComponent.KernelIdentityNormality
 
 /-! Residue field inversion and unit coefficients on same invariant
 affine candidate, constructed from U⁰'s proved ambient normality. -/

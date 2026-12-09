@@ -1,4 +1,7 @@
 import LocalDensityMass.Foundations.FiniteGroups.FiniteFieldPointFamilies
+import LocalDensityMass.Foundations.FiniteGroups.CyclicPrimeExclusion
+import LocalDensityMass.Foundations.FiniteGroups.FiniteFixedSpaceCompactness
+import LocalDensityMass.Foundations.Representations.TwoGroupFixedVectors
 
 /-! Full common fixed vectors for affine groups over finite fields:
 finite coefficient families, prime-field orbit counting and finite-dimensional

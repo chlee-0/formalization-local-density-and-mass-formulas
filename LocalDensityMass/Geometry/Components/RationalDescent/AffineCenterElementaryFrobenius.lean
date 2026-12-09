@@ -1,5 +1,3 @@
-import LocalDensityMass.Foundations.GroupCentres.AffineCenterPowerReduction
-import LocalDensityMass.Geometry.Smoothening.AffineCenterElementaryHopf
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryCharacters
 import LocalDensityMass.Geometry.Components.RationalDescent.PrimitiveFrobeniusCoordinates
 

@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.RightInvariantAffineGroupFactor
 import LocalDensityMass.Geometry.Components.KernelComparison.ComponentClosureComparison
+import LocalDensityMass.Foundations.Smoothness.FiniteEtaleGroupQuotient
 
 /-! Unique finite-etale algebra factors over every field K/kappa,
 through same component comparison. Common-closure factors and linear retraction derive all preimages, without perfectness/Galois certificates. -/

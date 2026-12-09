@@ -1,5 +1,4 @@
 import LocalDensityMass.Invariants.HyperbolicSchemeTransport
-import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticTensorActionBasic
 import LocalDensityMass.Foundations.AffineGeometry.Points.UniversalPointEvaluation
 
 /-! Transport of the norm and residue actions under an integral isometry. -/

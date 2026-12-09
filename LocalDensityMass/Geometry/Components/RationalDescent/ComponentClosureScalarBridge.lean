@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Components.RationalDescent.SplitComponentFieldCoordinates
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentAffineFieldBaseChange
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentSplitCoordinateFieldChange
 
 /-! Common closure embeddings and entire tensor comparisons. Scalar
 contraction reflects coordinate preimages without perfection or a

@@ -1,4 +1,3 @@
-import QuadFormsKB.Literature.LocalGlobal.SquaresLocalGlobal
 import QuadFormsKB.Literature.HasseNorm.Main
 
 /-!

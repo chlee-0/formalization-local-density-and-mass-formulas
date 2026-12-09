@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateGroupEmbedding
+import LocalDensityMass.Geometry.Residual.ResidualCoordinateCoaction
 
 /-! The same U has a faithful closed GL group-scheme embedding.
 Its geometric matrix points retain the proved exact two-power nilpotence. -/

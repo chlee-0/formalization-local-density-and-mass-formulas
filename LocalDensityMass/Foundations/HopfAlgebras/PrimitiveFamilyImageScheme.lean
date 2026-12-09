@@ -1,7 +1,7 @@
 import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveFamilyImage
 import LocalDensityMass.Foundations.Unipotence.FiniteAdditiveProductCoordinates
-import LocalDensityMass.Geometry.Smoothening.InjectiveSmoothTargetGroupFlat
-import LocalDensityMass.Geometry.Smoothening.FiniteFieldReducedGroupSmooth
+import LocalDensityMass.Foundations.HopfAlgebras.AffinePrimitiveAdditiveMap
+import LocalDensityMass.Geometry.Smoothening.ProductGroupSchemes
 
 /-! Finite primitive image polynomial quotient/closed group inclusion.
 Reducedness is used only in the explicit reduced-source FF case. -/

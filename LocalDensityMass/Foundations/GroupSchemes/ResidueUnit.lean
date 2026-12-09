@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.GroupSchemes.SmallTarget
-import LocalDensityMass.Foundations.FlatDescent.UnitScalarNaturality
 import Mathlib.RingTheory.Ideal.Quotient.Nilpotent
 
 noncomputable section

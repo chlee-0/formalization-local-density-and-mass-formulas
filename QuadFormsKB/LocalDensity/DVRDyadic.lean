@@ -24,7 +24,7 @@ lowered (`LocalDensity.localDensity_sumTwoSq_two` in `BridgeDyadic.lean`: $x_0^2
 
 **Depends on** `Lemma32.lean`.
 -/
-import QuadFormsKB.LocalDensity.DVRTable2
+import QuadFormsKB.LocalDensity.Lemma32
 
 namespace QuadFormsKB.LocalDensity.DVR
 

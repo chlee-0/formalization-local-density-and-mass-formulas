@@ -1,6 +1,5 @@
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionParameterLift
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionResidueFamily
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.LinearAlgebraUnramifiedReflection
 import LocalDensityMass.Geometry.Smoothening.SmoothResidueEvaluationNaturality
 
 /-! The same lifted whole parameter yields the integral reflection.

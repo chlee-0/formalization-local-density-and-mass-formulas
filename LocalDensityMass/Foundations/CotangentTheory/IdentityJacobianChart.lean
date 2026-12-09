@@ -230,3 +230,80 @@ theorem geometricDilatationStage_identityJacobian_chart
     localizedAugmentation_apply G a c (counit (A := A) B.carrier) hε⟩
 
 end LocalDensityMass.BasedLattice
+
+/-! Canonical instance terms for the chart rings. Modules keep their own local instance names, but
+each local instance is this same constant, so terms from different modules agree after one
+unfolding step in the kernel. -/
+namespace LocalDensityMass.IdentityJacobianChart.Canonical
+open AffineEtaleReduction IdentityPresentationJacobian IdentityJacobianMinor
+universe u
+
+/-- Noetherianity of a Dedekind domain as one constant applied to the section variables. Its
+proof terms have atomic arguments, so definitions do not abstract them into `_proof_n` constants
+and the chart types built in definitions and theorems stay syntactically equal. -/
+instance (priority := high) dedekindNoetherian {A : Type u} [CommRing A] [IsDedekindDomain A] :
+    IsNoetherianRing A :=
+  IsDedekindRing.toIsNoetherian
+
+section Closure
+variable {A : Type u} [CommRing A] (k : Type u) [Field k] [Algebra A k]
+
+/-- The algebraic closure of the residue field as an `A`-algebra through `k`. -/
+@[reducible] def closureAlgebra : Algebra A (AlgebraicClosure k) :=
+  ((algebraMap k (AlgebraicClosure k)).comp (algebraMap A k)).toAlgebra
+attribute [local instance] closureAlgebra
+/-- The residue field acting on its algebraic closure. -/
+@[reducible] def closureAlgebraK : Algebra k (AlgebraicClosure k) := AlgebraicClosure.instAlgebra k
+attribute [local instance] closureAlgebraK
+/-- Scalar action of `A` on the algebraic closure. -/
+@[reducible] def closureSMulA : SMul A (AlgebraicClosure k) := Algebra.toSMul
+attribute [local instance] closureSMulA
+/-- Scalar action of `k` on the algebraic closure. -/
+@[reducible] def closureSMulk : SMul k (AlgebraicClosure k) := Algebra.toSMul
+attribute [local instance] closureSMulk
+/-- The scalar tower `A → k → AlgebraicClosure k`. -/
+theorem closureTower : IsScalarTower A k (AlgebraicClosure k) :=
+  IsScalarTower.of_algebraMap_eq (fun _ => rfl)
+end Closure
+
+section Chart
+variable {A B : Type u} [CommRing A] [CommRing B] [Algebra A B] [IsNoetherianRing A]
+variable {N s : ℕ} (G : Algebra.Generators A B (Fin N))
+  (a : Fin s ↪ Fin (equations G).1) (c : Fin s ↪ Fin N)
+
+/-- The selected-equation quotient ring. -/
+@[reducible] def quotientCommRing : CommRing (Quotient G a) := Ideal.Quotient.commRing _
+attribute [local instance] quotientCommRing
+/-- The ambient chart ring. -/
+@[reducible] def ambientCommRing : CommRing (Ambient G a c) :=
+  inferInstanceAs (CommRing (Localization.Away (minorImage G a c)))
+end Chart
+
+section Center
+variable {A : Type u} [CommRing A] (B : Type u) [CommRing B] [Algebra A B]
+variable [CategoryTheory.GrpObj (affine (A := A) B)]
+attribute [local instance] CategoryTheory.Over.cartesianMonoidalCategory
+variable (k : Type u) [Field k] [Algebra A k]
+attribute [local instance] closureAlgebra closureAlgebraK closureSMulA closureSMulk closureTower
+
+/-- The descended center ring over the algebraic closure. -/
+@[reducible] def centerCommRing :
+    CommRing (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) :=
+  Ideal.Quotient.commRing _
+attribute [local instance] centerCommRing
+/-- Left multiplication on the descended center ring. -/
+@[reducible] def centerSMul : SMul (DescendedCenterRing (A := A) B k (AlgebraicClosure k))
+    (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) := ⟨(· * ·)⟩
+attribute [local instance] centerSMul
+/-- The descended center ring as a module over itself (action). -/
+@[reducible] def centerDistrib : DistribMulAction
+    (DescendedCenterRing (A := A) B k (AlgebraicClosure k))
+    (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) :=
+  (Semiring.toModule : Module _ _).toDistribMulAction
+attribute [local instance] centerDistrib
+/-- The descended center ring as a module over itself. -/
+@[reducible] def centerModule : Module (DescendedCenterRing (A := A) B k (AlgebraicClosure k))
+    (DescendedCenterRing (A := A) B k (AlgebraicClosure k)) := Semiring.toModule
+end Center
+
+end LocalDensityMass.IdentityJacobianChart.Canonical

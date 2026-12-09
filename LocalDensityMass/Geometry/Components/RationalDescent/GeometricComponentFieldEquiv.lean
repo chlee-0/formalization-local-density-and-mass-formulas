@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.FiniteEtaleComponentQuotient
 import LocalDensityMass.Geometry.Components.RationalDescent.GeometricComponentFieldEquivalence
+import LocalDensityMass.Foundations.FlatDescent.GeometricIdempotentBaseChange
 
 /-! Extended geometric component classes are identified with same scheme component classes. Whole prime-map values and finite quotient topologies
 are retained. Full arbitrary-kappa quotient formation remains separate. -/

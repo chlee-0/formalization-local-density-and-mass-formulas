@@ -1,6 +1,5 @@
 import LocalDensityMass.Invariants.EtaleResidueCylinders
 import LocalDensityMass.Foundations.LatticeTheory.IntegralFixedCoefficients
-import LocalDensityMass.Geometry.Smoothening.GroupSmoothness
 
 /-! The smooth-stage residue fibre and its congruence cylinders. -/
 

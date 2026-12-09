@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.FlagVarieties.Families.FiniteFlagSeparated
 import LocalDensityMass.Foundations.FlagVarieties.Charts.GraphSheaf
 import LocalDensityMass.Foundations.FlagVarieties.GraphSheafTestChange
 

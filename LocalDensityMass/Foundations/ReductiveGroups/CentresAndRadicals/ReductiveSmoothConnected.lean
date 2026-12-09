@@ -1,8 +1,5 @@
 import LocalDensityMass.Foundations.ReductiveGroups.CentresAndRadicals.CentreBaseChangeBasis
 import LocalDensityMass.Geometry.Residual.GeometricReductivity
-import LocalDensityMass.Geometry.Smoothening.AffineReducedFieldSmooth
-import LocalDensityMass.Foundations.FlatDescent.LeftTensorGroupIso
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalIsoBasic
 import TauCeti.Algebra.AlgebraicGroup.Reductive.Basic
 import TauCeti.Algebra.AlgebraicGroup.Connected.BaseChange
 

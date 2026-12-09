@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Charts.AffineQuotientPivotCover
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.QuotientFamilyPresheaf
+import LocalDensityMass.Foundations.FlagVarieties.Charts.FlagGraphChart
 
 /-! Family presheaf and natural representing equivalence at every rank. -/
 noncomputable section

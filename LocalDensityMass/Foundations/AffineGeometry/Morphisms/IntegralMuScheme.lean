@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FiniteGroups.PolynomialCyclicSplit
+import LocalDensityMass.Foundations.FiniteGroups.IntegralCyclicScheme
 
 /-! The polynomial root-of-unity scheme, its integral cyclic splitting,
 and its morphism to the group pulled back to the receiving ring. -/

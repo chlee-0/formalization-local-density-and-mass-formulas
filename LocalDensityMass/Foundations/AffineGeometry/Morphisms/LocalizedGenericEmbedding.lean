@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.CommutativeAlgebra.UniformGenericTorsion
+import LocalDensityMass.Geometry.Smoothening.DilatationLocalization
 
 /-! Localized coefficients embed into the same entire generic tensor.
 Both coefficient maps and all fractions are retained, without a flatness claim. -/

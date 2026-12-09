@@ -1,5 +1,5 @@
 import LocalDensityMass.Geometry.Smoothening.AffineFiniteHopfPieceGroup
-import LocalDensityMass.Geometry.Kernel.Quotients.KernelIdentityInvariantKernelReduction
+import LocalDensityMass.Geometry.Kernel.Quotients.KernelIdentityInvariantGroup
 
 /-! Finitely generated Hopf pieces inside same residue field invariant B.
 Every finite family is covered; same delta/S/epsilon and projection

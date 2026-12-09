@@ -1,6 +1,6 @@
 import LocalDensityMass.Foundations.GroupExtensions.SquareZero.SquareZeroPoints
-import LocalDensityMass.Foundations.GroupExtensions.SquareZero.SquareZeroCobar
 import TauCeti.Algebra.AlgebraicGroup.Hopf.Conjugation
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Representation
 
 /-! Evaluation of the adjoint coaction by the second coordinate of conjugation. -/
 

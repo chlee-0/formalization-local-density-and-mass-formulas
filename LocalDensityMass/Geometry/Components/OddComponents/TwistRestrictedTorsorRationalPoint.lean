@@ -1,5 +1,4 @@
 import LocalDensityMass.Invariants.LangTorsor
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.IdentityKernelLangSurjectivity
 import LocalDensityMass.Geometry.Components.OddComponents.TwistRestrictedFiniteType
 import LocalDensityMass.Geometry.Components.OddComponents.TwistRestrictedTorsorCover
 import LocalDensityMass.Geometry.Components.OddComponents.TwistRestrictedQuadraticPairDescent

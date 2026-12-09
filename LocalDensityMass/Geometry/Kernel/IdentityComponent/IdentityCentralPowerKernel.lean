@@ -1,6 +1,5 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.AffineCenterPowerKernel
-import LocalDensityMass.Foundations.GroupCentres.IdentityCenterUnipotence
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.CommutativePowerKernel
+import LocalDensityMass.Foundations.GroupCentres.IdentityCenterReduction
 
 /-! The whole central 2-kernel of the same base-field C=(Z_red)⁰.
 This constructs the kernel before any assertion about its reduction or dimension. -/

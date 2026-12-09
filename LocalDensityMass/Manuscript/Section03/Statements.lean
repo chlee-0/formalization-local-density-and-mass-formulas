@@ -1,4 +1,3 @@
-import LocalDensityMass.Geometry.WallForm.WallMinimumBlock
 import LocalDensityMass.Manuscript.Section03.IntegralFactorization
 import LocalDensityMass.Manuscript.Section03.WallMinimumAlternatives
 import LocalDensityMass.Manuscript.Section03.WallReconstruction

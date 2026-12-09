@@ -1,8 +1,6 @@
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryFirstPrimitive
 import LocalDensityMass.Geometry.Smoothening.InjectiveSmoothTargetGroupFlat
 import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveGaCoordinateInjection
-import LocalDensityMass.Foundations.FlatDescent.AffineRegularFunctionDescent
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelBasic
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry MonoidalCategory

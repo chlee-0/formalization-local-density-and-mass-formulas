@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelBasic
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.GroupGammaUnitFibre
 
 /-! Represented whole-kernel unit:both projection laws.
 Separated from unit identification for the measured8GiB compilation boundary. -/

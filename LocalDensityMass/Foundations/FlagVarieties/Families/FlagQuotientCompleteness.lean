@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FlagVarieties.Families.FlagQuotientComparison
+import LocalDensityMass.Geometry.Residual.QuotientReductivity
 
 /-! The full ambient group and its reduced identity inclusion.
 Scalar extension retains the entire base ring and all quotient triangles. -/

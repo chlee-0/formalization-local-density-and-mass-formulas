@@ -1,7 +1,6 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.ProjectiveChartKernelPairOverlap
 import LocalDensityMass.Geometry.Kernel.Quotients.QuotientBorelChartKernelPair
 import LocalDensityMass.Foundations.FlagVarieties.Charts.DomainOverlap
-import LocalDensityMass.Foundations.FlagVarieties.Families.LineCharacter
 
 /-! Compatibility of same chart kernel pairs on source overlaps.
 The Away/Proj and semisimplicity gates are unchanged. -/

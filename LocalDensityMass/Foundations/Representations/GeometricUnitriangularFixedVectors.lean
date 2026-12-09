@@ -1,5 +1,8 @@
 import LocalDensityMass.Foundations.Representations.LinearTwoGroupFixedVectors
 import LocalDensityMass.Foundations.Unipotence.UnitriangularTwoPower
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalMapBasic
+import LocalDensityMass.Foundations.FiniteGroups.AffineGlobalFiniteType
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGeometricPointDetection
 
 /-! Unitriangular groups defined over a receiving field have faithful
 finite matrices and common fixed vectors, without descent of the group. -/

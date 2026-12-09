@@ -1,6 +1,6 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.AffineKernelCharacterDefectDescent
 import LocalDensityMass.Foundations.FlagVarieties.SubspaceGraphAtlasTriple
-import LocalDensityMass.Foundations.Representations.GraphStabilizerDescent
+import LocalDensityMass.Foundations.GroupSchemes.ProjectiveConeChartRecovery
 
 /-! Closed incidence in pairs of graph charts of possibly different ranks. -/
 noncomputable section

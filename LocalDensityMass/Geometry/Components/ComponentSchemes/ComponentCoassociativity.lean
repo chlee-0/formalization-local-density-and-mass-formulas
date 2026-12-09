@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.ComponentMixedScalarRecovery
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentCounitAntipode
 
 /-! Triple scalar recovery and entire coassociativity of same δ. -/
 noncomputable section

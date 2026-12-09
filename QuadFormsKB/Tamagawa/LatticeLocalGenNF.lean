@@ -15,8 +15,6 @@ $\beta(\varpi^{2k}T) = q^{kn(n+1)}\beta(T)$ (`localDensityForm_smul_pi_pow`) can
 See Weil 1982, §2.2.1, §2.3; Kitaoka 1993, §5.6 [unverified].
 -/
 import QuadFormsKB.Tamagawa.LatticeChangeNF
-import QuadFormsKB.LocalDensity.FormDensitySelf
-import QuadFormsKB.LocalDensity.NFBridge
 
 open Matrix
 

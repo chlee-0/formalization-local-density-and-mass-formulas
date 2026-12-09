@@ -1,8 +1,5 @@
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterScalar
 import LocalDensityMass.Geometry.Kernel.Unipotence.IdentityKernelUnipotenceBasic
-import LocalDensityMass.Foundations.GroupCentres.IdentityCenterGroup
-import LocalDensityMass.Foundations.FlatDescent.LeftTensorGroupPoints
-import LocalDensityMass.Foundations.GroupCentres.GeometricCenterFactor
 
 /-! The identity group after scalar extension, with its whole-centre commutator factor from geometric second-centrality. A comparison
 to scalar extension of the centre, and centre dimension,remain separate. -/

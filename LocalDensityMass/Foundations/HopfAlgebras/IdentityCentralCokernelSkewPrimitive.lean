@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryCokernelSkewPrimitive
-import LocalDensityMass.Foundations.HopfAlgebras.AffineSkewPrimitiveNormalization
 import LocalDensityMass.Foundations.GroupSchemes.IdentityCentralEnvelopingCokernel
 
 /-! Exact group-like division obstruction in12.18 for the Q.

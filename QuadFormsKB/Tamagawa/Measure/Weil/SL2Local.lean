@@ -1,5 +1,5 @@
-import QuadFormsKB.Tamagawa.Measure.Weil.SL2Box
 import QuadFormsKB.Tamagawa.Measure.Weil.UnitsHaar
+import QuadFormsKB.Analysis.NFEulerProduct
 
 /-!
 # The finite local factors of $\mu_T$ are Weil's gauge-form measures

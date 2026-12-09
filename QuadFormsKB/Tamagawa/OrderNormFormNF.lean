@@ -15,7 +15,6 @@ See Voight 2021, §15.2; Weil 1982, §2.2.1, p. 14 (independence of the lattice)
 -/
 import QuadFormsKB.Tamagawa.QuatOrderGlobal
 import QuadFormsKB.Tamagawa.RankFourNF
-import QuadFormsKB.Tamagawa.LatticeChangeNF
 
 open Matrix NumberField Quaternion
 

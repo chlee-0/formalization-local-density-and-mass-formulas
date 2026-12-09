@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.Unipotence.AffineFiniteAdditiveSubgroup
 import LocalDensityMass.Foundations.FiniteGroups.FiniteSchemeGlobalFinite
+import LocalDensityMass.Foundations.FlatDescent.AffineFieldFlatness
 
 /-! Same finite closed H TO Ga:finite Gamma,defining monic quotient,
 whole coordinate maps and base-scheme/group comparison.No model input. -/

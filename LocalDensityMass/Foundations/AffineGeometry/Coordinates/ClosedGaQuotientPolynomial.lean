@@ -1,10 +1,9 @@
 import LocalDensityMass.Foundations.Unipotence.AffineFiniteAdditiveSubgroup
-import LocalDensityMass.Foundations.FlatDescent.FinitePolynomialTensorLift
 import LocalDensityMass.Foundations.Unipotence.PolynomialCocycleDiagonal
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.FiniteQuotientCocycleReflection
-import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveImageScheme
-import LocalDensityMass.Foundations.FlatDescent.AffineCoverMorphismDescent
 import LocalDensityMass.Foundations.Representations.LeadingLinearEquivariance
+import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveGaCoordinateInjection
+import LocalDensityMass.Geometry.Smoothening.InjectiveSmoothTargetGroupFlat
 
 /-! The monic defining polynomial of a whole finite closed additive
 subgroup is additive. No reducedness or characteristic assumption is used. -/

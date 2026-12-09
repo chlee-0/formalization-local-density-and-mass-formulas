@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentResidueTestCoordinates
+import LocalDensityMass.Geometry.Components.ComponentSchemes.GeometricComponentPointHom
 
 /-! Residue comparison agrees with the retained geometric point
 hom on every field test and every coordinate. -/

@@ -26,8 +26,8 @@ $2^{1-d}|\zeta_F(-1)|h_F\prod(N\mathfrak p-1)$ (Thm. 26.1.5 [unverified]) needs 
 -/
 import QuadFormsKB.Tamagawa.QuatIdealScaleNF
 import QuadFormsKB.Tamagawa.LatCovolNF
-import QuadFormsKB.Tamagawa.QuatClassSum
 import QuadFormsKB.Tamagawa.QuatZetaEulerNF
+import QuadFormsKB.Tamagawa.QuatEpsteinNF
 
 open NumberField NumberField.InfinitePlace Quaternion Matrix Filter Topology
 open scoped ENNReal Real nonZeroDivisors

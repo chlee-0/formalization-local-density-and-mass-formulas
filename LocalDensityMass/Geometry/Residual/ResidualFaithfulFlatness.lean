@@ -1,4 +1,7 @@
 import LocalDensityMass.Foundations.FlatDescent.AffineBasicOpenFlatness
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.IntegralAffineTargetCharts
+import LocalDensityMass.Geometry.Residual.ResidualFlatOpen
+import LocalDensityMass.Lattice.LocalizedStandardBasis
 
 /-! Same residual phi has an nonempty flat target open.
 Gamma maps/canonical localization flatness/entire preimage are retained;

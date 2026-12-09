@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.FlatDescent.ClosedSubgroupTensor
-import LocalDensityMass.Foundations.Representations.TensorPowerSchemeRepresentation
 import LocalDensityMass.Foundations.Representations.ClosedGaRepresentation
 
 /-! Finite coordinate tensor powers of the given closed-Ga stabilizer

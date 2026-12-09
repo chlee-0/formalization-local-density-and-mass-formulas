@@ -16,6 +16,10 @@ See Voight 2021, Prop. 13.3.4, (13.3.8), Lemma 23.3.? (normalizers of maximal or
 Weil 1982, §3.7(a).
 -/
 import QuadFormsKB.Tamagawa.TernaryFrame
+import QuadFormsKB.Tamagawa.MatOrder
+import QuadFormsKB.Literature.LocalGlobal.HasseMinkowskiFour
+import QuadFormsKB.LocalDensity.DVRGeneral
+import QuadFormsKB.Tamagawa.QuatOrderLocal
 
 open NumberField IsDedekindDomain Matrix Quaternion WithZero
 

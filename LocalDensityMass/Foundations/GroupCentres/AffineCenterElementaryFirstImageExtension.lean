@@ -1,7 +1,5 @@
 import LocalDensityMass.Foundations.Unipotence.AffineExtensionWitt
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryFirstImageGraph
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.AffineCenterElementaryFirstImageKernel
-import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryNonreducedWitt
 
 /-! first-image quotient constructs its whole unit fibre,
 explicit kernel iso and scalar TOP data for every character. -/

@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.GroupCentres.AffineEtaleCenterEffectiveDescent
+import LocalDensityMass.Foundations.GroupCentres.AffineEtaleCenterGroup
 
 /-! Coideal and group coordinates on affine-group geometric ideal
 contractions. Faithful field extension reflects equations over all target algebras. -/

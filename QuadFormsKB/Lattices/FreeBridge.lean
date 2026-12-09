@@ -15,6 +15,7 @@ integral; the abstract version is `gramForm`, `Lattices/Basic.lean`).
 -/
 import QuadFormsKB.Lattices.Forms
 import QuadFormsKB.Lattices.Finite
+import QuadFormsKB.Lattices.Basic
 
 open NumberField IsDedekindDomain Matrix WithZero
 

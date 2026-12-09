@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.Unipotence.UnitriangularSchemeNilpotence
+import LocalDensityMass.Foundations.Unipotence.UnitriangularEmbeddingCriterionBasic
+import LocalDensityMass.Foundations.Unipotence.UnitriangularNilpotence
 
 /-! A common power exponent from the same whole unitriangular coefficient shifts.
 The receiving hypothesis is 2=0, which retains the zero ring. -/

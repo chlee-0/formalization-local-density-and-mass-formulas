@@ -1,4 +1,7 @@
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.IdentityNeighborhood
+import Mathlib.AlgebraicGeometry.AlgClosed.Basic
+import Mathlib.AlgebraicGeometry.Morphisms.Smooth
+import Mathlib.RingTheory.FiniteLength
+import Mathlib.RingTheory.Henselian
 
 /-! Group translations propagate one nonempty smooth neighborhood over
 an algebraically closed field. No reducedness premise is assumed. -/

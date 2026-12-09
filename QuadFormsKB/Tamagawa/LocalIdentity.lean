@@ -15,7 +15,11 @@ $2(1 - \chi q^{-k})\prod_{i<k-1}(1 - q^{-2(i+1)})\cdot(1 + \chi q^{-k}) = 2\prod
 $m$ by $L$ is that of $L'$: $(-1)^k\det(L)\,m = (-1)^k m^2\det(L')$ (`chiDiscT_splitForm`); for $n + 1 = 2k$ even, the
 character of $L$ appears in both $\beta_\pi(L, L)$ and $\beta_\pi(L, m)$.
 -/
+import QuadFormsKB.LocalDensity.DVRUnimodular
+import QuadFormsKB.Tamagawa.OrbitMass
+import QuadFormsKB.LocalDensity.DVRDyadic
 import QuadFormsKB.Tamagawa.MassInduction
+import QuadFormsKB.Tamagawa.RepMass
 
 open Matrix
 

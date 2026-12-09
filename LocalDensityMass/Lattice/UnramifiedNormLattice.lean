@@ -1,5 +1,6 @@
 import LocalDensityMass.Lattice.UnramifiedLatticeBaseChange
 import LocalDensityMass.Lattice.EtaleSquareBasis
+import LocalDensityMass.Foundations.FlatDescent.FlatClosure
 
 /-! Exact canonical norm-lattice base change. The squared integral basis is
 constructed from étaleness; quadratic cross terms are divided only in the

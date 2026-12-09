@@ -1,4 +1,3 @@
-import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
 import LocalDensityMass.Foundations.OrthogonalGroups.FlatOrthogonalClosure
 import Mathlib.RingTheory.Smooth.Basic
 import Mathlib.RingTheory.Ideal.Quotient.Nilpotent

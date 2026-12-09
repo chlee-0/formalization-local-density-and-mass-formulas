@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.FlatDescent.ScalarFiberTestPoints
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalIsoBasic
+import LocalDensityMass.Foundations.FiniteGroups.AffineGlobalFiniteType
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry Module

@@ -27,8 +27,8 @@ import QuadFormsKB.Tamagawa.OrbitalFrame
 import QuadFormsKB.Tamagawa.ImprimitiveOrbital
 import QuadFormsKB.Tamagawa.SphericalFibration
 import QuadFormsKB.Tamagawa.SphericalLocalFactor
-import QuadFormsKB.Weil.ProductFormulas
 import QuadFormsKB.Literature.LocalGlobal.NumberFieldMain
+import QuadFormsKB.Tamagawa.NumberFieldNormProduct
 
 open NumberField Matrix MulAction Filter Topology
 open scoped Real ENNReal nonZeroDivisors

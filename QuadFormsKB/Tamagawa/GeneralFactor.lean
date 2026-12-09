@@ -23,6 +23,8 @@ $W_\mathfrak p(\Lambda, c)$ = `locTypeSumG` (local types of the pairs $(M_\mathf
 See Weil 1982, §3.4–3.5 [unverified locator]; Kitaoka 1993, §6.8 [unverified]; O'Meara 1963, §92, pp. 246–250 (background). Indices are 0-based.
 -/
 import QuadFormsKB.Tamagawa.GeneralTypes
+import QuadFormsKB.Tamagawa.LocalOrbitalBad
+import QuadFormsKB.Tamagawa.LocalOrbitalGlobal
 
 open Matrix MulAction
 

@@ -1,6 +1,5 @@
 import LocalDensityMass.Geometry.Components.KernelComparison.KernelIdentityComponent
 import LocalDensityMass.Geometry.Residual.ResidualKappaUnitriangular
-import LocalDensityMass.Geometry.Kernel.Unipotence.IdentityKernelUnitriangular
 
 /-! The base-intersection U ∩ Gtilde⁰, with both projections.
 This does not assert that the intersection is connected or equals U⁰. -/

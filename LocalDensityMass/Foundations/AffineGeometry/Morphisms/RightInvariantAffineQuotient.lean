@@ -1,5 +1,6 @@
-import LocalDensityMass.Foundations.FiniteGroups.FiniteSchemeGlobalCoordinates
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentAffineSchemeCoordinates
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateCompositionBasic
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalIsoBasic
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 /-! The literal right-invariant global algebra and its universal affine target.
 This constructs an affine coequalizer, without asserting finite type, faithful

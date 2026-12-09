@@ -1,6 +1,5 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.SL1Tamagawa
 import QuadFormsKB.Tamagawa.Measure.Weil.QuatSplitIso
-import QuadFormsKB.Tamagawa.Measure.Weil.SL2Local
 
 /-!
 # $\mathrm{SL}_1(D)(\mathbb A)\cong\mathrm{SL}_2(\mathbb A_F)$ for split $D$

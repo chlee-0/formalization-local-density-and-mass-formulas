@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineNormalCokernel
 import LocalDensityMass.Geometry.Smoothening.AdditiveGroupScheme
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelLift
 
 /-! Invariant image of a normal Ga map. The normality proof selects
 the group structure. No faithful flatness or kernel equality is assumed. -/

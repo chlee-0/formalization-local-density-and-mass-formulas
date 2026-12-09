@@ -1,6 +1,7 @@
 import LocalDensityMass.Foundations.FlatDescent.AffineGaExtensionDescent
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalIsoBasic
 import Mathlib.AlgebraicGeometry.Morphisms.Flat
+import Mathlib.AlgebraicGeometry.Morphisms.Proper
 
 /-! Relative coordinates for an affine extension,over same Spec R.
 The R algebra and its tower are constructed from the projection.

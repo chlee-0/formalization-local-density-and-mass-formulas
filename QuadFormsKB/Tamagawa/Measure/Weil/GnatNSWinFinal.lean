@@ -20,6 +20,7 @@ ramified, dyadic).
 See Weil 1982, §2.2-2.3, Thm 2.3.1; §3.7, pp. 64-65 [unverified page].
 -/
 import QuadFormsKB.Tamagawa.Measure.Weil.GnatNSWinVol
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatNSWinCover
 
 open MeasureTheory Set Function Topology NumberField IsDedekindDomain WithZero
 open scoped ENNReal NNReal

@@ -1,4 +1,8 @@
-import LocalDensityMass.Foundations.Representations.RepresentationOrbit
+import Mathlib.Data.Matrix.Basic
+import Mathlib.GroupTheory.GroupAction.Ring
+import Mathlib.RingTheory.Ideal.BigOperators
+import Mathlib.RingTheory.Ideal.Span
+import Mathlib.RingTheory.Spectrum.Prime.Defs
 
 /-! Primitive projective vector classes modulo UNITS over an arbitrary ring.
 This is the globally trivialized line part,not the full projective scheme

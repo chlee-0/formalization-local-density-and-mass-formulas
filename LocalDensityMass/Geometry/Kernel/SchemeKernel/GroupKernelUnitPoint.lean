@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupKernelUnitIdentification
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.GroupGammaUnitFibre
 
 /-! The represented unit at the field point.
 The whole Over-map equality is in UnitIdentification. This comparison

@@ -1,6 +1,8 @@
 import LocalDensityMass.Geometry.Kernel.Unipotence.UnipotentGaQuotientGeometry
 import LocalDensityMass.Foundations.FiniteGroups.FiniteAffineSpaceCoordinates
 import LocalDensityMass.Geometry.Smoothening.SmoothConnectedZeroGroup
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ClosedGaAffine
+import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryGa
 
 /-! Milne14.63/14.66 as finite-natural induction on the same group.
 Every positive step constructs its central Ga and invariant quotient.

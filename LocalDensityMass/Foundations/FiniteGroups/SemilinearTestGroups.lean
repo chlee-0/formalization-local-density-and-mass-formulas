@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FiniteGroups.FiniteActorSchemes
+import LocalDensityMass.Geometry.Components.RationalDescent.TensorScalarComponentGroups
 
 /-! Semilinear scalar maps on all scheme tests use the shifted field
 structure and retained pullback groups. No point operation certificate. -/

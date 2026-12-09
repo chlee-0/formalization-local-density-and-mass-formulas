@@ -1,5 +1,5 @@
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.ResidualKernelEtale
 import LocalDensityMass.Geometry.Components.ComponentSchemes.GeometricComponentModelCore
+import LocalDensityMass.Geometry.Components.RationalDescent.FiniteEtaleComponentUniversal
 
 /-! Split geometric component schemes constructed from the component
 congruence of an affine finite-type group. The coordinate ring may be nonreduced. -/

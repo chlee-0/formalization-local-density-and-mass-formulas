@@ -1,10 +1,6 @@
 import LocalDensityMass.Foundations.HopfAlgebras.UnitriangularFirstPrimitive
 import LocalDensityMass.Geometry.Components.RationalDescent.AffineCenterElementaryFrobenius
-import LocalDensityMass.Geometry.Kernel.Unipotence.UnipotentUnitriangularEmbedding
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterPowerPositivity
-import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryCharacters
-import LocalDensityMass.Foundations.GroupCentres.AffineCenterPowerReduction
-import LocalDensityMass.Geometry.Smoothening.AffineHopf
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry MonoidalCategory

@@ -8,6 +8,7 @@ identities for $\pi_{B'}$ (`repCountBadI_eq_J`) and $\pi_{B''}$ (`repCountBadII_
 **Depends on** `JordanForm.lean`. The diagonal case is `Reduction.lean`; the DVR version is
 `DVRReductions.lean` and `DVRGeneral.lean`.
 -/
+import QuadFormsKB.Defs.QuadForm
 import QuadFormsKB.LocalDensity.JordanForm
 import Mathlib.Algebra.Divisibility.Finite
 import Mathlib.Algebra.Order.Star.Int

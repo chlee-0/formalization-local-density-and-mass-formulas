@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentPointGroup
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionComponents
 
 /-! Finite component group of the retained geometric fibre.
 The pulled-back group supplies all group data; rational closed points

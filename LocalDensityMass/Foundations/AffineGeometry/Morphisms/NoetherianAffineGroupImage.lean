@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.FiniteGroups.FiniteReducedGroupImage
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.AffineAugmentationKernel
 
 /-! An injective affine group coordinate image of a reduced source of finite type has
 an finite Hopf piece equal to the entire target, and is faithfully flat.

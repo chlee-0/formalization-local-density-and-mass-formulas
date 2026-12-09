@@ -1,5 +1,5 @@
-import LocalDensityMass.Geometry.Kernel.Quotients.QuotientBorelQuotientPivotKernel
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineQuotientPivotCover
+import LocalDensityMass.Foundations.FlagVarieties.Charts.FlagGraphChart
 
 /-! Quotient pivot cover and exact source/quotient class equivalence at every rank. -/
 noncomputable section

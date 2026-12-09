@@ -1,4 +1,6 @@
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ZeroDimensionalGroup
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.GroupGammaUnitFibre
+import LocalDensityMass.Foundations.FiniteGroups.AffineGlobalFiniteType
+import Mathlib.Topology.Separation.Connected
 
 /-! Whole coordinate constancy for connected reduced affine sources with an
 rational anchor and zero-dimensional Noetherian affine targets.

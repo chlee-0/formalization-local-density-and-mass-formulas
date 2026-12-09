@@ -1,5 +1,6 @@
 import LocalDensityMass.Lattice.GramDetValuation
 import LocalDensityMass.LocalDensity.Basic.CountingHensel
+import QuadFormsKB.LocalDensity.FormDensityHensel
 
 /-! Hanke's counting Hensel recurrence for the Gram map. Flatten the
 integral matrix domain to Fin n × Fin n, read X^t G X in its upper

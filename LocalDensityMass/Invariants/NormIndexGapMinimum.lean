@@ -1,9 +1,4 @@
 import LocalDensityMass.Invariants.NormIndexGapWeight
-import LocalDensityMass.Invariants.NormIndexGapOdd
-import LocalDensityMass.Invariants.NormIndexGap
-import LocalDensityMass.Foundations.LatticeTheory.FundamentalGap
-import LocalDensityMass.Foundations.LocalFields.SignedValuation
-import LocalDensityMass.Invariants.QuadraticDefect
 import Mathlib.Order.SuccPred.Archimedean
 
 /-! The even fundamental value, the two gap minima and the resulting valley

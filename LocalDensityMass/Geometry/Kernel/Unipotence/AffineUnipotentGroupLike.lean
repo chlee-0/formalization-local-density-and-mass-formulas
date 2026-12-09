@@ -1,6 +1,7 @@
 import LocalDensityMass.Foundations.FlagVarieties.AffineCoactionFlags
 import LocalDensityMass.Foundations.HopfAlgebras.ScalarLoweringCoaction
 import LocalDensityMass.Foundations.FlatDescent.TensorFiniteCoefficientFamily
+import LocalDensityMass.Geometry.Smoothening.AffineHopf
 
 /-! Rational scheme unipotence kills every scalar group-like
 character using finite representations and their whole flags. -/

@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Families.FlagCandidateFlag
 import LocalDensityMass.Foundations.FlagVarieties.Orbits.OrbitGlobalQuotient
+import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertInvariantSlice
 
 /-! The quotient projection compared with the same flag Scheme.
 No quotient object is replaced, and no arbitrary Scheme lift is assumed. -/

@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FiniteGroups.LinearAlgebraCyclicPairMinimum
+import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticProjectionBasic
 
 /-! Full normalized polar values and nonzero classes of the same integral
 minimum pair in the residual tensor quotient. -/

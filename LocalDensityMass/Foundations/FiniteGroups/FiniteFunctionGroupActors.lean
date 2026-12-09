@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.FiniteGroups.FiniteRestrictionTowers
+import LocalDensityMass.Foundations.FlatDescent.ScalarFiberTestPoints
+import LocalDensityMass.Geometry.Components.ComponentSchemes.FiniteFunctionComponentGroupCore
 
 /-! Finite-group automorphisms act on the retained finite-function Hopf
 algebra and scheme group. Complete tensors retain the operations. -/

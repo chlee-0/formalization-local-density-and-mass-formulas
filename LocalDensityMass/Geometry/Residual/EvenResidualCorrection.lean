@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Smoothening.QuadraticOrthogonalSmooth
 import LocalDensityMass.Foundations.OrthogonalGroups.EvenPolarNondegeneracyBasic
+import LocalDensityMass.Geometry.Residual.ResidualQuadraticTargetCoordinates
 
 /-! Same even residual full quadratic derivative and square-zero
 correction over all receiving algebras and target smoothness. -/

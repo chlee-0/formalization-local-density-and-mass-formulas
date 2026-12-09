@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.GroupSchemes.Stages
-import LocalDensityMass.Foundations.FlatDescent.ResidueScalars
 import Mathlib.RingTheory.Artinian.Module
 import Mathlib.RingTheory.Finiteness.Cardinality
 import Mathlib.RingTheory.Noetherian.Basic

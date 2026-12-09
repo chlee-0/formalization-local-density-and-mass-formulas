@@ -1,6 +1,6 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentResidueSchemeBasic
 import LocalDensityMass.Foundations.FlatDescent.TensorFixedScalarDescent
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentResidueRingBasic
+import LocalDensityMass.Foundations.FlatDescent.ScalarRecovery
 
 /-! Residue-ring recovery and descended component coordinates.
 The ring is the κ tensor_A retained stage carrier. No residue model. -/

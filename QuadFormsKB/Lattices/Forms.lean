@@ -17,8 +17,8 @@ equivalent), so they are omitted.
   over $\mathcal O_{\mathbb Q} = \mathbb Z$ is exactly the existing `Siegel.SameGenus Q Q'` (equivalence over every
   $\mathbb Z_p$ and over $\mathbb R$), via Mathlib's $\mathfrak o_{\mathfrak p} \cong \mathbb Z_p$ for $\mathbb Q$.
 -/
-import QuadFormsKB.Lattices.Basic
 import QuadFormsKB.Siegel.Genus
+import QuadFormsKB.Lattices.Local
 import Mathlib.NumberTheory.Padics.HeightOneSpectrum
 
 open NumberField IsDedekindDomain Matrix

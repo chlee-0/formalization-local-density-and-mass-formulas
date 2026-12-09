@@ -14,7 +14,6 @@ $U$-orbit in the shell $Q(\xi)\in\rho F^{\times2}$ exactly twice (`tsum_shell_eq
 See Weil 1982, §4.5, p. 109 (unfolding over $T(\rho)$) and §3.1, pp. 39–40; Voight 2021, §26.5, (26.5.9) (the Epstein zeta functions of
 the ideal classes). Locators checked in the authors' texts.
 -/
-import QuadFormsKB.Tamagawa.SphericalUnfold
 import QuadFormsKB.Tamagawa.SphericalFibration
 
 open NumberField NumberField.InfinitePlace MeasureTheory Matrix

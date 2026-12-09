@@ -1,4 +1,3 @@
-import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
 import Mathlib.RingTheory.Flat.TorsionFree
 import Mathlib.RingTheory.Localization.BaseChange
 

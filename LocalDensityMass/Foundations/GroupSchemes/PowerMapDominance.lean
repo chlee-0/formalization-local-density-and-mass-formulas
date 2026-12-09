@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.GroupSchemes.ConnectedGroupIrreducible
+import LocalDensityMass.Foundations.FlatDescent.AffineGroupFlatNeighborhood
+import LocalDensityMass.Foundations.Unipotence.UnitriangularTwoPower
 /-! Integral finite squares transfer endomorphism dominance.
 Uniform characteristic-two powers remove the two-part of finite-order points.
 No source power-map dominance or semisimplicity is assumed proved. -/

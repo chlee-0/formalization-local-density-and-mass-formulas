@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.FiniteEtaleComponentQuotient
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGroupMorphism
 
 /-! Unique group factors for finite-etale affine targets.
 The factor group laws are derived from full comparison injection. -/

@@ -1,5 +1,4 @@
-import LocalDensityMass.Foundations.OrthogonalGroups.IntegralIsometry
-import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
+import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonal
 
 /-! Complete inverse-matrix point to integral isometry formulation. -/
 noncomputable section

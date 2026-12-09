@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.Smoothness.AffineEtaleReduction
+import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 /-! Categorical products of group objects and their entire test-point
 families. This uses product universal properties, not a target-group hypothesis. -/

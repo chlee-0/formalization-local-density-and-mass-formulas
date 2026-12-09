@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.GroupSchemes.PhiBar
+import LocalDensityMass.Foundations.GroupSchemes.UniformTwo
 import Mathlib.Algebra.Algebra.NonUnitalSubalgebra
 
 /-! The A-defined stages of Cho3.11. No receiverwise quadratic-kernel

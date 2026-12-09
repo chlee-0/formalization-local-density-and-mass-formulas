@@ -1,6 +1,6 @@
-import QuadFormsKB.Tamagawa.Measure.Weil.QuatResidue
-import QuadFormsKB.Tamagawa.Measure.Weil.QuatLocalVolume
 import QuadFormsKB.Tamagawa.Measure.Weil.GnatEichler
+import QuadFormsKB.LocalDensity.NFBridge
+import QuadFormsKB.Tamagawa.Measure.Weil.QuatTamagawa
 
 /-!
 # The image of the adelic reduced norm

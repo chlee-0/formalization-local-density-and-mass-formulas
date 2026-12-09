@@ -1,6 +1,7 @@
-import LocalDensityMass.Lattice.QuotientBorelFlagDiagonalLattice
-import LocalDensityMass.Foundations.Representations.FaithfulCoordinateRationalRepresentation
 import LocalDensityMass.Geometry.Residual.ResidualClosedRepresentation
+import LocalDensityMass.Foundations.FlagVarieties.Charts.FlagGraphChart
+import LocalDensityMass.Foundations.Unipotence.WittTwoAdditiveSubgroup
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.SchemeFlagJointKernel
 
 /-! The same chosen Borel's faithful coordinate representation and its DISTINCT
 whole diagonal kernel. No old projection is replaced and no section is inferred. -/

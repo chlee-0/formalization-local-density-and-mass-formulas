@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Residual.ResidualSymmetryImage
+import LocalDensityMass.Foundations.OrthogonalGroups.CharacteristicTwoSymmetry
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.FullResidualReflections
 
 /-! Symmetry scalar change retains the whole quadratic form, both
 full inverse matrices and the same nilradical quotient coordinates. -/

@@ -1,7 +1,5 @@
 import LocalDensityMass.Geometry.Kernel.Unipotence.IdentityKernelUnitriangular
-import LocalDensityMass.Foundations.Unipotence.FiniteFieldSchemeUnipotence
-import LocalDensityMass.Geometry.Kernel.Unipotence.IdentityKernelUnipotenceBasic
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.KernelIdentityNormality
+import LocalDensityMass.Foundations.Unipotence.UnitriangularTwoPower
 
 /-! Universal rational unipotence of same residue field U⁰.
 Its inclusion in same U supplies geometric two-group orders. -/

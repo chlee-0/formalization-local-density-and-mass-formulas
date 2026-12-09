@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Charts.GraphOpenPullbackCoherence
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.GraphAtlasKernelGluing
+import LocalDensityMass.Geometry.Kernel.Quotients.QuotientBorelGraphAtlasKernel
 
 /-! Unconditional chart Isos and exact old overlaps for the same atlas. -/
 noncomputable section

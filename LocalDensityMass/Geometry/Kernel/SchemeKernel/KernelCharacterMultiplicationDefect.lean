@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Kernel.Quotients.GaGraphQuotientKernelPair
+import LocalDensityMass.Foundations.Unipotence.GaGraphQuotientScheme
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.KernelCharacterDifference
 
 /-! The regular coordinate's multiplication defect. The whole defect
 is invariant under both independent kernel translations. This is descent

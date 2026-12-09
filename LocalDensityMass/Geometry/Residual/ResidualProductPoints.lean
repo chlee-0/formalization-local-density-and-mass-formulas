@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Residual.ResidualProductBasic
 import LocalDensityMass.Foundations.OrthogonalGroups.ReducedQuadraticGroup
+import LocalDensityMass.Geometry.Smoothening.ProductGroupSchemesBasic
 
 noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry

@@ -1,6 +1,7 @@
 import LocalDensityMass.Foundations.FlagVarieties.Orbits.FlagOrbitScheme
-import LocalDensityMass.Foundations.FlatDescent.AffineGroupFlatNeighborhood
 import LocalDensityMass.Foundations.FlatDescent.AffineCoverMorphismDescent
+import LocalDensityMass.Foundations.FlagVarieties.Families.FiniteFlagSeparated
+import LocalDensityMass.Foundations.FlatDescent.HomogeneousOrbitFlatOpen
 
 /-! Whole translations and an own-target flat open for the orbit projection. -/
 noncomputable section

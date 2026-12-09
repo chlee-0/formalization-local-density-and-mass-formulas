@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.ComponentClassFieldEquivalence
+import LocalDensityMass.Geometry.Components.RationalDescent.GeometricComponentFieldEquiv
 
 /-! Extended field-point component group and MulEquiv
 from same group. No component group is transferred along a set

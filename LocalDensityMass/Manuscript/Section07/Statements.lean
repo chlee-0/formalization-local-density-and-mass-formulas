@@ -1,10 +1,6 @@
 import LocalDensityMass.Invariants.BetaSumNormGroups
-import LocalDensityMass.Invariants.GaussBinarySign
-import LocalDensityMass.Invariants.GaussNonvanishing
 import LocalDensityMass.Manuscript.Section05.ComponentGroupStructure
 import LocalDensityMass.Manuscript.Section07.OddResidualQuotients
-import LocalDensityMass.Manuscript.Section07.OneHeadPrincipalMinor
-import LocalDensityMass.Manuscript.Section07.TwoHeadPrincipalMinor
 
 /-! # Statements of §7 -/
 

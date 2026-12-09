@@ -11,7 +11,6 @@ $\Phi_n(\mathfrak p)$ is intrinsic: at $\mathfrak p \nmid 2$ the quadratic chara
 the Arf sign $\varepsilon$ (`DVR.arfSignQ`). The residue field is that of $\mathfrak o_\mathfrak p$ ($\cong \mathcal O_F/\mathfrak p$).
 -/
 import QuadFormsKB.LocalDensity.NFBridge
-import QuadFormsKB.LocalDensity.DVR
 
 open NumberField IsDedekindDomain Filter
 

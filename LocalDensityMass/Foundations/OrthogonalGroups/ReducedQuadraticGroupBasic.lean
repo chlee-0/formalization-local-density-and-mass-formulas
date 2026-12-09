@@ -1,6 +1,6 @@
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ReducedAffineGroupAlgebraBasic
 import LocalDensityMass.Foundations.FlatDescent.FiniteFieldReducedTensorBasic
-import LocalDensityMass.Geometry.Residual.ResidualQuadraticGroupBasic
+import LocalDensityMass.Geometry.Residual.ResidualQuadraticTargetCoordinates
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry

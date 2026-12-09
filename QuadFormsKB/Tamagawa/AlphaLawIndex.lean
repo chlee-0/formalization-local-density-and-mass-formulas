@@ -22,7 +22,7 @@ $[R^N : PR^N] = \#R/(\det P) = q^{\mathrm{ord}\det P}$ (Smith normal form).
 
 See Weil 1982, §3.4 [unverified]; Hanke 2004, §3, Def. 3.1 and the maps $\pi_Z$, $\pi_{B'}$, $\pi_{B''}$, pp. 358–361. Indices are 0-based.
 -/
-import QuadFormsKB.Tamagawa.ImprimitiveOrbital
+import QuadFormsKB.Tamagawa.OrbitCount
 
 open Matrix
 

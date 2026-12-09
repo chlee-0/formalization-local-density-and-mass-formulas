@@ -1,6 +1,7 @@
 import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.DyadicGramTubeIntegral
 import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.DyadicGramTubeMatrixAnalytic
 import LocalDensityMass.LocalDensity.Basic.GramMapDifferential
+import LocalDensityMass.LocalDensity.Dyadic.Density
 
 /-! The mixed map uses the square-step correction and the unscaled upper
 entries of the Gram error. Its first jet uses the strict derivative of the

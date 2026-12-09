@@ -1,4 +1,4 @@
-import LocalDensityMass.Invariants.ZeroDefectDifferentials
+import LocalDensityMass.Invariants.DefectTermination
 
 /-! Zero defect removes the entire old identity relation module. These are
 cotangent comparisons, not algebra comparison isomorphisms or smoothness claims. -/
@@ -125,14 +125,21 @@ variable {N s : ℕ} (G : Algebra.Generators A B (Fin N))
   (a : Fin s ↪ Fin (equations G).1) (c : Fin s ↪ Fin N)
 variable (k : Type u) [Field k] [Algebra A k] [Fintype k]
 variable (F : Type u) [Field F] [Algebra A F] [IsFractionRing A F]
-attribute [local instance] fullJacobianCenterClosureAlgebra
-  fullJacobianCenterClosureAlgebraK fullJacobianCenterClosureSMulA
-  fullJacobianCenterClosureSMulk fullJacobianCenterClosureTower
-  fullJacobianCenterQuotientCommRing fullJacobianCenterAmbientCommRing
-  fullJacobianCenterCenterCommRing fullJacobianCenterCenterSMul
-  fullJacobianCenterCenterDistrib fullJacobianCenterCenterModule
-  fullJacobianCenterCoordinateRing fullJacobianCenterCoordinateAmbientAlgebra
-  fullJacobianCenterCoordinateAlgebra
+attribute [local instance]
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebra
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureAlgebraK
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulA
+  LocalDensityMass.IdentityJacobianChart.Canonical.closureSMulk
+  fullJacobianCenterClosureTower
+  LocalDensityMass.IdentityJacobianChart.Canonical.quotientCommRing
+  LocalDensityMass.IdentityJacobianChart.Canonical.ambientCommRing
+  LocalDensityMass.IdentityJacobianChart.Canonical.centerCommRing
+  LocalDensityMass.IdentityJacobianChart.Canonical.centerSMul
+  LocalDensityMass.IdentityJacobianChart.Canonical.centerDistrib
+  LocalDensityMass.IdentityJacobianChart.Canonical.centerModule
+  LocalDensityMass.IdentityJacobianChart.Center.canonicalCoordinateRing
+  LocalDensityMass.IdentityJacobianChart.Center.canonicalCoordinateAmbientAlgebra
+  LocalDensityMass.IdentityJacobianChart.Center.canonicalCoordinateAlgebra
 variable (hk : Function.Surjective (algebraMap A k)) (π : A)
   (hker : RingHom.ker (algebraMap A k) = Ideal.span ({π} : Set A)) (hπ : π ≠ 0)
 variable (hε : IsUnit (counit (A := A) B (quotientMap G a (minorImage G a c))))

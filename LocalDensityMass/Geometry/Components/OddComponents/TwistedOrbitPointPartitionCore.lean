@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.AffineGeometry.Points.GeometricImagePointsCore
+import LocalDensityMass.Foundations.AffineGeometry.Points.GeometricImagePointsBasic
+import LocalDensityMass.Foundations.GroupSchemes.OrbitInfinitesimalCore
 
 /-! Right twisted orbit equivalence on group points. Its
 classes are a Setoid quotient, not a group quotient or finite source action. -/

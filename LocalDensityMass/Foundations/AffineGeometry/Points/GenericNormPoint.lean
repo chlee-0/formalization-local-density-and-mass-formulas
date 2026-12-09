@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.LatticeTheory.GenericNormRange
-import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
 import LocalDensityMass.Geometry.WallForm.WallFactorization
 
 noncomputable section

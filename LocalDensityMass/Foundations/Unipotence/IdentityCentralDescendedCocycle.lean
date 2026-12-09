@@ -1,6 +1,5 @@
 import LocalDensityMass.Geometry.Kernel.IdentityComponent.IdentityCentralGraphKernelPair
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.DescendedKernelCharacterCocycle
-import LocalDensityMass.Geometry.Smoothening.IdentityCentralGammaHopf
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry MonoidalCategory CartesianMonoidalCategory

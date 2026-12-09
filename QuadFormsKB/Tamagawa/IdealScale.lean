@@ -3,7 +3,7 @@ Copyright (c) 2026 Jonathan Hanke. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jonathan Hanke
 -/
-import QuadFormsKB.Tamagawa.LocalSmith
+import QuadFormsKB.Tamagawa.OrbitalEuler
 
 /-!
 # Lattices scaled by ideles, and genus sums of non-free lattices

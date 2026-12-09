@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionReceiving
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionOwnMapBindings
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionParameter
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionParameterOwnPoint
 
 /-! Full source-family own/other actions from the whole alpha/sigma parameter
 equation in abstract finite etale local O. No caller point or lift certificate. -/

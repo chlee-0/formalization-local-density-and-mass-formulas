@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
+import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonal
 
 /-! Source lem3b integral block extraction. The normalized
 E/Z/Y equations derive both inverse matrices and h isometry.

@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Components.RationalDescent.FiniteFieldSchemeFrobenius
+import LocalDensityMass.Geometry.Components.RationalDescent.FiniteFieldSchemeFrobeniusCore
+import LocalDensityMass.Geometry.Components.RationalDescent.IdentityKernelFrobeniusPoints
 
 /-! Kernel Frobenius/Lang scheme morphisms, full point values
 and zero Frobenius differentials. Open orbits/Lang surjectivity remain open. -/

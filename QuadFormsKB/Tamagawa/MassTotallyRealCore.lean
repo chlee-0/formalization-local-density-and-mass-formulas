@@ -3,10 +3,7 @@ Copyright (c) 2026 Jonathan Hanke. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
 Authors: Jonathan Hanke
 -/
-import QuadFormsKB.Tamagawa.TernaryTamagawaNF
 import QuadFormsKB.Tamagawa.Measure.Weil.GnatSiegelTotallyReal
-import QuadFormsKB.Tamagawa.LatticeChangeNF
-import QuadFormsKB.Tamagawa.LatticeLocalGenNF
 
 /-! The Tamagawa number and lattice mass formulas over a totally real field.
 The Tamagawa computation separates rank 3 from ranks at least 4. -/

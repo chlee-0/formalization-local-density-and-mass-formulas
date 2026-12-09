@@ -1,5 +1,5 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.ScalarFiberComponents
-import LocalDensityMass.Geometry.Components.ComponentSchemes.TerminalComponentEquiv
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentFunctoriality
 
 /-! Residue-field automorphisms on the same geometric source fibre.
 The component permutations and reflected-value laws are derived from scalar maps/projections. Multiplicativity/Frobenius/quotient scheme are separate. -/

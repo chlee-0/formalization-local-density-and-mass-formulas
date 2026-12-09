@@ -1,4 +1,6 @@
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelBasic
+import Mathlib.AlgebraicGeometry.Pullbacks
+import Mathlib.CategoryTheory.Limits.Constructions.Over.Connected
+import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 
 noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry Topology TopologicalSpace

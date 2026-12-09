@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.GroupExtensions.MultiplicativeType.StageMaps
-import LocalDensityMass.Foundations.GroupExtensions.MultiplicativeType.SplitConjugation
+import TauCeti.Algebra.AlgebraicGroup.CommHopfAlgCat.InnerConjugation
 
 /-! Conjugation in (B.3.1) is natural under scalar extension. -/
 

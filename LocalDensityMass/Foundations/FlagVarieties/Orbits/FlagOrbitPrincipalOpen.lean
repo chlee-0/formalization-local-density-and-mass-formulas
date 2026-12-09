@@ -1,4 +1,7 @@
 import LocalDensityMass.Foundations.FlagVarieties.Orbits.FlagOrbitIntegralDimension
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.PolynomialPointDimension
+import LocalDensityMass.Foundations.AffineGeometry.Points.GeometricImagePointsCore
+import LocalDensityMass.Foundations.Unipotence.WittTwoAdditiveSubgroup
 
 /-! Principal-open dimension comparison using whole integral prime-chain lifts.
 Any normalizing embedding used below is explicit; its existence is separate. -/

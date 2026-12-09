@@ -13,7 +13,6 @@ The PID file `QuatClassFinite` picks an $\mathcal O_F$-basis of the ideal $J$ an
 See Voight, *Quaternion Algebras* (2021), Lemma 16.3.7, Thm. 17.8.3 (via O'Meara's pigeonhole, 103:2).
 -/
 import QuadFormsKB.Tamagawa.IdealIndexNF
-import QuadFormsKB.Tamagawa.IdealLocalGlobalNF
 import QuadFormsKB.Tamagawa.OrderNormFormNF
 import QuadFormsKB.Tamagawa.QuatClassFinite
 

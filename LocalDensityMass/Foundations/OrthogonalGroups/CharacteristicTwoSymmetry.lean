@@ -1,4 +1,6 @@
-import LocalDensityMass.Manuscript.Section05.ReflectionImages
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.ReducedCoordinatesBasic
+import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticIsometryPointNaturalityBasic
+import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticOrthogonalScheme
 
 /-! The literal eq5a symmetry of an arbitrary characteristic-two quadratic form.
 No polar nondegeneracy, parity or inverse-two premise is used. -/

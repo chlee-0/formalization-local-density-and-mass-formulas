@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.FlatDescent.FaithfulTensorEqualizer
 import LocalDensityMass.Foundations.HopfAlgebras.AffinePrimitiveAdditiveMap
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalIsoBasic
 
 /-! Whole regular-function descent for an affine faithfully flat map.
 The only compatibility is equality on its entire scheme kernel pair. No

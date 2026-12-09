@@ -1,5 +1,5 @@
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.ProjectiveChartKernelPair
 import LocalDensityMass.Foundations.GroupSchemes.ProjectiveOrbitTranslations
+import LocalDensityMass.Foundations.Representations.ProjectiveLineCharacter
 
 /-! Honest scalar-saturated orbits in the same cone and punctured cone.
 The compensating scalar in the Borel graph is the INVERSE old character.

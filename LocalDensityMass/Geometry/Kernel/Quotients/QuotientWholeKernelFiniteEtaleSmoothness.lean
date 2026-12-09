@@ -1,6 +1,5 @@
 import LocalDensityMass.Geometry.Residual.IdentityResidualSmoothSmoothness
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.ResidualKernelFiniteness
-import LocalDensityMass.Geometry.Components.RationalDescent.ComponentFixedFieldDescent
 
 /-! Whole Q-kernel has a finite etale GLOBAL coordinate algebra.
 The affine scheme is retained. No caller finiteness/reduction hypothesis. -/

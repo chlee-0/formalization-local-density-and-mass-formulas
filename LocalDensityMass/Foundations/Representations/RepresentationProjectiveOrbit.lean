@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveProjectiveClass
+import LocalDensityMass.Foundations.Representations.RepresentationOrbit
 
 /-! Scheme-test orbits in primitive line classes, with exact
 scalar naturality. No representability/properness/projective closure is asserted. -/

@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonal
+import LocalDensityMass.Manuscript.Section04.ReflectionFamilySmoothness
 
 /-! The represented reflection morphism to the naive h isometry scheme.
 The source smooth-model lifting property is a separate obligation. -/

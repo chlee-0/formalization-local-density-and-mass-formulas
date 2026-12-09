@@ -1,7 +1,6 @@
 import LocalDensityMass.Lattice.FiniteEtaleBasis
 import LocalDensityMass.Foundations.GroupSchemes.InitialAdjoint
 import LocalDensityMass.Lattice.GramSmith
-import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonal
 
 /-! Coefficients of both finite-etale isometry arrays in T0. -/
 noncomputable section

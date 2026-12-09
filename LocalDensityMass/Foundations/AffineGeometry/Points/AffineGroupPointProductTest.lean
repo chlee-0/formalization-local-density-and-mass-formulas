@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.FiniteGroups.IntegralCyclicScheme
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentAffineSchemeCoordinates
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry CartesianMonoidalCategory MonoidalCategory

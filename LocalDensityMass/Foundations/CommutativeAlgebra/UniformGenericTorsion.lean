@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.AffineGeometry.Coordinates.IntegralAffineTargetCharts
+import LocalDensityMass.Foundations.FlatDescent.FlatClosure
 
 /-! One denominator annihilates the entire generic-fibre kernel.
 The resulting principal localization is scalar-torsion-free, not claimed flat. -/

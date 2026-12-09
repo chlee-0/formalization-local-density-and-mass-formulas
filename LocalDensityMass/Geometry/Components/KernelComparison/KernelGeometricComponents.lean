@@ -1,4 +1,6 @@
 import LocalDensityMass.Geometry.Components.KernelComparison.GeometricComponentComparison
+import LocalDensityMass.Geometry.Components.ComponentSchemes.GeometricComponentModel
+import LocalDensityMass.Geometry.Components.KernelComparison.ResidualKernelComponents
 
 /-! Split geometric component group schemes of same full phi
 kernel and U. These models are over the specified algebraically closed

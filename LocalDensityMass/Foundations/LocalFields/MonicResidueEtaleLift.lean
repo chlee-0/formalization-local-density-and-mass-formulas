@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Smoothening.SmoothTestCenterEvaluations
+import LocalDensityMass.Foundations.Smoothness.FiniteEtaleDecomposition
+import Mathlib.RingTheory.Unramified.LocalRing
 
 /-! Monic polynomial algebras with irreducible residue polynomial over a complete
 DVR with finite residue field. Finite freeness, quotient coordinates,

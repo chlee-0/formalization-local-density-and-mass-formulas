@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Charts.AffineGraphClassification
 import LocalDensityMass.Foundations.AffineGeometry.Points.AffineGraphTestChange
+import LocalDensityMass.Foundations.FlagVarieties.Charts.FlagGraphChart
 
 /-! Affine test compatibility for every rank and basis. -/
 noncomputable section

@@ -15,6 +15,9 @@ import QuadFormsKB.Literature.LocalGlobal.HasseMinkowskiNF
 import Mathlib.NumberTheory.NumberField.DedekindZeta
 import Mathlib.NumberTheory.RamificationInertia.Basic
 import Mathlib.RingTheory.Ideal.Norm.RelNorm
+import Mathlib.Analysis.CStarAlgebra.Classes
+import Mathlib.Order.CompletePartialOrder
+import Mathlib.RingTheory.Adjoin.PowerBasis
 
 open NumberField IsDedekindDomain
 

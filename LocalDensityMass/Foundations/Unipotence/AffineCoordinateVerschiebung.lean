@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.FlatDescent.SymmetricTensorSquareRoot
-import LocalDensityMass.Geometry.Smoothening.AffineHopf
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateIdentity
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 /-! Coordinate Verschiebung for reduced commutative affine groups over a perfect
 field of characteristic two. This constructs a whole ring map; its scalar law

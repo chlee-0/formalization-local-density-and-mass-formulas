@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.Representations.RepresentationRestriction
+import LocalDensityMass.Foundations.Representations.SchemeLinearRepresentation
 
 /-! Base-field action and its every-algebra scalar extension. -/
 noncomputable section

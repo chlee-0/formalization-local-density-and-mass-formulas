@@ -15,6 +15,8 @@ $G_\infty = \prod_{w\ \mathrm{real}}SO(Q^{\sigma_w})(\mathbb R)
 See Weil 1982, §3.7(a), p. 63.
 -/
 import QuadFormsKB.Tamagawa.Measure.Weil.PDAdelic
+import QuadFormsKB.Tamagawa.Measure.Weil.MuTamSO
+import QuadFormsKB.Tamagawa.Measure.Weil.QuatInfinite
 
 open Matrix Quaternion NumberField NumberField.InfinitePlace NumberField.mixedEmbedding IsDedekindDomain Topology
 

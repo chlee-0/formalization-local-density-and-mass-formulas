@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.IntegralQuadratic
 import LocalDensityMass.Foundations.FlatDescent.ResidueScalars
+import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticQuotient
 import Mathlib.RingTheory.Noetherian.Basic
 import Mathlib.FieldTheory.Finiteness
 import Mathlib.RingTheory.Finiteness.Cardinality

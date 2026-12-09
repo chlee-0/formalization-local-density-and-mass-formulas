@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalMapBasic
 import LocalDensityMass.Foundations.AffineGeometry.Points.GeometricImagePointsBasic
+import LocalDensityMass.Foundations.FiniteGroups.AffineGlobalFiniteType
 import Mathlib.AlgebraicGeometry.Pullbacks
 import Mathlib.CategoryTheory.Limits.Constructions.Over.Basic
 

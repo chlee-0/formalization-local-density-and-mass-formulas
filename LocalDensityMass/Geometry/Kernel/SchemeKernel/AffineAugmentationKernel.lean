@@ -1,6 +1,7 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AugmentationFibreIdeal
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelLift
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.RightInvariantAffineCoordinates
+import LocalDensityMass.Geometry.Smoothening.AffineFiniteHopfPieceGroup
 
 /-! The whole unit pullback has the entire augmentation quotient as
 its coordinate presentation. All scheme tests, including nonreduced tests,

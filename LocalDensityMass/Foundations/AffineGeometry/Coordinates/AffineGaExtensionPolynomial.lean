@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.Representations.AffineGaExtensionAction
-import LocalDensityMass.Foundations.Unipotence.AffineAdditiveTorsorAlgebra
 import LocalDensityMass.Foundations.Unipotence.AffineAdditiveTorsorScheme
 
 /-! Whole tensor polynomial equivalence and base-polynomial

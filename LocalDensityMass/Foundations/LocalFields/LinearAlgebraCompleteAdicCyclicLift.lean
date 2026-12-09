@@ -1,4 +1,6 @@
 import LocalDensityMass.Foundations.LocalFields.CompleteAdicCyclicLift
+import LocalDensityMass.Foundations.LocalFields.AdicCyclicStep
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.ResidualKernelIntegralRoot
 
 /-! Complete exact-order points of the terminal integral group.
 The receiving local finite etale algebra and entire residue map are retained. -/

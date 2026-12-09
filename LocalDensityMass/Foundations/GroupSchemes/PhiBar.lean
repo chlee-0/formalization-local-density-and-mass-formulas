@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.GroupSchemes.UniformTwo
+import LocalDensityMass.Foundations.GroupSchemes.InitialForms
 import Mathlib.LinearAlgebra.Quotient.Defs
 
 /-! The additive quotient map and conjugation witness in Cho3.4.3/3.9.

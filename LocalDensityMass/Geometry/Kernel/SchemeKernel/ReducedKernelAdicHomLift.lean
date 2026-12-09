@@ -1,6 +1,6 @@
-import LocalDensityMass.Geometry.Kernel.Unipotence.ReducedKernelCyclicHom
+import LocalDensityMass.Foundations.Smoothness.AffineEtaleReduction
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 import Mathlib.RingTheory.AdicCompletion.RingHom
-import LocalDensityMass.Foundations.LocalFields.AdicCyclicFamily
 
 /-! Complete a compatible family of *homomorphisms* from the split cyclic
 labels. The square-zero cyclic correction is used in the finite quotient

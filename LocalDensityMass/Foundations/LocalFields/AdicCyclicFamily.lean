@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.LocalFields.AdicCyclicStep
+import LocalDensityMass.Foundations.FiniteGroups.SquareZeroCyclicLift
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.AdicSquareZeroKernel
 
 /-! One compatible family of whole group points. Each successor is
 chosen from the proved order-preserving lift, rather than exchanging quantifiers. -/

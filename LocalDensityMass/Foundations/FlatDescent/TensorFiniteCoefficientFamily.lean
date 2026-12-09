@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FiniteGroups.FiniteCoordinateSubcomodule
+import Mathlib.LinearAlgebra.TensorProduct.Map
 
 /-! Every finite tensor family has finite coefficient support.
 The support controls all subspaces containing it. No basis or algebra closure. -/

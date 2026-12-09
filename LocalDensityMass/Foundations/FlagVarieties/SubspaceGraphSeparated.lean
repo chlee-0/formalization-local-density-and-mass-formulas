@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.SubspaceGraphIncidenceGlue
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.OpenAtlasCartesian
+import LocalDensityMass.Foundations.FlagVarieties.SubspaceGraphIncidence
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-! Closed graph diagonals from the same whole incidences in both directions. -/

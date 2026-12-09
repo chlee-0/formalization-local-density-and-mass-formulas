@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Smoothening.SmoothPolynomialChart
-import LocalDensityMass.Foundations.AffineGeometry.Points.IdentityPointLocalization
 import Mathlib.RingTheory.RingHom.Flat
 
 /-! Local polynomial charts for dimension comparison. Flat going-down transfers

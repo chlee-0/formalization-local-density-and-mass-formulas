@@ -13,7 +13,6 @@ the Arizona Winter School notes' Hessian notions (`intEquiv_iff_equivZ`, `coe_au
 **Conventions:** our own small definitions (Tau Ceti's `IntegralLattice` API is related
 work, not imported); **$\mathrm{GL}_n(\mathbb{Z})$-classes** and $\mathrm{Aut} \subseteq \mathrm{GL}_n(\mathbb{Z})$ throughout.
 -/
-import QuadFormsKB.Defs.QuadForm
 import QuadFormsKB.Literature.Universal.Basic
 import QuadFormsKB.Literature.AWS.Measures
 import QuadFormsKB.LocalDensity.JordanForm

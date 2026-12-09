@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FiniteGroups.SemilinearFieldTestTowers
+import LocalDensityMass.Foundations.FiniteGroups.SemilinearTestGroupsScheme
 
 /-! Source/target all-test field restriction and three-field
 coherence, retaining full scalar squares, Pi and reflections. -/

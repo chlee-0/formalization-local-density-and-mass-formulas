@@ -1,7 +1,7 @@
-import LocalDensityMass.Lattice.LoweringBasisExtensionBasic
 import LocalDensityMass.Foundations.FlagVarieties.SchemeFlagStabilizer
 import LocalDensityMass.Foundations.Unipotence.TriangularPointSolvability
 import LocalDensityMass.Foundations.HopfAlgebras.CoactionTriangularMatrices
+import LocalDensityMass.Foundations.FlagVarieties.CommutativeRepresentationFlag
 
 /-! Bases adapted to ANY complete flag of the carrier.
 Whole scalar subspace preservation gives triangular, not unitriangular,

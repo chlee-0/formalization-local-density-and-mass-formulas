@@ -8,7 +8,8 @@ finite places and levels $m_v$.
   `boxSO Q₀ S K_m` (`coe_boxSub`); it is open (hence closed) and contained in $SO(\hat L)$, hence compact.
 * For $Q_0 = \langle1,-a,-b,ab\rangle$ totally definite: `boxK S m` $= G_\infty\times\mathrm{box}$ is compact, open and nonempty.
 -/
-import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqArch
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatNSLocal
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqImage
 
 open MeasureTheory Set Topology NumberField NumberField.InfinitePlace IsDedekindDomain
 open scoped ENNReal

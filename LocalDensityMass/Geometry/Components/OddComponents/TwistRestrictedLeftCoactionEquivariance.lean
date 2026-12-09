@@ -1,5 +1,6 @@
-import LocalDensityMass.Geometry.Components.OddComponents.TwistLeftCoactionScalar
 import LocalDensityMass.Geometry.Components.OddComponents.TwistRestrictedCoordinateAction
+import LocalDensityMass.Geometry.Components.OddComponents.TwistLeftCoaction
+import LocalDensityMass.Geometry.Components.OddComponents.TwistLeftCoactionScalarAlgebra
 
 /-! Left multiplication on the identity group commutes with the
 restricted semilinear action after quadratic residue extension. -/

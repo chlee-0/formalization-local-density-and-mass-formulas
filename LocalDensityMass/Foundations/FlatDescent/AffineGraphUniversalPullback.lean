@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGraphFamily
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.GraphAtlasQuotient
 
 /-! Exact affine receiving normalization for the same graph families. -/
 noncomputable section

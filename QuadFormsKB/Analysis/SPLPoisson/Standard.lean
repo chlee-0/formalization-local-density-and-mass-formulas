@@ -3,7 +3,6 @@ Adapted from Sphere-Packing-Lean (Apache-2.0), math-inc/Sphere-Packing-Lean
 file `SpherePacking/CohnElkies/PoissonSummationSchwartz/PoissonSummation.lean`.
 Original copyright: the Sphere-Packing-Lean contributors. Licensed under the Apache License 2.0.
 -/
-import QuadFormsKB.Analysis.SPLPoisson.Lattices
 import QuadFormsKB.Analysis.SPLPoisson.SchwartzBasic
 import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
 import Mathlib.Topology.Separation.CompletelyRegular

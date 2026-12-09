@@ -1,4 +1,3 @@
-import LocalDensityMass.Lattice.EtaleSquareBasis
 import LocalDensityMass.Lattice.UnramifiedLatticeBasic
 import Mathlib.LinearAlgebra.FreeModule.PID
 import Mathlib.RingTheory.Flat.TorsionFree

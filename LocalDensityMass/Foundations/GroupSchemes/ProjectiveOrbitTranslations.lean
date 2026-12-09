@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlatDescent.HomogeneousOrbitFlatOpen
 import LocalDensityMass.Foundations.Representations.ProjectiveConeAction
+import LocalDensityMass.Foundations.FlatDescent.TranslatedFlatOpen
 
 /-! Source and cone target translations for orbit geometry.
 No transitivity or flatness of the ambient cone is asserted. -/

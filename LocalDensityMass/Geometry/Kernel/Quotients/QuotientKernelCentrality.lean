@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.FiniteKernelCentrality
+import LocalDensityMass.Geometry.Residual.QuotientReductivity
 
 /-! Same q-kernel's reduction and its canonical closure
 fibre are finite smooth group schemes. Its geometric inclusion is central on

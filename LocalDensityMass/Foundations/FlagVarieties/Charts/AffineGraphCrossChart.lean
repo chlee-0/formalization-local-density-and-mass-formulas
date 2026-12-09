@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Charts.AffineGraphTestChange
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineGraphCrossChart
+import LocalDensityMass.Foundations.FlagVarieties.Charts.FlagGraphChart
 
 /-! Affine cross-chart compatibility for every rank and basis. -/
 noncomputable section

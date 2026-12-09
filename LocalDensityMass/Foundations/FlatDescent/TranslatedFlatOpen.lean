@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Residual.ResidualFlatnessReduction
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 /-! True source-TARGET isomorphism squares preserve the whole flat target open.
 Both pullback projections are retained, without a flatness certificate. -/

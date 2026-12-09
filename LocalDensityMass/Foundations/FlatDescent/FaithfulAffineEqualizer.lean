@@ -1,6 +1,6 @@
-import LocalDensityMass.Foundations.AffineGeometry.Coordinates.InjectiveFieldCoordinates
 import LocalDensityMass.Foundations.FlatDescent.FaithfulTensorEqualizer
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.AffineAugmentationKernel
+import LocalDensityMass.Geometry.Smoothening.FiniteFieldReducedGroupSmooth
 
 /-! The entire affine equalizer for a faithfully flat algebra, proved on the
 quotient module. No finite type, reducedness or descent certificate is used. -/

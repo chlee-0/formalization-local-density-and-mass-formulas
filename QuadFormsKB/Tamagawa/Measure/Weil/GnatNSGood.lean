@@ -13,7 +13,6 @@ $|2abd|_v = 1$ and $v\nmid\operatorname{disc}(1,\delta)$.
 See Kitaoka 1993, §5.6 [unverified]; Weil 1982, §2.3 [unverified page].
 -/
 import QuadFormsKB.Tamagawa.Measure.Weil.GnatNSArch
-import QuadFormsKB.Literature.LocalGlobal.SquaresLocalGlobal
 import QuadFormsKB.Literature.LocalGlobal.PrescribedNF
 
 open Matrix NumberField IsDedekindDomain WithZero MeasureTheory Set Filter

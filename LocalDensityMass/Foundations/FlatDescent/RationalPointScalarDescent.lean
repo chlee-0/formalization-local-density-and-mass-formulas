@@ -1,6 +1,8 @@
 import LocalDensityMass.Foundations.FlatDescent.RationalScalarHomDescentCore
 import LocalDensityMass.Geometry.Kernel.IdentityComponent.LangFieldTestsCore
-import LocalDensityMass.Foundations.AffineGeometry.Points.TargetPointLabels
+import LocalDensityMass.Foundations.FiniteGroups.SemilinearPointFamiliesCore
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentClassFieldEquivalence
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.FiniteFunctionGroupReflectionCore
 
 /-! Whole affine field points descend from their base-coefficients.
 Field fixedness, faithful scalars and true group point extension retained. -/

@@ -1,7 +1,8 @@
-import LocalDensityMass.Foundations.LocalFields.LocalEtaleNorm
 import LocalDensityMass.Foundations.LocalFields.AdicRealization
+import LocalDensityMass.Foundations.FlatDescent.FlatClosure
 import Mathlib.RingTheory.Idempotents
 import Mathlib.RingTheory.Localization.Away.Lemmas
+import Mathlib.RingTheory.Smooth.Flat
 
 /-! Adic completeness and idempotent lifts for finite étale algebras.
 No local decomposition, factorization-lifting or smoothening certificate. -/

@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Families.GlobalQuotientComparison
 import LocalDensityMass.Foundations.GroupSchemes.GlobalTestChange
+import LocalDensityMass.Foundations.FlagVarieties.Charts.FlagGraphChart
 
 /-! Global Scheme-test classifier and comparison coherence for every rank and basis. -/
 noncomputable section

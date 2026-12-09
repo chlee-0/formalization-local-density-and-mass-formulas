@@ -1,4 +1,6 @@
 import LocalDensityMass.Foundations.FlatDescent.ScalarFiberTestPoints
+import LocalDensityMass.Foundations.FlatDescent.ResidueCoordinateDescent
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentSchemeGroup
 
 /-! Same residue ring carries the pulled-back group.
 Scalar and carrier projections remain literal. -/

@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Components.KernelComparison.KernelComponentMapCore
-import LocalDensityMass.Foundations.Smoothness.FiniteEtaleGroupQuotient
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ResidualComponentTarget
 
 /-! Same H component group and the right component arrow.

@@ -1,5 +1,7 @@
-import LocalDensityMass.Geometry.WallForm.WallFactorization
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionOpenBaseChange
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.IntegralReflectionPointBasic
+import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
+import LocalDensityMass.Geometry.WallForm.LinearAlgebraWallBlock
 
 /-! Source lem3d: the localized interpolation, with both inverse
 matrices and the entire Gram equation. The parameter may be zero. -/

@@ -1,5 +1,8 @@
-import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisComparison
 import LocalDensityMass.Foundations.FiniteGroups.FiniteSchemeGlobalCoordinates
+import LocalDensityMass.Foundations.FiniteGroups.FiniteSchemeGlobalFinite
+import LocalDensityMass.Foundations.Smoothness.FiniteEtaleGroupQuotient
+import LocalDensityMass.Geometry.Components.ComponentSchemes.GeometricComponentModel
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisMorphismCore
 
 /-! Finite-etale universal factors through the same invariant
 component target. Geometric factors and invariant preimages are proved internally. -/

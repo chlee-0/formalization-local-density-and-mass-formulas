@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.GroupCentres.AffineGroupCenterGroup
 import LocalDensityMass.Foundations.FlatDescent.LeftTensorGroupPoints
+import LocalDensityMass.Foundations.GroupCentres.AffineGroupCenter
 
 /-! Whole group centres commute with field scalar extension.
 The two maps are constructed from universal point commutation,retaining

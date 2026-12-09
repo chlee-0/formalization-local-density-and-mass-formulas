@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.RightInvariantAffineQuotient
-import LocalDensityMass.Geometry.Kernel.Unipotence.KernelIdentityUnipotence
+import LocalDensityMass.Geometry.Components.KernelComparison.KernelIdentityComponent
+import LocalDensityMass.Geometry.Residual.ResidualProductGeometry
 
 /-! The right-U⁰-invariant algebra of same Gtilde⁰, its
 affine coequalizer, and the induced residual map. A group/fppf

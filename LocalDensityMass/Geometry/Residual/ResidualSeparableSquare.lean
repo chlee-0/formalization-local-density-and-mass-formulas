@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.GroupSchemes.SeparablePowerRoots
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.QuotientPowerDominance
 
 /-! Same H0's residual operators form an jointly faithful family.
 Separable minimal polynomials give same-group square roots. A nonempty separability open implies square dominance; existence is OPEN. -/

@@ -1,4 +1,7 @@
-import QuadFormsKB.Tamagawa.Measure.Weil.BaseChangeFinite
+import QuadFormsKB.Analysis.NFEulerProduct
+import Mathlib.Analysis.LocallyConvex.AbsConvexOpen
+import Mathlib.RingTheory.Henselian
+import Mathlib.RingTheory.SimpleRing.Principal
 
 /-!
 # Base change of the archimedean part

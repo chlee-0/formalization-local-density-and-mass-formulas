@@ -1,4 +1,7 @@
 import LocalDensityMass.Foundations.FlatDescent.FunctionScalarCoordinates
+import LocalDensityMass.Foundations.GroupSchemes.FunctionGroupRecovery
+import LocalDensityMass.Geometry.Components.RationalDescent.LinearAlgebraComponentClassFieldNaturality
+import LocalDensityMass.Geometry.Components.RationalDescent.LinearAlgebraComponentFieldTowerGroup
 
 /-! Same function coordinate identity/tower maps retain full Pi
 recoveries, class transitions and direct/iterated group structures. -/

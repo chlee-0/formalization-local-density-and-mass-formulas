@@ -1,6 +1,5 @@
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionUnitNaturality
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionRawParameterIso
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionUnitCoordinateNaturality
 
 /-! Unit reflection on the same raw parameter fibre. -/
 noncomputable section

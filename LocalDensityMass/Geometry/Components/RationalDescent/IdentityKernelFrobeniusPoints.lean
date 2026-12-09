@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Kernel.IdentityComponent.IdentityKernelFieldPoints
+import LocalDensityMass.Geometry.Kernel.IdentityComponent.RationalPiLangCorrection
 
 /-! Rational SOURCE fixed-point descent and Pi kernel correction.
 Lang surjectivity remains an explicit separate obligation. -/

@@ -1,6 +1,5 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.QuatLocal
 import QuadFormsKB.Tamagawa.Measure.Weil.QuatUnits
-import QuadFormsKB.Tamagawa.Measure.Weil.IdeleChart
 import QuadFormsKB.Tamagawa.Measure.Weil.ChartAbstract
 
 /-!

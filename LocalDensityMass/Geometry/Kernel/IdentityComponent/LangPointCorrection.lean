@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Components.RationalDescent.RationalFiniteFrobeniusFixed
+import Mathlib.Algebra.Group.End
+import Mathlib.Algebra.Group.Subgroup.Ker
 
 /-! Exact correction equation for a fixed target fibre. This proves the
 obstruction criterion, not Lang surjectivity for the geometric kernel. -/

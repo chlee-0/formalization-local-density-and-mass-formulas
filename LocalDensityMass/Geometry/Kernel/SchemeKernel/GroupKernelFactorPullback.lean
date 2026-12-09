@@ -1,4 +1,6 @@
-import LocalDensityMass.Geometry.Residual.ResidualIdentityFlatness
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelLift
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
+import Mathlib.CategoryTheory.Limits.Shapes.Connected
 
 /-! Whole kernels of a factor triangle. The comparison is a pullback of the first map, and its entire kernel is the old kernel. -/
 noncomputable section

@@ -9,6 +9,7 @@ $\pi_{B'}$ and $\pi_{B''}$ (p. 360; `DVR.repCountBadI_eq`, `DVR.repCountBadII_eq
 `JordanReduction.lean`.
 -/
 import QuadFormsKB.LocalDensity.DyadicJordan
+import QuadFormsKB.LocalDensity.JordanReduction
 
 namespace QuadFormsKB.LocalDensity.DVR
 

@@ -1,8 +1,8 @@
-import LocalDensityMass.Foundations.Unipotence.SchemeLinearUnipotence
 import LocalDensityMass.Foundations.HopfAlgebras.CoactionCoefficientEvaluation
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateIdentity
 import LocalDensityMass.Foundations.AffineGeometry.Points.AffineGroupPointProductTest
 import LocalDensityMass.Foundations.FlatDescent.AffineFieldFlatness
+import LocalDensityMass.Foundations.Representations.SchemeLinearRepresentation
 
 /-! An entire coaction with all-algebra group actions gives a rational scheme representation. Quotient actions will construct these inputs;
 no representation or coaction law is postulated. -/

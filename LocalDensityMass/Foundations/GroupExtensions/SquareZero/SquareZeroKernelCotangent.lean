@@ -1,5 +1,6 @@
-import LocalDensityMass.Foundations.GroupExtensions.SquareZero.SquareZeroComparison
+import LocalDensityMass.Foundations.GroupExtensions.SquareZero.SquareZeroSchemeLift
 import Mathlib.LinearAlgebra.TensorProduct.Lift
+import TauCeti.Algebra.AlgebraicGroup.Tangent.Cotangent
 
 /-! The augmentation cotangent space commutes with passage to the special fibre. -/
 

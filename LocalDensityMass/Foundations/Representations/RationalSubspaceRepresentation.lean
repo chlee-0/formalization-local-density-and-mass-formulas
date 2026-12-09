@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.HopfAlgebras.CoactionSubspaceBasic
+import LocalDensityMass.Foundations.Representations.RationalQuotientRepresentation
 
 /-! A whole-stable subspace carries a scheme group
 representation. All scalar actions and inclusion triangles are derived. -/

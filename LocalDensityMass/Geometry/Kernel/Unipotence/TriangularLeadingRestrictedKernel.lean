@@ -1,4 +1,3 @@
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.TauCetiLeadingStageExactKernel
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupKernelFactorPullback
 import LocalDensityMass.Geometry.Kernel.Unipotence.UnipotentInvariantKernel
 

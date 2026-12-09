@@ -48,7 +48,7 @@ at the real places and in `LerayCongruence.lean` at the finite places.
 import QuadFormsKB.Tamagawa.Measure.LocalSO
 import QuadFormsKB.Tamagawa.Measure.ArchSO
 import QuadFormsKB.Tamagawa.Measure.NeatCovolume
-import QuadFormsKB.Tamagawa.MassFormula
+import QuadFormsKB.Tamagawa.AdditiveGenus
 
 open MeasureTheory MulAction Set Topology
 open scoped ENNReal NNReal Pointwise RestrictedProduct

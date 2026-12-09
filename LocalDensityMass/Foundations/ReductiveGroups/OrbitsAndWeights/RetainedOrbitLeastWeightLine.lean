@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.ReductiveGroups.OrbitsAndWeights.FiniteOrbitCentrality
 import LocalDensityMass.Foundations.ReductiveGroups.OrbitsAndWeights.RetainedOrbitWeightSpecialization
 import Mathlib.Algebra.BigOperators.GroupWithZero.Finset
 import Mathlib.LinearAlgebra.Dimension.Finrank

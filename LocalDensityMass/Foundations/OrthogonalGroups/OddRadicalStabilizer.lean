@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticRadicalScalarAction
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineReductionTopology
+import LocalDensityMass.Geometry.Smoothening.QuadraticOrthogonalCotangent
+import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 
 /-! A fixed-radical coordinate quotient of the full Q ring.
 Its defining ideal lies in the nilradical. No replacement group/model. -/

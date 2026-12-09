@@ -1,6 +1,6 @@
-import QuadFormsKB.Tamagawa.Measure.Weil.GLScaling
 import QuadFormsKB.Tamagawa.Measure.Weil.FundamentalDomain
 import QuadFormsKB.Tamagawa.Measure.UnitsBorel
+import QuadFormsKB.Tamagawa.Measure.Weil.AdditiveScaling
 import Mathlib.LinearAlgebra.Basis.MulOpposite
 
 /-!

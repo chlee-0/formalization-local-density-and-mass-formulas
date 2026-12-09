@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.ReductiveGroups.CentresAndRadicals.ConjugationCentralizer
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.TorusCharacterLattice
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.CentralizerConnected
 import TauCeti.Algebra.AlgebraicGroup.Borel.Basic

@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Components.RationalDescent.LinearAlgebraComponentClassFieldNaturality
+import LocalDensityMass.Foundations.FlatDescent.ScalarFiberTestPoints
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentClosureScalarBridge
 
 /-! Rational point labels retain all split coefficients. Whole right
 scalar recovery identifies old comparison maps with extended geometric

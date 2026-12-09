@@ -1,4 +1,6 @@
 import LocalDensityMass.Manuscript.Section04.BinaryFamilySmoothness
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionComponents
+import LocalDensityMass.Geometry.WallForm.WallMinimumBlock
 
 /-! Source lem3d for the same selected binary Wall factor. Every matrix,
 residue congruence, lift and endpoint is constructed from data. -/

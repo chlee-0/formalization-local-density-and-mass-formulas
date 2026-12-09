@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Components.RationalDescent.RationalComponentTranslation
+import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
 
 /-! An ordinary scheme section gives a scheme product with the identity kernel. Neither commutativity nor a group section is needed. -/
 noncomputable section

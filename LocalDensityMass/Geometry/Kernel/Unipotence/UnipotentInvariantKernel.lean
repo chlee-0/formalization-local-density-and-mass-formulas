@@ -1,7 +1,4 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ClosedSubgroupLine
-import LocalDensityMass.Foundations.Representations.RepresentationOrbit
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineNormalCokernel
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelLift
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupKernelPair
 import LocalDensityMass.Foundations.FlatDescent.AffineCoverMorphismDescent
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ClosedFieldInvariantQuotient

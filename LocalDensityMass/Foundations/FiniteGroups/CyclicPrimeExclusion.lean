@@ -1,4 +1,6 @@
 import LocalDensityMass.Geometry.Residual.LinearAlgebraCyclicResidualPair
+import LocalDensityMass.Foundations.FiniteGroups.LinearAlgebraCyclicPairMinimum
+import LocalDensityMass.Geometry.Residual.CyclicResidualPair
 
 /-! Odd-prime exclusion through a nonzero quotient eigenclass
 and the entire full residual kernel action. -/

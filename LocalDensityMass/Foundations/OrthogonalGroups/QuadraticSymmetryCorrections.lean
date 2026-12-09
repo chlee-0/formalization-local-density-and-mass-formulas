@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.OrthogonalGroups.EvenPolarNondegeneracy
 import LocalDensityMass.Geometry.Residual.SymplecticTransvections
 
 /-! Equal-norm corrections by characteristic-two quadratic

@@ -1,6 +1,6 @@
-import LocalDensityMass.Foundations.AffineGeometry.Points.AffineClosurePointLifts
-import LocalDensityMass.Geometry.Kernel.Quotients.ResidualKernelQuotient
-import LocalDensityMass.Foundations.AffineGeometry.Points.AffineClosedFieldPointsBasic
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalIsoBasic
+import LocalDensityMass.Foundations.FiniteGroups.AffineGlobalFiniteType
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 /-! Closed-field point lifting and whole-coordinate finiteness.
 Nilpotence detection retains the entire finite-type algebra. -/

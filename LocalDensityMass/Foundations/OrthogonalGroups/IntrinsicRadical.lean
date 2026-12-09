@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Residual.ConstituentResidual
+import LocalDensityMass.Foundations.LatticeTheory.StrictNormImage
 
 /-! The intrinsic radical lemma's odd-rank part, derived from unimodular
 filtration and the norm-layer hyperplane. Even-rank determinant

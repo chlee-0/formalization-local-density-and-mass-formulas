@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FlatDescent.PrincipalLocalizationFlatness
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 /-! Both principal-open Gamma scalar maps and the entire preimage restriction
 are compared before promoting canonical localization flatness to scheme Flat. -/

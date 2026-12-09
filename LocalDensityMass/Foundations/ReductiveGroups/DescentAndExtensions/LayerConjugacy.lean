@@ -1,5 +1,7 @@
-import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.KernelLayerLift
 import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.StableSubgroupCrossedHom
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineClosedCoordinateSurjectivity
+import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.DiagonalDefectCoboundary
+import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.StageDefectDescent
 
 /-! # Two torus sections over one layer are conjugate (background for Milne 17.61)
 

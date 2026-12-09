@@ -1,5 +1,5 @@
-import LocalDensityMass.Geometry.Residual.ResidualStandardRepresentatives
 import LocalDensityMass.Lattice.LocalizedStandardBasis
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.IntegralAffineTargetCharts
 
 /-! Same ANY-field phi chart whole localized standard-monomial Basis/
 Free/Flat with coordinate scalar map/both towers/all basis values.

@@ -1,5 +1,5 @@
 import LocalDensityMass.Geometry.Smoothening.AffineDilatationCenterSmooth
-import LocalDensityMass.Geometry.Smoothening.AffineCotangentSheaf
+import LocalDensityMass.Foundations.CotangentTheory.AffineInvariantDifferential
 
 /-! Geometric base change of the contracted full-family center. The
 quotient equivalence identifies the pullback over Spec K, including its

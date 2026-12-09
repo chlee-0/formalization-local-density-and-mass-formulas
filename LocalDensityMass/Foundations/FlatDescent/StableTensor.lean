@@ -1,5 +1,6 @@
 import LocalDensityMass.Lattice.StageBasis
 import LocalDensityMass.Lattice.StableFormsBasis
+import LocalDensityMass.Foundations.GroupSchemes.StableMaps
 import TauCeti.LinearAlgebra.TensorProduct.Basis
 import Mathlib.LinearAlgebra.TensorProduct.Pi
 import Mathlib.LinearAlgebra.TensorProduct.RightExactness

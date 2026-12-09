@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.LocalFields.AdicQuotientAutomorphism
+import LocalDensityMass.Foundations.LocalFields.AdicParameterComparison
 
 /-! Compatible quotient equivalences construct a true completion inverse.
 The forward completed map and all its projection values remain unchanged. -/

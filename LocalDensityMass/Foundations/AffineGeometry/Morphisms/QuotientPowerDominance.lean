@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.GroupSchemes.PowerMapDominance
+import LocalDensityMass.Foundations.GroupSchemes.ConnectedGroupIrreducible
 
 /-! Same finite FF q transfers H0 power dominance to integral Q.
 A uniform power of every geometric Q point has odd order. H0 power

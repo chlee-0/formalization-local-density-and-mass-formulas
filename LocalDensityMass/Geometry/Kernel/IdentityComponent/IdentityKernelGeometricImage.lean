@@ -1,4 +1,6 @@
-import LocalDensityMass.Geometry.Components.OddComponents.TwistedOrbitPointPartition
+import LocalDensityMass.Foundations.AffineGeometry.Points.GeometricImagePointsCore
+import LocalDensityMass.Geometry.Components.OddComponents.TwistedOrbitPointPartitionCore
+import LocalDensityMass.Geometry.Kernel.IdentityComponent.IdentityKernelOpenOrbits
 
 /-! Kernel point orbit partition and complete geometric image lifts.
 Finite type is derived from the retained terminal smoothness. geometric transitivity and Lang surjectivity remain separate. -/

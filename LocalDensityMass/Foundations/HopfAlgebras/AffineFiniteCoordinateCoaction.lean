@@ -1,4 +1,6 @@
 import LocalDensityMass.Foundations.FiniteGroups.FiniteCoordinateSubcomodule
+import LocalDensityMass.Foundations.HopfAlgebras.AffineGroupCoalgebra
+import LocalDensityMass.Foundations.Representations.AffineRegularPointRepresentation
 
 /-! An finite coordinate subcomodule of every affine finite-type
 group over a field. The same carrier and coaction are used over all tests. -/

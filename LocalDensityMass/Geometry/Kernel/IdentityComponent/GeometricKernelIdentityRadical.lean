@@ -1,5 +1,8 @@
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.KernelIdentityRadical
 import LocalDensityMass.Foundations.Unipotence.GeometricUnipotenceFromOrders
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.ResidualKernelFiniteness
+import LocalDensityMass.Geometry.Kernel.Unipotence.KernelIdentityUnipotence
+import LocalDensityMass.Geometry.Residual.GeometricReductivity
+import LocalDensityMass.Geometry.Residual.ResidualIdentityFlatness
 
 /-! Receiving-field normal unipotent subgroups factor through the
  scalar fibre of same U⁰. No subgroup model over kappa is assumed.

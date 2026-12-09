@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Families.UniversalFamilyMembership
 import LocalDensityMass.Foundations.GroupSchemes.FamilyPresheaf
+import LocalDensityMass.Foundations.FlagVarieties.Charts.FlagGraphChart
 
 /-! Family presheaf and natural representing equivalence at every rank. -/
 noncomputable section

@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.ComponentFieldTowerCoordinates
+import LocalDensityMass.Geometry.Components.RationalDescent.FieldSchemeComponentQuotient
 
 /-! Same source and component field algebras: identity and tower
 coordinate equivalences and entire comparison squares. Source witnesses

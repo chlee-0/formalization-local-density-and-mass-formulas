@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.CorrectionPolynomialDescent
+import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.StageDiagonalCorrection
 
 /-! # The root correction `σ'' = σ' - (χ ∘ p - 1) u` (background for Milne 17.61)
 

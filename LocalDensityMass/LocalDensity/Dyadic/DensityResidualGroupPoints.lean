@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Residual.ReducedResidualQuadraticTargetBasic
-import LocalDensityMass.Foundations.OrthogonalGroups.OrthogonalActions
 import TauCeti.LinearAlgebra.QuadraticForm.OrthogonalGroup.Basic
 import Mathlib.LinearAlgebra.TensorProduct.Associator
 

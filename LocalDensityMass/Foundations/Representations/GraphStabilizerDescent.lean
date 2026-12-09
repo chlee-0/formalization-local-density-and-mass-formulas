@@ -1,5 +1,8 @@
 import LocalDensityMass.Foundations.FlagVarieties.SchemeFlagGroup
-import LocalDensityMass.Lattice.SubspaceGraphInputBasis
+import LocalDensityMass.Foundations.FlagVarieties.SubspaceGraphChart
+import LocalDensityMass.Foundations.FlatDescent.GraphChartMorphismDescent
+import LocalDensityMass.Foundations.Representations.FiniteCoordinateRepresentation
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisGroupCore
 
 /-! Whole Gamma preservation and closed-subscheme lifts for graph stabilizers. -/
 noncomputable section

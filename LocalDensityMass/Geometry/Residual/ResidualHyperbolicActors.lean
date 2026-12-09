@@ -1,4 +1,5 @@
 import LocalDensityMass.Lattice.GeometricHyperbolicSplitting
+import LocalDensityMass.Geometry.Residual.ResidualSeparableSquare
 
 /-! Supported hyperbolic actors in the residual identity group.
 These give reciprocal eigenpairs and fix their entire polar complement; they

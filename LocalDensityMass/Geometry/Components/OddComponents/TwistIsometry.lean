@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Components.OddComponents.TwistComponentRelation
-import LocalDensityMass.Geometry.Components.OddComponents.TwistIntegralIsometry
 
 /-! Integral isometry from the odd component relation. -/
 

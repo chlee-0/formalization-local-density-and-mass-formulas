@@ -1,5 +1,5 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentFunctionReindex
-import LocalDensityMass.Geometry.Components.ComponentSchemes.GeometricComponentModel
+import LocalDensityMass.Geometry.Components.ComponentSchemes.GeometricComponentModelCore
 
 /-! Component group equivalences give split component scheme
 isomorphisms, with their categorical group laws and triangle. -/

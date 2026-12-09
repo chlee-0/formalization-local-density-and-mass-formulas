@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.Representations.FiniteRepresentationFixedPoints
+import LocalDensityMass.Foundations.FlatDescent.RationalTargetPointDescent
 
 /-! Closure restriction surjectivity/finite normal-field actors and
 q-power Frobenius identify same rational target and fixed groups. -/

@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.GroupSchemes.MonoAtlasGlue
+import LocalDensityMass.Lattice.SubspaceGraphInputBasis
 
 /-! Gluing of whole incidence charts over same existing varying-rank graph schemes. -/
 noncomputable section

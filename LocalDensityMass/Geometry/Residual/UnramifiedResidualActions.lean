@@ -1,4 +1,3 @@
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.UnramifiedQuadraticKernel
 import LocalDensityMass.Foundations.OrthogonalGroups.PointIsometryBasic
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.UnramifiedReflectionBasic
 import LocalDensityMass.Foundations.OrthogonalGroups.OrthogonalActions

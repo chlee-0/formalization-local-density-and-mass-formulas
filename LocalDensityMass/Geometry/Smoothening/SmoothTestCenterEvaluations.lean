@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Smoothening.SmoothEtalePointLifting
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothness
 
 /-! Full centre equations on smooth-test residue points.
 The integral lift is constructed in the same finite étale algebra. This proves

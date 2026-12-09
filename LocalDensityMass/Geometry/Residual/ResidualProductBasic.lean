@@ -1,4 +1,3 @@
-import LocalDensityMass.Geometry.Smoothening.ProductGroupSchemesBasic
 import LocalDensityMass.Geometry.Residual.ResidualQuadraticTargetCoordinates
 
 noncomputable section

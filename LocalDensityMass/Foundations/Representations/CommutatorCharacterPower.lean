@@ -1,6 +1,7 @@
 import LocalDensityMass.Lattice.CommutatorConnectedWeights
 import LocalDensityMass.Foundations.AffineGeometry.Points.CommutatorGeometricPoints
 import LocalDensityMass.Invariants.RepresentationDeterminant
+import LocalDensityMass.Foundations.FlagVarieties.AffineBorelExistence
 
 /-! Actual6.20b commutator points cancel the same determinant.
 Explicit whole-subspace simplicity gives a positive power of same C character. -/

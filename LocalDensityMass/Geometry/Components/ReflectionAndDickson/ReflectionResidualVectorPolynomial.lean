@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticProjectionBasic
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionOpen
 import LocalDensityMass.Geometry.Residual.ResidualQuadraticTargetCoordinates
 
 /-! The residual-vector quotient preserves the whole

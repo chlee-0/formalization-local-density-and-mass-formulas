@@ -1,6 +1,5 @@
-import LocalDensityMass.Foundations.GroupCentres.AffineCenterScalar
 import LocalDensityMass.Foundations.GroupCentres.IdentityGeometricCenterFactor
-import LocalDensityMass.Foundations.GroupCentres.CenterScalarDimension
+import LocalDensityMass.Foundations.GroupCentres.IdentityCenter
 
 /-! Same U⁰ whole centre after scalar extension, without reduction. -/
 noncomputable section

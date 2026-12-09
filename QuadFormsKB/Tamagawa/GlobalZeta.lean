@@ -37,10 +37,7 @@ The global zeta integral, the archimedean factor and the residue at $s = 0$ are 
 
 See A. Weil, *Adeles and Algebraic Groups* (1982), §4.3 (pp. 88–91), §4.4 (pp. 93–94), §4.5 (pp. 101–108).
 -/
-import QuadFormsKB.Citation
 import QuadFormsKB.Tamagawa.LocalZetaGood
-import QuadFormsKB.Analysis.NFEulerProduct
-import QuadFormsKB.Analysis.DifferentLocal
 import QuadFormsKB.Siegel.NFMainTerm
 
 open IsDedekindDomain NumberField MeasureTheory WithZero Filter Topology

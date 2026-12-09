@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.RightInvariantAffineInverse
 import LocalDensityMass.Foundations.FlatDescent.AffineFieldFlatness
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.RightInvariantAffineQuotient
 
 /-! Whole Gamma-Spec coordinates for the same invariant projection and
 ordinary affine group points, without reducedness or finite type premises. -/

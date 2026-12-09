@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FiniteGroups.SemilinearTestCoherenceScheme
+import LocalDensityMass.Foundations.FiniteGroups.SemilinearTestCoherence
 
 /-! Higher scalar coherence uses literal shifted test isomorphisms and the
 retained groups. All scheme tests and complete point maps are preserved. -/

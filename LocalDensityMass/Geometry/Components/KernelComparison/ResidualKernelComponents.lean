@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ReductionComponents
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.ResidualReducedKernelGroup
 
 /-! Component comparison of the full phi kernel and its reduction U. All maps are the inclusions and true field pullbacks.
 No exactness/identity-component/reductive-quotient certificate is supplied. -/

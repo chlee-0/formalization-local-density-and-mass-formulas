@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.LocalFields.AdicRealization
 import LocalDensityMass.Invariants.CylinderFiniteParameters
 import LocalDensityMass.Invariants.CylinderBorelMeasure
 import LocalDensityMass.Invariants.FiniteExtensionCoordinateHaar

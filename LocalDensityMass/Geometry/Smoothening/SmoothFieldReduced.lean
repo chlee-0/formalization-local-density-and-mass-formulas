@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Smoothening.AugmentedSmoothLocalDomain
+import LocalDensityMass.Geometry.Smoothening.GenericIdentitySmoothness
 
 /-! Smooth algebras over fields are reduced. Rational-point
 local domains come from constructed conormal/adic coordinates; maximal-point

@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Families.FamilyPresheaf
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineQuotientFrames
+import LocalDensityMass.Foundations.FlagVarieties.Charts.FlagGraphChart
 
 /-! Quotient frames and whole kernel at every rank. -/
 noncomputable section

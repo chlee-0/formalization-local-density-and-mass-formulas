@@ -1,5 +1,5 @@
-import LocalDensityMass.Lattice.HyperbolicRemoval
 import LocalDensityMass.Foundations.FiniteGroups.FiniteSupport
+import Mathlib.LinearAlgebra.FreeModule.PID
 
 /-! The scaled hyperbolic summand and the first assertion of
 lem:beta-hyperbolic-extension. -/

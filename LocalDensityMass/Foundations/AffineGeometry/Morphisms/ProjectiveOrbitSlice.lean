@@ -1,5 +1,4 @@
-import LocalDensityMass.Foundations.Representations.ProjectiveSaturatedOrbitAction
-import LocalDensityMass.Foundations.GroupSchemes.ProjectiveConeChartRecovery
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ConstructibleOrbitOpen
 
 /-! Literal coordinate-one slices of an invariant subobject of the punctured cone.
 The ambient action triangle constructs the restriction; no slice or product

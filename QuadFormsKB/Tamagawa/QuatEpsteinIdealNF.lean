@@ -11,10 +11,9 @@ is chosen globally (the Steinitz presentation is a normal form of the lattice, n
 
 See Voight, *Quaternion Algebras* (2021), (26.5.8)–(26.5.9); Steinitz 1911 / O'Meara 81:5 (`Steinitz.exists_eq_glImage_steinitzLat`).
 -/
-import QuadFormsKB.Tamagawa.QuatEpsteinNF
 import QuadFormsKB.Tamagawa.QuatEichlerMass
 import QuadFormsKB.Tamagawa.OrderNormFormNF
-import QuadFormsKB.Lattices.Steinitz
+import QuadFormsKB.Tamagawa.QuatEpstein
 
 open NumberField NumberField.InfinitePlace Quaternion
 open scoped ENNReal Real nonZeroDivisors

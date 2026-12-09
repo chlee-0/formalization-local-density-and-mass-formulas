@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FiniteGroups.SemilinearRecoveryCoordinates
+import LocalDensityMass.Foundations.FiniteGroups.SemilinearClasses
 
 /-! Kappa-semilinear point/class and function coordinates preserve
 whole Pi maps, scalar family laws and same canonical reflection values. -/

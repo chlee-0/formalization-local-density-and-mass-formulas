@@ -1,4 +1,5 @@
 import LocalDensityMass.Invariants.HyperbolicResidueEvaluation
+import LocalDensityMass.Lattice.HyperbolicResidueExtension
 
 /-! The stage equality and the arrows used in its residue pullback. -/
 

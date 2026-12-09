@@ -1,5 +1,3 @@
-import LocalDensityMass.Geometry.Components.RationalDescent.FrobeniusEnvelopingInvariantKernel
-import LocalDensityMass.Geometry.Kernel.Quotients.RightInvariantAffineKernel
 import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveEnvelopingInvariantInjection
 import LocalDensityMass.Foundations.FlagVarieties.AffineCenterElementaryCokernelFlags
 

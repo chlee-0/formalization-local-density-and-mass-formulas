@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FlatDescent.FiniteTensorMatrices
+import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 
 /-! Whole alternating-line stabilizers over arbitrary commutative rings.
 Primitive minors and a unit determinant recover every off-subspace entry;

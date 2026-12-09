@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentResidueGroup
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentResidueSchemeBasic
 import Mathlib.AlgebraicGeometry.Morphisms.FiniteType
 
 /-! Affineness and finite type of the same residual product and source.

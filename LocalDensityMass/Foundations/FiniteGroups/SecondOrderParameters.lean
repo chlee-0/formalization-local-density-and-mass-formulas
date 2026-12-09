@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.GroupSchemes.SpecialParameterCompletion
+import LocalDensityMass.Foundations.GroupSchemes.IdentityCompletion
+import LocalDensityMass.Foundations.LocalFields.AdicParameterComparison
 
 /-! Second-order parameters from an augmentation conormal basis.
 All scalar values are centered over A. The variable ideal has square zero only

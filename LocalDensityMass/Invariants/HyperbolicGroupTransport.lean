@@ -1,5 +1,4 @@
 import LocalDensityMass.Invariants.HyperbolicSchemeTransport
-import LocalDensityMass.Geometry.Smoothening.ProductGroupSchemesBasic
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionRawFamilyPullback
 
 /-! The naive conjugation and its lifts preserve the group laws. -/

@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertStability
+import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertChartIndex
 
 /-! Whole minor-size order and Schubert receiver inclusions.
 No field-point replacement or Schubert cover is used. -/

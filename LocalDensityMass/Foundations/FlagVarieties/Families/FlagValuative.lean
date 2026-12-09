@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Families.FlagRationalFixedness
 import LocalDensityMass.Foundations.GroupSchemes.ProjectiveAmbientValuative
+import LocalDensityMass.Foundations.FlagVarieties.Orbits.FlagMaximumOrbit
 
 /-! Valuation-ring graph extensions in the same flag charts.
 No properness/projectivity or fixed-point theorem is supplied. -/

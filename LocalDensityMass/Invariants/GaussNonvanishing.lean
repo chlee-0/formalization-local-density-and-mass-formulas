@@ -1,6 +1,4 @@
 import LocalDensityMass.Invariants.FiniteGaussSum
-import LocalDensityMass.Lattice.LatticeIdeals
-import LocalDensityMass.Invariants.CanonicalInvariants
 import Mathlib.NumberTheory.LegendreSymbol.AddCharacter
 import Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality
 import Mathlib.GroupTheory.QuotientGroup.Basic

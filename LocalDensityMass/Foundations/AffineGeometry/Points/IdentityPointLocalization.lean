@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.SpecialIdentityKernel
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.SpecialIdentityLocalization
 
 /-! Inverting an element with unit counit preserves the same special
 identity local ring, all coefficients, and the entire base-counit. -/

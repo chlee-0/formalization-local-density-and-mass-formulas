@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.Unipotence.GaGraphPushout
+import LocalDensityMass.Foundations.Unipotence.WittTwoAdditiveSubgroup
 
 /-! Whole normalized symmetric additive cocycle equations on every scheme.
 This formulation is proved for the descended defect at the source terminal. -/

@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentUnitInverse
+import LocalDensityMass.Foundations.FlatDescent.TensorFixedScalarDescent
 
 /-! Two-factor scalar recovery from a one-factor equivalence.
 No product scalar-recovery or descent certificate is supplied. -/

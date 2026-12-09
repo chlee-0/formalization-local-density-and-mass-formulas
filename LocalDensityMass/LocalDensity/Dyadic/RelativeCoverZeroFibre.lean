@@ -1,4 +1,5 @@
 import LocalDensityMass.LocalDensity.Dyadic.RelativeCoverPieces
+import LocalDensityMass.LocalDensity.Dyadic.RelativeCoverSlice
 
 /-! The zero slice on the Gram fibre in `eq:smooth-model-density`.
 The recovery graph expresses the ambient chart on points of the zero fibre. -/

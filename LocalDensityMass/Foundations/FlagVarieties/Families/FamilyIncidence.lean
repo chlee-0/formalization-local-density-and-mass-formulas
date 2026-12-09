@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.FlagVarieties.Families.QuotientFamilyPresheaf
 import LocalDensityMass.Foundations.FlagVarieties.Families.FiniteFlag
 import LocalDensityMass.Foundations.GroupSchemes.FamilyIncidence
 

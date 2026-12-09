@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.RadicalComplementCorrection
 import LocalDensityMass.Foundations.OrthogonalGroups.OddRadicalStabilizerInclusion
+import LocalDensityMass.Foundations.Representations.FixedVectorMatrixLift
 
 /-! Square-zero isometry lifts for the same fixed-radical quotient.
 The full odd coordinate ring is not asserted smooth. -/

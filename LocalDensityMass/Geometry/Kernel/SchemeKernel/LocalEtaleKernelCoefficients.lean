@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.QuadraticKernelDivisibilityBasic
+import LocalDensityMass.Lattice.UnramifiedLatticeBasic
 
 /-! Coefficients of the quadratic AND polar kernel over a local finite etale algebra. The squared basis and scalar injection are derived
 from that algebra. The integral scale is cancelled before basis detection. -/

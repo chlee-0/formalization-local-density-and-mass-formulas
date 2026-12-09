@@ -1,4 +1,3 @@
-import LocalDensityMass.Manuscript.Section08.ClosedDensityFormula
 import LocalDensityMass.MassFormula.FinitePlaceDyadicFormula
 
 /-! # Statements of §8 -/

@@ -1,4 +1,6 @@
-import LocalDensityMass.Geometry.Residual.ResidualFlatOpen
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalIsoBasic
+import LocalDensityMass.Foundations.FiniteGroups.FiniteAffineProducts
+import LocalDensityMass.Foundations.FlatDescent.FiniteFieldReducedTensorBasic
 
 /-! Finite affine products over the finite residue field are reduced.
 Tensor/Spec/base isomorphisms and empty base unit are retained. -/

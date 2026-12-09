@@ -1,10 +1,7 @@
 import LocalDensityMass.Foundations.GroupSchemes.ProjectiveSaturatedTranslations
 import LocalDensityMass.Foundations.FlagVarieties.Orbits.SaturatedDomain
 import LocalDensityMass.Foundations.FlagVarieties.Orbits.SaturatedImage
-import LocalDensityMass.Foundations.GroupSchemes.ReducedOrbitClosure
-import LocalDensityMass.Foundations.FlagVarieties.Families.SymmetricActionGrading
-import LocalDensityMass.Foundations.FlagVarieties.Orbits.SaturatedOrbit
-import LocalDensityMass.Foundations.FlagVarieties.Families.LineCharacter
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ConstructibleOrbitOpen
 
 /-! Saturated image openness in the same reduced closure.
 All translation, geometry and rational-lifting inputs are derived. -/

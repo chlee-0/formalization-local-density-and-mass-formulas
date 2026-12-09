@@ -1,4 +1,5 @@
 import LocalDensityMass.LocalDensity.Dyadic.GenericPhysicalLieImage
+import LocalDensityMass.Foundations.FlatDescent.GenericNormTensorAlternation
 
 /-! The Wall finite sum as an element of R tensor_A rho(JL). -/
 noncomputable section

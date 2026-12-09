@@ -1,8 +1,5 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.AffineCenterElementaryFrobenius
-import LocalDensityMass.Foundations.GroupSchemes.IdentityCentralPowerPositive
-import LocalDensityMass.Geometry.Smoothening.IdentityCentralGammaHopf
 import LocalDensityMass.Foundations.Representations.IdentityCentralPrimitiveCharacters
-import LocalDensityMass.Geometry.Components.RationalDescent.PrimitiveFrobeniusCoordinates
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry MonoidalCategory

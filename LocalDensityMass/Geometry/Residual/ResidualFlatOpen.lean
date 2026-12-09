@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.FlatDescent.FieldPullbackPointLifts
 import LocalDensityMass.Foundations.AffineGeometry.Points.AffineClosedFieldPointsBasic
+import LocalDensityMass.Foundations.FlatDescent.GroupFlatFromOpen
 
 /-! OLD geometric lifts give same source-TARGET fibre translation
 parameters. A nonempty flat target open is exactly the remaining

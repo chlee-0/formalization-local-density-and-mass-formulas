@@ -23,7 +23,6 @@ See Steinitz (1911); O'Meara (1963), 81:5, p. 212, §82, pp. 220–238.
 -/
 import QuadFormsKB.Lattices.Steinitz
 import QuadFormsKB.HilbertModular.GenusTheta
-import QuadFormsKB.HilbertModular.ThetaGamma0
 
 open NumberField Complex
 open scoped nonZeroDivisors

@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.TensorScalarComponentGroups
+import LocalDensityMass.Foundations.GroupSchemes.FunctionGroupRecovery
 
 /-! Kappa-semilinear points and their congruence quotient
 groups, with the whole scheme automorphism derived through recovery. -/

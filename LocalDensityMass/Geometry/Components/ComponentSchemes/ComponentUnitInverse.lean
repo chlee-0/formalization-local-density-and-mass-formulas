@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FlatDescent.ResidueCoordinateDescent
+import LocalDensityMass.Foundations.FlatDescent.ScalarRecovery
 
 /-! Unit and inversion on same descended component target.
 The component group/action supplies values. No target group-scheme certificate.

@@ -1,6 +1,4 @@
 import LocalDensityMass.Foundations.Unipotence.SchemeLinearUnipotence
-import LocalDensityMass.Geometry.Smoothening.AffineHopf
-import LocalDensityMass.Foundations.HopfAlgebras.FiniteCoactionCoefficients
 
 /-! Whole coaction of every affine group representation. -/
 noncomputable section

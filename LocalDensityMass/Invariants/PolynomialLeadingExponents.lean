@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.CommutativeAlgebra.GenericPolynomialRelations
+import LocalDensityMass.Invariants.FiniteExponentDivisibility
+import Mathlib.Data.Finsupp.WellFounded
 
 /-! Finite-variable lexicographic leading exponents for the polynomial relations. The order is additive and well-founded, not coefficient
 support divisibility. No outside-closure monomial-order module is imported. -/

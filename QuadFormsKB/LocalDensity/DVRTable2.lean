@@ -15,10 +15,11 @@ counts "must be computed on a case-by-case basis"); the dyadic versions (for $\m
 unimodular forms with unit Hessian) are in `DVRDyadicTable.lean`.
 **Depends on** `DVRExplicit.lean`.
 -/
-import QuadFormsKB.LocalDensity.DVRExplicit
+import QuadFormsKB.LocalDensity.DVR
 import Mathlib.NumberTheory.JacobiSum.Basic
 import Mathlib.NumberTheory.LegendreSymbol.QuadraticChar.Basic
 import Mathlib.RingTheory.Henselian
+import Mathlib.RingTheory.SimpleRing.Principal
 
 namespace QuadFormsKB.LocalDensity
 

@@ -1,15 +1,5 @@
-import LocalDensityMass.Foundations.GroupSchemes.ConnectedFamilies
-import LocalDensityMass.Foundations.Representations.ScalarGroupAction
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGroup
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionComponents
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionOpen
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionOpenBaseChange
-import LocalDensityMass.Geometry.WallForm.WallBinaryFamily
-import LocalDensityMass.Manuscript.Section04.BinaryFamilySmoothness
 import LocalDensityMass.Manuscript.Section04.ConstantComponentScheme
 import LocalDensityMass.Manuscript.Section04.ReflectionCentrality
-import LocalDensityMass.Manuscript.Section04.ReflectionFamilySmoothness
-import LocalDensityMass.Manuscript.Section04.ReflectionGeneration
 
 /-! # Statements of §4 -/
 

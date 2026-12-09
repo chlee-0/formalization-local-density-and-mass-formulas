@@ -1,5 +1,4 @@
 import LocalDensityMass.Invariants.HyperbolicResidualFactorUnit
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.ResidualKernelCoordinates
 
 /-! Preservation of the product kernel under an integral isometry. -/
 

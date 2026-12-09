@@ -1,7 +1,7 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentResidueGroup
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ReducedAffineGroupBasic
 import LocalDensityMass.Geometry.Residual.ReducedResidualQuadraticTargetBasic
-import LocalDensityMass.Foundations.OrthogonalGroups.ReducedQuadraticGroupBasic
+import LocalDensityMass.Geometry.Residual.ResidualQuadraticGroupBasic
 
 /-! The same reduced H_i is now an affine group; its inclusion preserves unit/product/inverse and is Mono. The source phi_i group
 diagrams are a separate next obligation. -/

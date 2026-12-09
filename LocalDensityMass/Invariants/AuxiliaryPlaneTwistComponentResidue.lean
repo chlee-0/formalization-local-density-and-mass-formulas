@@ -1,6 +1,5 @@
 import LocalDensityMass.Invariants.HyperbolicResidueEvaluation
 import LocalDensityMass.Lattice.HyperbolicIntegralPointExtension
-import LocalDensityMass.Foundations.LatticeTheory.EvenIntegralWord
 
 /-! The family extension commutes with reduction of integral points.
 This supplies the individual reflection-label comparison in Lemma 7.9. -/

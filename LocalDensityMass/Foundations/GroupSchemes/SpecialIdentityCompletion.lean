@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.GroupSchemes.IdentityCompletion
+import LocalDensityMass.Foundations.GroupSchemes.SpecialIdentityTransfer
 
 /-! Counit-kernel completion of the same special ambient identity ring.
 The source embeds by noetherian local separation, not an assumed domain.

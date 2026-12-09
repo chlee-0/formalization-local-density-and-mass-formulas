@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.TriangularLayerConjugation
 import LocalDensityMass.Geometry.Kernel.Quotients.AffineGaKernelQuotient
-import LocalDensityMass.Foundations.Unipotence.LeadingLayerAdditiveEmbedding
 
 /-! # The layer coordinate `jN` is an embedding (background for Milne 17.61)
 

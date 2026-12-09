@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalIsoBasic
 import LocalDensityMass.Foundations.FlatDescent.AffineFieldFlatness
 import LocalDensityMass.Foundations.GroupCentres.AffineGroupCenter
 

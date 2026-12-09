@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.Unipotence.UnitriangularScheme
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.GroupFiberNeighborhood
 
 /-! The closed upper-unitriangular group embedding criterion.
 Geometric witnesses are explicit; descent to the base-field criterion

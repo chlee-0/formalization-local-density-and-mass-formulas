@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.LocalFields.AdicRealization
 import LocalDensityMass.Invariants.FiniteExtensionCoordinateCongruence
 import LocalDensityMass.Invariants.StageCylinderTransport
 import Mathlib.Topology.Homeomorph.Lemmas

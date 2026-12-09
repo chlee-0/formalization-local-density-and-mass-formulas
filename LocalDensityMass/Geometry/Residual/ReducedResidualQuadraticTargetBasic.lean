@@ -1,8 +1,6 @@
-import LocalDensityMass.Geometry.Residual.ResidualQuadraticTargetCoordinates
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.ReducedCoordinatesBasic
 import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticMapBasic
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentResidueSmoothBasic
-import LocalDensityMass.Geometry.Smoothening.SmoothFieldReduced
 
 /-! The reduced residual target and the unique factor of the coordinate map. Reduction is derived from terminal smoothness. Group
 structure and scheme group-morphism diagrams are separate obligations. -/

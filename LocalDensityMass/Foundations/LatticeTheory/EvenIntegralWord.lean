@@ -1,6 +1,4 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentSectionSmoothness
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionComponentCoordinates
-import LocalDensityMass.Geometry.Components.ComponentSchemes.IntegralComponentGeneration
 import LocalDensityMass.Foundations.FiniteGroups.FiniteConstantFieldPoints
 
 /-! Ordered canonical even A-reflections and their reductions. -/

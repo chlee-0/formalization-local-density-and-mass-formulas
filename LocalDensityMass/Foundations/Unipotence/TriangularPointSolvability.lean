@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.Unipotence.UnitriangularNilpotence
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.SolvableRepresentationKernel
 import LocalDensityMass.Lattice.CoordinateBasisConjugation
 
 /-! The both-array upper triangular GL subgroup over ANY scalar

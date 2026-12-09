@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentFunctionReindex
-import LocalDensityMass.Geometry.Components.RationalDescent.GeometricComponentFieldEquiv
+import LocalDensityMass.Geometry.Components.RationalDescent.FiniteEtaleComponentUniversal
+import LocalDensityMass.Geometry.Components.RationalDescent.GeometricComponentFieldEquivalence
 
 /-! Whole component idempotents and split coordinates retain the scalar
 extension and class reindexing. No reducedness or coordinate certificate. -/

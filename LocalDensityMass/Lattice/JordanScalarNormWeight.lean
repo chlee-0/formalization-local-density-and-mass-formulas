@@ -1,7 +1,4 @@
-import LocalDensityMass.Lattice.OrthogonalSums
-import LocalDensityMass.Lattice.ScalarWeightFormula
 import LocalDensityMass.Foundations.OrthogonalGroups.RadicalInvariants
-import LocalDensityMass.Lattice.JordanGrouping
 
 /-! Jordan specialization of `lem:beta-sum-norm-groups` and its application to
 A_i. The blocks and norm generators

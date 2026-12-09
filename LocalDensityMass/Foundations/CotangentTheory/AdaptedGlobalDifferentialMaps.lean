@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Smoothening.AdaptedGlobalSuccessorCotangent
+import LocalDensityMass.Geometry.Smoothening.AdaptedOldCotangentBasis
 
 /-! The adapted identity comparison retains the global recursive-step
  differential, with points and all coefficient maps. -/

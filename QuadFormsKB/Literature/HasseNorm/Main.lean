@@ -1,4 +1,5 @@
 import QuadFormsKB.Literature.HasseNorm.SecondInequality
+import QuadFormsKB.Literature.LocalGlobal.HasseNormQuadratic
 
 /-!
 # The Hasse norm theorem for quadratic extensions

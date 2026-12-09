@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.Representations.ProjectiveSymmetricAction
-import LocalDensityMass.Foundations.FlagVarieties.Families.SymmetricDegrees
+import LocalDensityMass.Foundations.FlagVarieties.Orbits.ProjectiveOrbit
 
 /-! True Q_K action on the same scalar dual symmetric algebra.
 The Away/Proj and semisimplicity gates are unchanged. -/

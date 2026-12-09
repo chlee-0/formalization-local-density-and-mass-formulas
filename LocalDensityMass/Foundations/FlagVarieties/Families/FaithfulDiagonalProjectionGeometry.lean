@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FlagVarieties.Families.FaithfulDiagonalProjectionBasic
+import LocalDensityMass.Lattice.QuotientBorelFlagDiagonalLattice
 
 noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry Module MonoidalCategory CartesianMonoidalCategory

@@ -1,6 +1,7 @@
 import LocalDensityMass.Geometry.Residual.ResidualQuadraticPointsBasic
 import LocalDensityMass.Geometry.Smoothening.ProductGroupSchemes
 import LocalDensityMass.Geometry.Residual.ResidualProductBasic
+import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticGroupMorphism
 
 /-! The finite-support product of the reduced residual groups.
 Zero residual spaces are retained as terminal factors on every scheme test. -/

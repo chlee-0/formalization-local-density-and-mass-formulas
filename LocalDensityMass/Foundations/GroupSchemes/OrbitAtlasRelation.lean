@@ -1,5 +1,5 @@
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.ProjectiveChartKernelPair
-import LocalDensityMass.Foundations.GroupSchemes.ProjectiveOrbitGlobalMap
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
+import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
 
 /-! Whole source-local factorization and Borel relations on the orbit atlas. -/
 noncomputable section

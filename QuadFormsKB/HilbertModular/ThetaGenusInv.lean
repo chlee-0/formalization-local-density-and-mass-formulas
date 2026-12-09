@@ -31,8 +31,7 @@ See Iwaniec, *Topics in Classical Automorphic Forms*, §10.4 (Gauss sums and the
 properly equivalent to $f$ with $f^* \equiv g \pmod M$, a stronger statement than equivalence modulo $M$); Shimura (1973), §2 [unverified].
 -/
 import QuadFormsKB.Lattices.Forms
-import QuadFormsKB.LocalDensity.NFBridge
-import QuadFormsKB.Siegel.Genus
+import QuadFormsKB.HilbertModular.ThetaGamma0
 import Mathlib.Analysis.CStarAlgebra.Classes
 import Mathlib.Analysis.Complex.LocallyUniformLimit
 import Mathlib.Analysis.Normed.Group.Tannery
@@ -46,8 +45,6 @@ import Mathlib.RingTheory.HopfAlgebra.Basic
 import Mathlib.RingTheory.Ideal.Norm.AbsNorm
 import Mathlib.RingTheory.RegularLocalRing.Defs
 import Mathlib.RingTheory.SimpleRing.Principal
-import QuadFormsKB.HilbertModular.Congruence
-import QuadFormsKB.HilbertModular.ThetaGamma0
 
 open Matrix NumberField Complex Filter Topology IsDedekindDomain
 open scoped MatrixGroups nonZeroDivisors

@@ -1,5 +1,7 @@
 import LocalDensityMass.Foundations.Unipotence.SchemeLinearUnipotence
 import LocalDensityMass.Foundations.Representations.GeometricUnitriangularFixedVectors
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateMatrices
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinatePointEquiv
 
 /-! Over a closed algebraic extension of a finite characteristic-two field,
 rational two-groups give universal rational scheme unipotence.

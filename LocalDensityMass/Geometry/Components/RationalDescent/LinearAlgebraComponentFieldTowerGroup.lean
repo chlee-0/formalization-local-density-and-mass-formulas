@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.ComponentFieldTowerGroup
+import LocalDensityMass.Geometry.Components.RationalDescent.LinearAlgebraComponentFieldTowerCoordinates
 
 /-! Same canonical source/component identity and tower isomorphisms are group morphisms for the RETAINED direct and iterated tensorGroup structures.
 All-test point groups reflect laws. No group/operation/model certificate. -/

@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.Smoothness.OrbitEtaleCore
 import LocalDensityMass.Foundations.AffineGeometry.Points.GeometricImagePointsBasic
+import LocalDensityMass.Geometry.Kernel.IdentityComponent.LangCotangentCore
 
 /-! Finite-type geometric points lift from entire prime-space images.
 The equality retained is of full algebra maps, not component labels. No

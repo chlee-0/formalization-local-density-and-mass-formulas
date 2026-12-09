@@ -1,7 +1,5 @@
-import LocalDensityMass.Manuscript.Section04.ConstantComponentScheme
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionComponents
-import LocalDensityMass.Foundations.LatticeTheory.GeometricIntegralLifts
-import LocalDensityMass.Geometry.Smoothening.SmoothResidueEvaluationBasic
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ConstantComponentAlgebraCore
+import LocalDensityMass.Geometry.Smoothening.ResidueQuadraticSmoothLiftBasic
 
 /-! Whole component coordinates of smooth integral reflection
 points. The old canonical classes and both scalar projections agree. -/

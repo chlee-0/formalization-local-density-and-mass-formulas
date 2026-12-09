@@ -15,7 +15,7 @@ See Voight, *Quaternion Algebras* (2021), (16.4.10), Prop. 16.4.3, Lemma 9.5.3, 
 -/
 import QuadFormsKB.Tamagawa.IdealLocalGlobalNF
 import QuadFormsKB.Tamagawa.QuatIdealIndex
-import QuadFormsKB.Tamagawa.IdealEuler
+import QuadFormsKB.Tamagawa.QuatLocalPrincipal
 import Mathlib.LinearAlgebra.FreeModule.Finite.Quotient
 
 open NumberField IsDedekindDomain Quaternion Module

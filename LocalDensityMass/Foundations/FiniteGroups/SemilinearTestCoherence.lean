@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FiniteGroups.SemilinearTestGroupsScheme
+import LocalDensityMass.Foundations.FiniteGroups.SemilinearTestGroups
 
 /-! Test structure isomorphisms retain scalar identity and composition.
 The same schemes and group structures are used throughout. -/

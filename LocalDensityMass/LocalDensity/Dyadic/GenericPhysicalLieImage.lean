@@ -1,6 +1,5 @@
 import LocalDensityMass.LocalDensity.Dyadic.GenericPhysicalMatrixTensor
 import LocalDensityMass.LocalDensity.Dyadic.PhysicalExterior
-import LocalDensityMass.Foundations.FlatDescent.GenericNormTensorAlternation
 
 /-! Physical image. The module is rho(JL),
 with R on the left. -/

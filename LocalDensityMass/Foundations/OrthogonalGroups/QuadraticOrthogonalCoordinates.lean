@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
-import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticScalarExtension
 import LocalDensityMass.Foundations.OrthogonalGroups.OrthogonalActions
 
 /-! Literal quadratic-isometry coordinates over every algebra, including

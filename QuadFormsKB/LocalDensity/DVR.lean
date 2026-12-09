@@ -9,7 +9,7 @@ analogues of `Basic.lean`: `DVR.repCount` ($r_{\pi^k}(m)$ in $(R/\pi^k)^n$, pp. 
 fails at ramified dyadic primes) and $\mathrm{GL}_n(R)$-invariance of counts.
 **Depends on** `JordanReduction.lean` (shared notation: `IsPaired`, `unimodularCoords`, `nuI`, `nuII`).
 -/
-import QuadFormsKB.LocalDensity.JordanReduction
+import QuadFormsKB.LocalDensity.JordanForm
 import Mathlib.RingTheory.RegularLocalRing.Defs
 import Mathlib.Topology.MetricSpace.Basic
 

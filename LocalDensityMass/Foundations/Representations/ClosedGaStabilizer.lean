@@ -1,6 +1,4 @@
 import LocalDensityMass.Foundations.Representations.ClosedSubgroupStabilizer
-import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineClosedSubgroupCoordinates
-import LocalDensityMass.Foundations.Representations.FiniteSubgroupScalarStabilizer
 import LocalDensityMass.Geometry.Smoothening.AdditiveGroupScheme
 
 /-! Whole defining-ideal and finite scalar-subspace stabilizers for a closed Ga subgroup of an arbitrary affine group of finite type. No lattice

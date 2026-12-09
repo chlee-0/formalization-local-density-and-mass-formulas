@@ -24,8 +24,6 @@ $x - \frac{2B(x,y)}{Q(y)}y$ with his $B(x,x) = Q(x)$; the same map).
 **Depends on** `FormDensitySelf.lean` (`compMat`, `eq_of_eval_eq`), `Lattices/FreeBridge.lean`.
 -/
 import QuadFormsKB.LocalDensity.FormDensitySelf
-import QuadFormsKB.LocalDensity.NFBridge
-import QuadFormsKB.Lattices.Forms
 import QuadFormsKB.Lattices.FreeBridge
 
 open Matrix

@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Components.OddComponents.TwistIntegralDescendedPoint
-import LocalDensityMass.Geometry.Components.OddComponents.TwistRingDescent
 
 /-! The integral isometry in `lem:auxiliary-plane-twist`.
 

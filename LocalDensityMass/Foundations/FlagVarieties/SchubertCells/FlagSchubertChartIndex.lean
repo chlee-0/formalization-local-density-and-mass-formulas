@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertStageIncidence
+import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertGlobal
 
 /-! Whole chart-index comparisons for the own-rank moving flags.
 No pivot open, inverse affine-cell classifier or fixed point is asserted. -/

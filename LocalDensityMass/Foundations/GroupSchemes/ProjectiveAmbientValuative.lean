@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.GroupSchemes.ProjectiveAmbientGeometry
-import LocalDensityMass.Foundations.FlatDescent.ProjectiveAmbientScalar
 import Mathlib.RingTheory.Valuation.ValuationRing
 
 /-! Coordinate normalization and valuative extensions into the same old ambient.

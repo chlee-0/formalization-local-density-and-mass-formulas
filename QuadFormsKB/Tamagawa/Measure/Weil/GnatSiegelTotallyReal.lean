@@ -21,6 +21,7 @@ unconditional.)
 See Siegel 1935, Hauptsatz [unverified]; Weil 1982, Thm 2.3.1, §3.7 (Thm 3.7.1), §4.5 (Thm 4.5.1) [unverified page].
 -/
 import QuadFormsKB.Tamagawa.Measure.Weil.GnatNSWinFinal
+import QuadFormsKB.Tamagawa.NonPIDEuler
 
 open NumberField
 

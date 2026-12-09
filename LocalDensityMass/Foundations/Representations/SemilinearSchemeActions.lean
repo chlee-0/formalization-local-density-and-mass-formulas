@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FiniteGroups.SemilinearFieldTestTowersScheme
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 /-! Inverse-scalar actions on whole scheme morphisms. Group operations
 remain in the field fibres and use their proper shifted test structures. -/

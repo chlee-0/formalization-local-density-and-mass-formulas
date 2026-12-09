@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.LocalFields.AdicRealization
 import LocalDensityMass.LocalDensity.Dyadic.Density
 import LocalDensityMass.LocalDensity.Dyadic.FirstResiduePoints
 import LocalDensityMass.Invariants.StageTranslationCompatibility

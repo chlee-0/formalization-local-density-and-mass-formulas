@@ -1,4 +1,6 @@
 import LocalDensityMass.Geometry.Components.OddComponents.TwistedOrbitPointPartitionCore
+import LocalDensityMass.Foundations.AffineGeometry.Points.GeometricImagePointsCore
+import LocalDensityMass.Foundations.Smoothness.OrbitEtaleCore
 
 /-! Whole open orbit images form the geometric point partition on
 every prime. Jacobson finite type, not point-density or reducedness certificates,

@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGeometricPointDetection
+import Mathlib.LinearAlgebra.TensorProduct.Associator
 
 /-! Finite coordinate subcomodules from the entire coalgebra law. Slices use
 ALL linear functionals, not only field-valued algebra points. -/

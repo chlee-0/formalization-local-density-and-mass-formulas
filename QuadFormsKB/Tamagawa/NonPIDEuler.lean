@@ -5,7 +5,8 @@ Authors: Jonathan Hanke
 -/
 import QuadFormsKB.Tamagawa.IdealScale
 import QuadFormsKB.Tamagawa.SiegelAllRanks
-import QuadFormsKB.HilbertModular.SteinitzGenus
+import QuadFormsKB.Tamagawa.IdealEuler
+import QuadFormsKB.Tamagawa.LocalSmith
 
 /-!
 # The orbital Euler product over every number field: the sum over all ideals

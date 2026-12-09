@@ -1,4 +1,6 @@
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGroupMorphism
+import LocalDensityMass.Geometry.Components.ComponentSchemes.FiniteComponentIdempotents
+import Mathlib.RingTheory.FiniteLength
+import Mathlib.RingTheory.Spectrum.Prime.Noetherian
 
 /-! Unique factorization to split finite algebras through same geometric
 component idempotents. No reducedness or factorization certificate. -/

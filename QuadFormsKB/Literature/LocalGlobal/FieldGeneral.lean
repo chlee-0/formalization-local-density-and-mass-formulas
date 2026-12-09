@@ -10,7 +10,8 @@ number field and $K$ either $F$ or a completion $F_v$). The $\mathbb{Q}$ version
 
 Indices are 0-based (`Fin n`).
 -/
-import QuadFormsKB.Literature.LocalGlobal.HasseMinkowskiFour
+import QuadFormsKB.Defs.Hilbert
+import QuadFormsKB.Defs.QuadForm
 import Mathlib.RingTheory.Coalgebra.IsFrobenius
 import Mathlib.RingTheory.HopfAlgebra.Basic
 import Mathlib.Algebra.CharP.Invertible
@@ -21,8 +22,9 @@ import Mathlib.Data.Nat.Squarefree
 import Mathlib.LinearAlgebra.QuadraticForm.Basic
 import Mathlib.NumberTheory.NumberField.Basic
 import Mathlib.Tactic.Monotonicity
-import QuadFormsKB.Equiv.Hilbert
-import QuadFormsKB.Literature.LocalGlobal.HilbertLocal
+import Mathlib.RingTheory.Henselian
+import Mathlib.RingTheory.RegularLocalRing.Defs
+import Mathlib.RingTheory.SimpleRing.Principal
 
 namespace QuadFormsKB.FieldGen
 

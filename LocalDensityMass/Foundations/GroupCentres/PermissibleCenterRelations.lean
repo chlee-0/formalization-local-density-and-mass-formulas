@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Smoothening.CotangentFaithfulDescent
+import LocalDensityMass.Geometry.Smoothening.AffineDilatationChain
 
 /-! Density of integral lifts reflects divided second-order relations at
 the same full-family center. This supplies the density step in the permissible

@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.KernelIdentityIntersection
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisIdentityGeometryCore
 
 /-! Geometric connected slices and whole finite-etale map detection restrict
 an ambient conjugation to the identity component. -/

@@ -1,5 +1,4 @@
 import LocalDensityMass.Invariants.StageCylinderTransport
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentFunctoriality
 import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Topology.Algebra.Ring.Real

@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FlatDescent.AffineFieldFlatness
+import LocalDensityMass.Geometry.Residual.ResidualSchemeSurjectivity
 
 /-! Phi global coordinates and every field tensor map.
 True group/scalar squares and scheme surjectivity are retained. General

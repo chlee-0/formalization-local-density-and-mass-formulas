@@ -1,8 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Points.DiagonalizableTwoPowerPoint
-import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelQuotientGeometry
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.ReducedBorelIntersection
-import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelTorusComparison
-import LocalDensityMass.Foundations.ReductiveGroups.DescentAndExtensions.LaurentComultiplication
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.RationalPoint
 
 /-! Every rational conjugate of the split diagonal kernel factors through
@@ -231,14 +228,10 @@ local notation "Q" => affine (A := k) (FiniteTypeCommHopfAlgCat.quotient G P)
 local notation "Lattice" m:max => Multiplicative (Fin m → ℤ)
 local notation "Laurent" m:max => MonoidAlgebra k (Lattice m)
 
-local instance quotientAffine : IsAffine (Q).left := BorelQuotientGeometry.isAffine G P
-local instance quotientFinite : LocallyOfFiniteType (Q).hom := BorelQuotientGeometry.locallyOfFiniteType G P
-local instance quotientCoordinateGroup :
-    GrpObj (affine (A := k) (NaiveOrthogonal.globalRing Q)) :=
-  AffineCoordinateModel.coordinateGroup k Q
-local instance quotientCoordinateFinite : Algebra.FiniteType k (NaiveOrthogonal.globalRing Q) :=
-  AffineCoordinateModel.coordinateFinite k Q
-local instance scalarGroup : GrpObj (Unitriangular.glObject k 1) := NaiveOrthogonal.groupObject 0
+/- The instance constants that occur in `BorelQuotientGeometry.exists_torus_section`. -/
+attribute [local instance] BorelQuotientGeometry.borelIsAffine
+  BorelQuotientGeometry.borelFiniteType GenericTorusSection.genericCoordinateGroupGTS
+  GenericTorusSection.genericCoordinateFiniteGTS GenericTorusSection.genericScalarGroupGTS
 local instance triangularGroup (n : ℕ) : GrpObj (Unitriangular.object k n) :=
   Unitriangular.groupObject k n
 
@@ -266,10 +259,10 @@ theorem exists_diagonalKernel_laurent_group (hP : HopfIdeal.IsBorelCandidate k G
   let b := AffineFiniteCoordinate.basis (k := k) (NaiveOrthogonal.globalRing Q)
   let ρ := SchemeLinear.coordinateRepresentation k Q
   let χ := TriangularCharacters.character Q b c ρ ht
-  letI : ∀ i, IsMonHom (χ i) := TriangularCharacters.character_isMonHom Q b c ρ ht
-  letI := UnitCharacterImage.group Q χ
-  letI : IsDomain (UnitCharacterImage.algebra Q χ) := GenericTorusSection.algebra_isDomain Q c ht
-  letI := UnitCharacterImage.laurentGroup Q χ
+  letI : ∀ i, IsMonHom (χ i) := GenericTorusSection.genericCharacterGroupGTS Q c ht
+  letI := GenericTorusSection.genericImageGroupGTS Q c ht
+  letI := GenericTorusSection.genericDomainGTS Q c ht
+  letI := GenericTorusSection.genericLaurentGroupGTS Q c ht
   let q := UnitCharacterImage.projection Q χ
   letI : IsMonHom q := UnitCharacterImage.projection_group Q χ
   let e := UnitCharacterImage.laurentSchemeIso Q χ

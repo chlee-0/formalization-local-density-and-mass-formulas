@@ -1,4 +1,3 @@
-import LocalDensityMass.Geometry.Smoothening.QuadraticDualNumberTangent
 import LocalDensityMass.Foundations.OrthogonalGroups.OddRadicalStabilizerGroup
 
 /-! Identity fibres of the same fixed-vector quotient. Every quadratic derivative, the exact fixed-vector equation and both inverses remain. -/

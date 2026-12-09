@@ -1,14 +1,6 @@
 import LocalDensityMass.Foundations.Representations.SimpleSubspaceRepresentation
-import LocalDensityMass.Foundations.GroupSchemes.CommutatorImageLine
-import LocalDensityMass.Foundations.Representations.CommutatorCharacterTrivial
-import LocalDensityMass.Lattice.QuotientBorelConnectedWeights
-import LocalDensityMass.Foundations.FlagVarieties.Families.StabilizerClosed
-import LocalDensityMass.Lattice.QuotientBorelWeightTransport
-import LocalDensityMass.Lattice.QuotientBorelDerivedWeights
 import LocalDensityMass.Foundations.FlagVarieties.Families.DerivedGroup
-import LocalDensityMass.Foundations.FlagVarieties.Families.WordClosure
-import LocalDensityMass.Foundations.FlagVarieties.Families.Existence
-import LocalDensityMass.Geometry.Kernel.Quotients.QuotientKernelCentrality
+import LocalDensityMass.Lattice.RepresentationCharacterWeights
 
 /-! Whole-stable Borel subrepresentations and simple subspaces. -/
 noncomputable section

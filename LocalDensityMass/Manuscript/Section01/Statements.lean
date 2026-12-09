@@ -1,6 +1,5 @@
 import LocalDensityMass.Manuscript.Section05.ComponentGroupStructure
 import LocalDensityMass.Manuscript.Section05.ReducedKernelUnipotence
-import LocalDensityMass.Manuscript.Section05.ResidualProductMap
 import LocalDensityMass.Manuscript.Section08.ClosedDensityFormula
 
 /-! # Statements of §1 -/

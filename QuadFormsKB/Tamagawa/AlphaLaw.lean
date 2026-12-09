@@ -23,6 +23,7 @@ See Weil 1982, §3.4 [unverified]; Hanke 2004, §3, pp. 359–360 (the reduction
 Indices are 0-based.
 -/
 import QuadFormsKB.Tamagawa.AlphaLawIndex
+import QuadFormsKB.Tamagawa.LocalUnimodular
 
 open Matrix MulAction
 

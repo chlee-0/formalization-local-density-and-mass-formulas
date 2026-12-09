@@ -1,4 +1,6 @@
 import LocalDensityMass.Foundations.LocalFields.HenselianPrimeRoot
+import LocalDensityMass.Foundations.GroupSchemes.DyadicResidueIdentificationBasic
+import LocalDensityMass.Geometry.Smoothening.SmoothFiniteResiduePointLifting
 
 /-! The common finite field is realized in a constructed local finite
 etale complete DVR. Its primitive root lifts uniquely with exact scalar

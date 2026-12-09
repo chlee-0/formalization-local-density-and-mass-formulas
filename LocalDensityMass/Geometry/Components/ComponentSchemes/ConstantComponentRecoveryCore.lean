@@ -1,6 +1,7 @@
-import LocalDensityMass.Manuscript.Section04.ConstantComponentScheme
-import LocalDensityMass.Geometry.Components.KernelComparison.ResidualComponentSequenceCore
 import LocalDensityMass.Foundations.AffineGeometry.Points.AffineClosurePointLifts
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentFunctionReindex
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentResidueTestCoordinates
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentGaloisMorphismCore
 
 /-! A constant cover splits the invariant component algebra.
 All coefficients, Galois class fixedness and Hopf laws are constructed. -/

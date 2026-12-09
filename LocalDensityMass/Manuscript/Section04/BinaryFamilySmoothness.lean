@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.WallForm.LinearAlgebraWallBinaryFamily
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 /-! The principal-open scheme of lem3d, its structure map and its
 whole affine-line scalar fibres. -/

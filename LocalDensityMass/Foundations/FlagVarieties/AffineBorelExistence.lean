@@ -1,7 +1,6 @@
 import LocalDensityMass.Foundations.GroupSchemes.ConnectedGroupIrreducibleCore
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineClosedSubgroupCoordinates
 import LocalDensityMass.Geometry.Smoothening.AffineReducedFieldSmooth
-import LocalDensityMass.Geometry.Smoothening.SmoothFieldReduced
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelLift
 import Mathlib.GroupTheory.Solvable
 import Mathlib.RingTheory.Ideal.KrullsHeightTheorem

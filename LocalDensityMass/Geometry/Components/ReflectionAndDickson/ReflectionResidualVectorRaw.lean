@@ -1,5 +1,5 @@
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionResidualVectorNormCoefficient
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionResidualVectorBinding
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionResidualVectorLocalization
 
 /-! Whole residual-vector comparison on the raw parameter ring. -/
 noncomputable section

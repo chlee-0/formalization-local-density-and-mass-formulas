@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.RankFourRadical
+import LocalDensityMass.Geometry.Residual.ResidualImage
 import Mathlib.LinearAlgebra.QuadraticForm.IsometryEquiv
 
 /-! Integral isometries of the Q preserve h, canonical filtrations,

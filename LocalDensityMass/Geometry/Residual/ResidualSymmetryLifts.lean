@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.CharacteristicTwoSymmetry
+import LocalDensityMass.Geometry.Components.ReflectionAndDickson.FullResidualReflections
 
 /-! Every nonzero-norm residual direction has a unit-norm
 integral lift. Full symmetry points and product values are retained. -/

@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.LatticeTheory.ProjectiveConeNormalization
-import LocalDensityMass.Foundations.FlagVarieties.Orbits.ConeCoherence
+import LocalDensityMass.Foundations.FlagVarieties.Orbits.ConeAction
 
 /-! Same true Q_K coordinate-open normalization.
 The Away/Proj and semisimplicity gates are unchanged. -/

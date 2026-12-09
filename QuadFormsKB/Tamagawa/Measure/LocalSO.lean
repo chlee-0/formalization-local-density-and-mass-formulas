@@ -43,10 +43,9 @@ Apache-2.0); it is reproved here (self-contained, citing FLT).
 that $\alpha_v$ is the gauge-form volume $|\omega|_v(SO(L_v))$ is Weil's fibration (`fiberVolume_eq`), not a statement about
 $\mu_v$ (that needs the $p$-adic Leray functional of `LerayPadic.lean`).
 -/
-import QuadFormsKB.Tamagawa.LocalVolume
-import QuadFormsKB.Tamagawa.LatticeChangeNF
 import QuadFormsKB.Analysis.LocalFourierNF
 import QuadFormsKB.Tamagawa.Measure.UnitsBorel
+import QuadFormsKB.Tamagawa.LatticeChangeLocal
 import Mathlib.Topology.Algebra.ClopenNhdofOne
 import Mathlib.Analysis.Matrix.MeasurableSpace
 

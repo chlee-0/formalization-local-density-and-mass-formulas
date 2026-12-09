@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FiniteGroups.FiniteConstantGroupMap
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalIsoBasic
 
 /-! Entire affine scheme maps out of function schemes, constructed from
 rational point families. No group law on the family is required. -/

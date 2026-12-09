@@ -1,4 +1,7 @@
-import LocalDensityMass.Foundations.GroupCentres.SpecialFibreSmoothnessAndCentre
+import LocalDensityMass.Foundations.GroupCentres.FiniteExtensionWitnessSmoothnessAndCentre
+import LocalDensityMass.Foundations.GroupCentres.UVarietyProductSmoothnessAndCentre
+import LocalDensityMass.Foundations.GroupSchemes.RationalPiCounts
+import LocalDensityMass.Geometry.Components.OddComponents.OddComponentBetaSmoothnessAndCentre
 
 /-! The rational-point count from the special-fibre structure theorem.
 No numeric model,point-count certificate or physical volume exponent is supplied. -/

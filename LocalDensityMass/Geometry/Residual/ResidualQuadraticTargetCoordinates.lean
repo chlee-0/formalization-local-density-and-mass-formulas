@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticOrthogonalScheme
-import LocalDensityMass.Foundations.FiniteGroups.FiniteSupport
 import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-! COMPLETE canonical residual full/reduced coordinate declarations.

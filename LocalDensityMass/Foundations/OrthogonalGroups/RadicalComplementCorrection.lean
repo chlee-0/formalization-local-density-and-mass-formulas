@@ -1,5 +1,4 @@
-import LocalDensityMass.Foundations.Representations.FixedVectorMatrixLift
-import LocalDensityMass.Geometry.Smoothening.QuadraticTangentRank
+import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticOrthogonalCorrection
 
 /-! The normalized radical projector and its scalar splitting.
 An auxiliary bilinear pairing supplies a solver, never a replacement quadratic form. -/

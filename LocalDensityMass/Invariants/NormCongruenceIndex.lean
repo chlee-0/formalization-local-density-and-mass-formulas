@@ -1,6 +1,4 @@
-import LocalDensityMass.Geometry.Residual.ResidualLattice
 import LocalDensityMass.Lattice.JordanRanks
-import LocalDensityMass.Invariants.CanonicalInvariants
 import Mathlib.RingTheory.Length
 import Mathlib.FieldTheory.Perfect
 import Mathlib.LinearAlgebra.Isomorphisms

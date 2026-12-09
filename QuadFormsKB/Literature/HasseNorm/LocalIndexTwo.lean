@@ -38,7 +38,8 @@ times a square (`exists_global_mul_sq`). At infinite places multiplicativity was
 
 
 -/
-import QuadFormsKB.Literature.HasseNorm.Main
+import QuadFormsKB.Equiv.Hilbert
+import QuadFormsKB.Literature.HasseNorm.SecondInequality
 open Module NumberField IsDedekindDomain WithZero
 open scoped nonZeroDivisors
 set_option linter.unusedSectionVars false

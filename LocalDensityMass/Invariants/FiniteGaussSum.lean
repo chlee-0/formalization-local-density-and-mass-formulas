@@ -1,6 +1,3 @@
-import LocalDensityMass.Lattice.LocalLattice
-import LocalDensityMass.Lattice.LatticeIdeals
-import LocalDensityMass.Foundations.FlatDescent.ResidueScalars
 import LocalDensityMass.Invariants.NormIndexFormula
 import Mathlib.NumberTheory.LegendreSymbol.AddCharacter
 import Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality

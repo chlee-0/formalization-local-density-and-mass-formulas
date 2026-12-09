@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.LatticeTheory.IntegralFixedCoefficients
+import LocalDensityMass.Foundations.AffineGeometry.Points.UniversalPointBasic
+import LocalDensityMass.Geometry.Smoothening.GenericCotangentRank
 
 /-! The integral comparison differential: every naive tangent
 coefficient and the source dual's injection through the generic comparison. -/

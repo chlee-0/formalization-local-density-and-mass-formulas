@@ -22,6 +22,7 @@ conversely; so "$\pi \nmid N \iff$ unimodular" at every prime (`DVR.isLocalLevel
 **Depends on** `DVRUnimodular.lean`.
 -/
 import QuadFormsKB.LocalDensity.DVRUnimodular
+import QuadFormsKB.LocalDensity.Lemma32
 
 namespace QuadFormsKB.LocalDensity.DVR
 

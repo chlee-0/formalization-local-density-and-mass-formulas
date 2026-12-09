@@ -1,4 +1,6 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentCoordinateOperations
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentMultiplication
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentUnitInverse
 
 /-! Entire counit and antipode identities for same component operations.
 No identity or group-scheme certificate is assumed. -/

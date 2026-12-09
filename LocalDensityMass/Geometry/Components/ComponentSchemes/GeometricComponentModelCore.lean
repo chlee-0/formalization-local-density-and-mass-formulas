@@ -1,9 +1,7 @@
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalIsoBasic
 import LocalDensityMass.Foundations.FiniteGroups.AffineGlobalFiniteType
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGroupProductGeometry
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentPointGroup
 import LocalDensityMass.Foundations.FiniteGroups.FiniteFunctionPointLabelsCore
-import LocalDensityMass.Geometry.Components.ComponentSchemes.FiniteComponentIdempotents
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGeometricPointDetection
 
 /-! Split geometric component schemes constructed from the component

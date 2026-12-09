@@ -1,5 +1,4 @@
-import QuadFormsKB.Tamagawa.Measure.Weil.GnatAbstract
-import QuadFormsKB.Tamagawa.Measure.Weil.PDCentre
+import QuadFormsKB.Tamagawa.Measure.Weil.SL1Tamagawa
 
 /-!
 # Quaternion inputs for $G^\natural$: $\mathrm{SL}_1$ as $\ker\operatorname{nrd}$, $A_+$, signs, Eichler

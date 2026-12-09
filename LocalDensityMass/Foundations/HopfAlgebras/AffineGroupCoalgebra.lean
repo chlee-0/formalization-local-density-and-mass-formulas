@@ -1,6 +1,6 @@
-import LocalDensityMass.Foundations.Representations.AffineRegularPointRepresentation
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentAlgebraPointGroup
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateIdentity
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
 
 /-! Entire coalgebra laws extracted from an affine group, over the
 base ring. No point-detection or reducedness hypothesis is used. -/

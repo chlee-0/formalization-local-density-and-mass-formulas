@@ -1,4 +1,5 @@
 import LocalDensityMass.Lattice.StandardMonomialBasis
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.LocalizedStandardRepresentatives
 
 /-! Same principal base/entire preimage localization has a standard-monomial Basis/Free/Flat with the exact coordinate-map scalar action.
 The scheme basic-open/whole-preimage Gamma flatness transition is separate. -/

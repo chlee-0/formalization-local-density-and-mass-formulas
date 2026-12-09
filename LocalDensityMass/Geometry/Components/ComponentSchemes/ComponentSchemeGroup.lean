@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentAlgebraPointGroup
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentCoassociativity
 
 /-! Component-target group represented on all schemes over κ.
 Every algebraic group law is supplied by the retained operations. -/

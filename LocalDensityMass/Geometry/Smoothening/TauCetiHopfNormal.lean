@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.HopfAlgebras.TauCetiGammaPointNaturality
 import LocalDensityMass.Geometry.Smoothening.TauCetiHopfIdeal
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelBasic
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Normal.Basic
 
 /-! Whole subgroup ranges and normality of their Hopf ideals.

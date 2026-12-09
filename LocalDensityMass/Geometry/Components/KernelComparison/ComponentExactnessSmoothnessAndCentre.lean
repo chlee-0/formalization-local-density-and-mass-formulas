@@ -1,6 +1,6 @@
 import LocalDensityMass.Geometry.Components.KernelComparison.ComponentExactnessCore
 import LocalDensityMass.Geometry.Components.KernelComparison.ComponentSequenceSmoothnessAndCentre
-import LocalDensityMass.Foundations.Smoothness.ResidualProductMapSmoothness
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.ResidualReducedKernelUniversalSmoothness
 
 noncomputable section
 open CategoryTheory CategoryTheory.Limits AlgebraicGeometry MonoidalCategory Topology

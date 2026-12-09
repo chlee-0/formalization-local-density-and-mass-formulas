@@ -1,6 +1,6 @@
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineClosedSubgroupCoordinates
 import LocalDensityMass.Foundations.Representations.FiniteSubgroupScalarStabilizer
-import LocalDensityMass.Foundations.FlatDescent.InvariantAffineDescent
+import LocalDensityMass.Geometry.Kernel.IdentityComponent.KernelIdentityNormality
 
 /-! Finite coordinate/ideal spaces for same U⁰ in Gtilde⁰.
 Their entire translated-ideal equations detect unique all-scheme U⁰

@@ -1,6 +1,7 @@
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.CanonicalDicksonCoordinatesSmoothness
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.BinaryReflectionSection
 import LocalDensityMass.Manuscript.Section04.ReflectionCentrality
+import LocalDensityMass.Foundations.FiniteGroups.FiniteConstantGroupMap
 
 /-! The canonical even reflection products give a section of the same
 component arrow, through whole finite-function algebra maps. -/

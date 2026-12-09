@@ -1,6 +1,7 @@
 import LocalDensityMass.Geometry.Components.OddComponents.AuxiliaryPlaneTwist
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.IntegralReflectionPointBasic
 import LocalDensityMass.Foundations.OrthogonalGroups.PointIsometryBasic
+import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
 
 /-! The involution R = I - D in `lem:auxiliary-plane-twist` as an A-point
 of the naive orthogonal scheme of M = multiHyperbolicSum. It is the point

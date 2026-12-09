@@ -1,4 +1,6 @@
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.PolarKernelScalarExtension
+import LocalDensityMass.Foundations.OrthogonalGroups.RadicalTransvectionLift
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.PolarKernelScalarExtensionBasic
+import LocalDensityMass.Geometry.Residual.ResidualQuadraticTargetCoordinates
 
 /-! Same odd residual space has its whole receiving polar kernel
 equal to the normalized radical line, for every receiving extension field. -/

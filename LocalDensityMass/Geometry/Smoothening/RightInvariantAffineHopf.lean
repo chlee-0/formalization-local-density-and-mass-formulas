@@ -1,6 +1,5 @@
-import LocalDensityMass.Geometry.Smoothening.AffineHopfSubalgebraBasic
-import LocalDensityMass.Foundations.HopfAlgebras.RightInvariantAffineComultiplication
-import LocalDensityMass.Foundations.HopfAlgebras.AffineGroupCoalgebra
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.RightInvariantAffineCoordinates
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.RightInvariantAffineInverse
 
 /-! Whole Hopf laws of the same invariant algebra, reflected through its coordinate inclusion. No quotient, finite generation or reducedness is assumed. -/
 noncomputable section

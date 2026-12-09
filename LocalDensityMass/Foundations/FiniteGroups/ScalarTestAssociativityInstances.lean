@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FiniteGroups.SemilinearTestAssociativity
+import LocalDensityMass.Foundations.GroupSchemes.FunctionGroupRecovery
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry MonoidalCategory CartesianMonoidalCategory

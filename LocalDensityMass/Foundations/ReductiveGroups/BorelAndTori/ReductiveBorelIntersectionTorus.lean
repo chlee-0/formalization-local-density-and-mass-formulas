@@ -1,8 +1,6 @@
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelIntersectionReductiveKernel
-import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelTorusDictionary
 import LocalDensityMass.Foundations.ReductiveGroups.CentresAndRadicals.ReductiveCentreBorelIntersection
 import LocalDensityMass.Foundations.ReductiveGroups.CentresAndRadicals.GeometricCentreBasis
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.AffineKernelPairTensor
 
 /-! Identify the reduced identity component of the Borel intersection
 with the given maximal torus in characteristic two. -/

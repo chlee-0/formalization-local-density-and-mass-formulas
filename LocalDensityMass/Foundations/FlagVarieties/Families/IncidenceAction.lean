@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.Representations.IncidenceActionDescent
+import LocalDensityMass.Foundations.FlagVarieties.Charts.GraphIncidenceGlue
 
 /-! Restriction of same old whole regular action to same global incidence. -/
 noncomputable section

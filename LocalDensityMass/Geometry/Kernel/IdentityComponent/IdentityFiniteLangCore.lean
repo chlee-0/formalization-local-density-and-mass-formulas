@@ -1,7 +1,7 @@
 import LocalDensityMass.Geometry.Kernel.IdentityComponent.GeometricLangBaseChangeCore
-import LocalDensityMass.Geometry.Components.ComponentSchemes.GeometricComponentModelCore
 import LocalDensityMass.Geometry.Kernel.IdentityComponent.KernelIdentityOrbitKernel
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.KernelIdentitySmooth
+import LocalDensityMass.Foundations.FlatDescent.InvariantAffineDescent
+import LocalDensityMass.Geometry.Kernel.IdentityComponent.FiniteFieldLangLiftingCore
 
 /-! U0 Lang correction and restricted phi rational surjectivity
  over every finite receiving field, with scalar-fibre/group triangles. -/

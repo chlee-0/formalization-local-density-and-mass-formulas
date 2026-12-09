@@ -1,4 +1,28 @@
-import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateGroupEmbedding
+import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
+import Mathlib.Algebra.Divisibility.Prod
+import Mathlib.Algebra.GCDMonoid.IntegrallyClosed
+import Mathlib.AlgebraicGeometry.Geometrically.Integral
+import Mathlib.AlgebraicGeometry.Group.Smooth
+import Mathlib.AlgebraicGeometry.Modules.Tilde
+import Mathlib.Analysis.Normed.Module.FiniteDimension
+import Mathlib.Analysis.Normed.Unbundled.SpectralNorm
+import Mathlib.CategoryTheory.Monoidal.Cartesian.Grp
+import Mathlib.CategoryTheory.Monoidal.Subcategory
+import Mathlib.Data.Int.ConditionallyCompleteOrder
+import Mathlib.FieldTheory.Finite.Basic
+import Mathlib.LinearAlgebra.BilinearForm.Orthogonal
+import Mathlib.LinearAlgebra.Matrix.Rank
+import Mathlib.LinearAlgebra.QuadraticForm.Basis
+import Mathlib.LinearAlgebra.QuadraticForm.IsometryEquiv
+import Mathlib.LinearAlgebra.QuadraticForm.TensorProduct
+import Mathlib.LinearAlgebra.Quotient.Bilinear
+import Mathlib.NumberTheory.Padics.ProperSpace
+import Mathlib.NumberTheory.RamificationInertia.Unramified
+import Mathlib.RingTheory.AdicCompletion.Topology
+import Mathlib.RingTheory.DedekindDomain.AdicValuation
+import Mathlib.RingTheory.Flat.TorsionFree
+import Mathlib.RingTheory.Valuation.Integral
+import Mathlib.Topology.Algebra.Valued.LocallyCompact
 
 /-! Geometric unitriangular entries reflect to entire reduced coordinate algebras.
 The matrices are conjugates of the same universal coordinate representation. -/

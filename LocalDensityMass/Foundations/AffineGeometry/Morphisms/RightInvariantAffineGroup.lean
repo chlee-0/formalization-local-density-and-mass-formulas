@@ -1,5 +1,7 @@
 import LocalDensityMass.Geometry.Smoothening.RightInvariantAffineHopf
 import LocalDensityMass.Geometry.Smoothening.AffineHopfRepresentation
+import LocalDensityMass.Foundations.HopfAlgebras.RightInvariantAffineComultiplication
+import LocalDensityMass.Geometry.Smoothening.AffineHopfSubalgebraBasic
 
 /-! The same invariant affine candidate represents a group on every
 scheme test. These constructions assert no fppf quotient properties. -/

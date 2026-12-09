@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.Unipotence.FiniteAdditiveProductCoordinates
+import LocalDensityMass.Geometry.Smoothening.ProductGroupSchemes
 
 /-! A Ga factor in the categorical Ga product. All other
 coordinates are the group unit, including on nonreduced test schemes. -/

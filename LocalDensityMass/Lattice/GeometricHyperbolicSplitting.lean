@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Residual.ResidualSeparableLocus
+import LocalDensityMass.Foundations.OrthogonalGroups.EvenOrthogonalNormalFixedSpace
+import LocalDensityMass.Geometry.Residual.SymplecticGeneration
 
 /-! Hyperbolic planes for regular geometric characteristic-two forms.
 The quadratic form, both coordinate directions and the entire polar

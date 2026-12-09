@@ -1,6 +1,6 @@
 import LocalDensityMass.Geometry.Components.OddComponents.TwistIdentityLeftCoaction
 import LocalDensityMass.Geometry.Components.OddComponents.TwistLeftCoactionScalarAlgebra
-import LocalDensityMass.Geometry.Components.OddComponents.TwistLeftCoaction
+import LocalDensityMass.Geometry.Components.OddComponents.AuxiliaryPlaneTwist
 
 /-! Scalar extension of the identity quotient square. -/
 noncomputable section

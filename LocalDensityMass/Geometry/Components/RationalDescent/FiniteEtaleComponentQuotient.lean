@@ -1,4 +1,6 @@
 import LocalDensityMass.Geometry.Components.RationalDescent.FiniteEtaleComponentUniversal
+import LocalDensityMass.Foundations.FlatDescent.ResidueCoordinateDescent
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentProductScalarRecovery
 
 /-! Unique finite-etale algebra factors for same descended source
 comparison. Geometric splitting and invariant descent are constructed internally. -/

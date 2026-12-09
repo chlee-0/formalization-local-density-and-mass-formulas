@@ -1,5 +1,6 @@
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ProjectiveOrbitSliceTriple
 import LocalDensityMass.Foundations.GroupSchemes.ProjectiveTargetGlue
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ProjectiveOrbitSliceTripleIntersection
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ProjectiveOrbitSliceTripleTransition
 
 /-! Gluing datum for the orbit slices, retaining their old charts. -/
 noncomputable section

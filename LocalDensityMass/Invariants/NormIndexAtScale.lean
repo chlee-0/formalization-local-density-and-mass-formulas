@@ -1,5 +1,3 @@
-import LocalDensityMass.Invariants.NormIndexFormula
-import LocalDensityMass.Foundations.LatticeTheory.ModularIteration
 import LocalDensityMass.Invariants.NormIndexGap
 
 /-! Norm indices on the initial prefix and at occurring scales. -/

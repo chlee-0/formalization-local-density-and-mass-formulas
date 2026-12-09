@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Smoothening.IdentityAugmentationCotangent
+import LocalDensityMass.Foundations.CotangentTheory.IdentityDifferentialLength
 
 /-! Identity differential ranges across saturated divided-coordinate steps.
 Polynomial quotient coordinates generate the successor; multiplying its identity

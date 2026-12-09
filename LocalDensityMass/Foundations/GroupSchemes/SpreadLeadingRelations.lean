@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.LocalizedPolynomialCoordinates
+import LocalDensityMass.Foundations.GroupSchemes.GenericLeadingRelations
 
 /-! ONE denominator combines the whole generic-kernel annihilator with
 all selected relation coefficients and leading inverses. True localized

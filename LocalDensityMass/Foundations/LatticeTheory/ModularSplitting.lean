@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.OrthogonalGroups.OrthogonalDecomposition
+import LocalDensityMass.Lattice.ModularLattice
 import Mathlib.LinearAlgebra.Dimension.Constructions
 
 /-! Integral splitting of a modular block whose scale divides all

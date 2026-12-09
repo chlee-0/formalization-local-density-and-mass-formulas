@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Components.RationalDescent.FieldSchemeComponentQuotient
+import LocalDensityMass.Foundations.FlatDescent.ScalarFiberTestPoints
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentClosureScalarBridge
 
 /-! Identity and tower coherence of the right scalar coordinates.
 Tensor equivalences retain entire maps, inclusions and field scalars.

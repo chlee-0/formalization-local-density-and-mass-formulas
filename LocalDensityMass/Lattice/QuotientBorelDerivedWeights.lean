@@ -1,8 +1,6 @@
 import LocalDensityMass.Foundations.Representations.RepresentationRestriction
 import LocalDensityMass.Foundations.FlagVarieties.Families.DerivedGroup
-import LocalDensityMass.Foundations.FlagVarieties.Families.WordClosure
-import LocalDensityMass.Foundations.FlagVarieties.Families.Existence
-import LocalDensityMass.Geometry.Kernel.Quotients.QuotientKernelCentrality
+import LocalDensityMass.Lattice.RepresentationCharacterWeights
 
 /-! Restriction and finite whole character eigenspaces on same
 Borel commutator quotient. No commutative branch is assumed. -/

@@ -1,9 +1,4 @@
 import LocalDensityMass.Invariants.NormIndexFormula
-import LocalDensityMass.Foundations.LatticeTheory.ModularIteration
-import LocalDensityMass.Lattice.JordanRanks
-import LocalDensityMass.Foundations.OrthogonalGroups.RadicalInvariants
-import LocalDensityMass.Lattice.OrthogonalSums
-import LocalDensityMass.Lattice.ScalarWeightFormula
 import Mathlib.Data.ENat.Lattice
 
 /-! Defect-free Jordan-gap norm and index formulas (manuscript lines

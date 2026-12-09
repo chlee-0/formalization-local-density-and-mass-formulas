@@ -1,5 +1,5 @@
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.KernelIdentitySmooth
 import LocalDensityMass.Foundations.FiniteGroups.FiniteFieldPointSupportCore
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.ResidualReducedKernelGroup
 
 /-! Same U finite receiving-field points/algebraic-field support
 and finite order. Odd-prime exclusion/unipotence remain separate obligations. -/

@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupKernelUnitPoint
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelBasic
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGroupUnitDimension
 
 /-! The additive dimension formula for the whole group kernel.

@@ -19,6 +19,7 @@ $M = (D\otimes\mathbb A)^\times\times(D\otimes\mathbb A)^\times$), $P = G^\natur
 See Weil 1982, §3.7, p. 65 [unverified page]; §2.4, p. 23 ($G_k\subset G_{\mathbb A}$).
 -/
 import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqLocal
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatSquare
 
 open Matrix Quaternion NumberField NumberField.InfinitePlace NumberField.mixedEmbedding IsDedekindDomain Topology
   Filter

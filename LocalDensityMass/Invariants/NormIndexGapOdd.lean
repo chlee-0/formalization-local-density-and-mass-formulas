@@ -1,9 +1,4 @@
 import LocalDensityMass.Invariants.NormIndexGap
-import LocalDensityMass.Foundations.LatticeTheory.FundamentalGap
-import LocalDensityMass.Lattice.JordanRanks
-import LocalDensityMass.Invariants.QuadraticDefect
-import LocalDensityMass.Foundations.LocalFields.SignedValuation
-import LocalDensityMass.Foundations.GroupSchemes.SquareApproximation
 import Mathlib.Order.SuccPred.Archimedean
 
 /-! The upper weight bounds and the odd norm-index gap minimum. The bounds

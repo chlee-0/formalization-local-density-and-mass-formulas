@@ -1,6 +1,4 @@
 import LocalDensityMass.Foundations.LatticeTheory.ProjectiveConeNormalization
-import LocalDensityMass.Foundations.GroupSchemes.ProjectiveDomainRestriction
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalIsoBasic
 
 /-! Whole old source-chart recovery, using same localization
 iso and both Gamma-Spec maps over the base. -/

@@ -1,4 +1,4 @@
-import LocalDensityMass.Invariants.CanonicalInvariants
+import LocalDensityMass.Foundations.LocalFields.IdealValuation
 import Mathlib.LinearAlgebra.Basis.Defs
 import Mathlib.Tactic.LinearCombination
 

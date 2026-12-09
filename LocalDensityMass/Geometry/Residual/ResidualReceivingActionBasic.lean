@@ -1,7 +1,5 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.ResidueQuadraticProjectionBasic
 import LocalDensityMass.Geometry.Residual.ResidualTensorActionBasic
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentResidueRingBasic
-import LocalDensityMass.Foundations.Representations.TensorActionScalarChangeBasic
 import LocalDensityMass.Foundations.FlatDescent.TerminalResidueScalarDiagrams
 
 /-! Same receiving quotient action, entire Q and both whole projection squares. -/

@@ -1,5 +1,4 @@
-import LocalDensityMass.Foundations.GroupSchemes.ProjectiveSymmetricDegrees
-import LocalDensityMass.Foundations.Representations.RepresentationProjectiveOrbit
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.ProjectiveSymmetricCoordinates
 
 /-! Pullbacks of represented linear actions on the scalar extension of the same
 dual symmetric algebra. This is an algebraic action prerequisite, not a Proj action. -/

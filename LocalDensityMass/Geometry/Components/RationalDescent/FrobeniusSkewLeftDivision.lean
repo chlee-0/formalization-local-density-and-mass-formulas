@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Components.RationalDescent.FrobeniusSkewRightDivision
+import LocalDensityMass.Geometry.Components.RationalDescent.FrobeniusSkewDegree
 import Mathlib.FieldTheory.Perfect
 
 /-! Opposite division f=g*q+r over a perfect field, for the same skew

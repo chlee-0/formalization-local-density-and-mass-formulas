@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.LangPointCorrection
+import LocalDensityMass.Foundations.FlatDescent.RationalTargetPointDescent
+import LocalDensityMass.Foundations.Representations.FiniteRepresentationFixedPoints
 
 /-! Rational SOURCE fixed-point descent and Pi kernel correction.
 Lang surjectivity remains an explicit separate obligation. -/

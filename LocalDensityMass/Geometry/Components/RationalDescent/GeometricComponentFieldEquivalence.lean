@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Components.ComponentSchemes.ClopenComponentEquivalence
+import LocalDensityMass.Foundations.FlatDescent.GeometricIdempotentDescent
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ClopenComponentEquivalenceCore
 
 /-! Prime-comap connected-component equivalence after arbitrary extension
 of an algebraically closed base. Field prime surjectivity/noetherian finite

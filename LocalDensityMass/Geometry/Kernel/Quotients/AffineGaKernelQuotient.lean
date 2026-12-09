@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.FlatDescent.AffineGroupQuotientDescent
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupKernelFactorPullback
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupKernelPair
 import LocalDensityMass.Foundations.Unipotence.LeadingLayerAdditiveEmbedding
 
 /-! The supplied Ga character descends through its whole-kernel cover.

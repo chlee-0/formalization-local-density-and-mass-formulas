@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.LocalFields.GenericLocalDVR
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentResidueGroup
 import Mathlib.AlgebraicGeometry.Stalk
 import Mathlib.AlgebraicGeometry.Morphisms.ClosedImmersion
 import Mathlib.RingTheory.EssentialFiniteness

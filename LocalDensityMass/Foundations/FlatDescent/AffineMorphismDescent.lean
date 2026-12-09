@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.FlatDescent.AffineRegularFunctionDescent
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.AffineFaithfulFlatReflection
 
 /-! Whole affine morphism descent along the same faithfully flat map.

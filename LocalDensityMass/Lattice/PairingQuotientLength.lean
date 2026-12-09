@@ -1,5 +1,4 @@
-import LocalDensityMass.Foundations.CommutativeAlgebra.NormStepLengths
-import LocalDensityMass.Invariants.NormCongruenceIndex
+import LocalDensityMass.Lattice.JordanRanks
 
 noncomputable section
 namespace LocalDensityMass.BasedLattice

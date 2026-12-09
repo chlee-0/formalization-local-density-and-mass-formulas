@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.GroupSchemes.ConnectedCommutatorWordClosure
-import LocalDensityMass.Foundations.GroupSchemes.CommutatorWordOperations
 
 /-! Whole quotient-coordinate lifting and injective tensor tests for
 same commutator closure. No point-surjectivity is supplied. -/

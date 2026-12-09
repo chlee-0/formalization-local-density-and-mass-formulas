@@ -1,6 +1,5 @@
 import LocalDensityMass.Foundations.GroupSchemes.ConnectedCommutatorWordClosure
 import LocalDensityMass.Foundations.FlagVarieties.Families.Existence
-import LocalDensityMass.Geometry.Kernel.Quotients.QuotientKernelCentrality
 
 /-! Finite stabilization of commutator-word kernels on the same
 chosen Borel of true Q_K. No commutative-case or geometric certificate input. -/

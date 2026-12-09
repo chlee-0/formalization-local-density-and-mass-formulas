@@ -1,7 +1,5 @@
 import LocalDensityMass.Foundations.GroupCentres.AffineCenter
 import LocalDensityMass.Geometry.Kernel.IdentityComponent.KernelIdentityCore
-import LocalDensityMass.Foundations.FlatDescent.AffineFieldFlatness
-import LocalDensityMass.Foundations.GroupCentres.AffineGroupCenter
 
 /-! The splitting of the unipotent kernel group-centre equations on same residue field U⁰.
 The whole quotient and closed inclusion are constructed. Group structure,

@@ -1,5 +1,6 @@
 import LocalDensityMass.Invariants.HyperbolicEmptyExtension
 import LocalDensityMass.Invariants.HyperbolicLastPlaneReducedKernelLift
+import LocalDensityMass.Invariants.HyperbolicReducedKernelIso
 
 /-!
 The restriction in Lemma 7.8 is iterated in Lemma 7.9 to give the ordered

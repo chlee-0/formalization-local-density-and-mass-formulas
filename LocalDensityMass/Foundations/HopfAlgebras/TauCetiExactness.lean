@@ -1,7 +1,6 @@
 import LocalDensityMass.Geometry.Kernel.Quotients.TauCetiInvariantKernelComparison
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinatePointEquiv
 import LocalDensityMass.Geometry.Smoothening.AffineReducedFieldSmooth
-import LocalDensityMass.Geometry.Smoothening.SmoothFieldReduced
 import TauCeti.RingTheory.TensorProduct.Reduced
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.Coinvariants.Exactness
 

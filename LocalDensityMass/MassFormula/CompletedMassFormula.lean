@@ -1,6 +1,6 @@
 import LocalDensityMass.MassFormula.LocalDensityBridge
 import LocalDensityMass.MassFormula.FinitePlaceDyadicFormula
-import LocalDensityMass.MassFormula.FinitePlaceOddFormula
+import LocalDensityMass.MassFormula.PlaceResidueCharacteristic
 
 noncomputable section
 

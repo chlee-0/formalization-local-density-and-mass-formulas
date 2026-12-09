@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.LinearAlgebra.IdentityDualMatrix
+import LocalDensityMass.Foundations.LatticeTheory.IntegralFixedCoefficients
 import Mathlib.Algebra.Module.Submodule.Equiv
 
 /-! The fixed matrices as a basis of the integral source dual image.

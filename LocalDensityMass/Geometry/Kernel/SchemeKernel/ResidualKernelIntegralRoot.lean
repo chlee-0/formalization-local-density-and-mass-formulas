@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FiniteGroups.PrimeRootResidueRealization
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.ResidualKernelPrimeField
 
 /-! Same geometric U point and its primitive scalar root have ONE constructed
 local unramified complete DVR realization with unique exact-order scalar lift.

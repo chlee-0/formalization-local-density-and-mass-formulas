@@ -1,4 +1,7 @@
 import LocalDensityMass.Foundations.FlatDescent.FiniteTensorMatrices
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineCoordinateIdentity
+import LocalDensityMass.Foundations.AffineGeometry.Points.AffineGroupPointProductTest
+import LocalDensityMass.Foundations.Representations.SchemeLinearRepresentation
 
 /-! The coordinate tensor-power construction is a GL group
 scheme morphism. Both inverse arrays and every scheme/algebra test retain

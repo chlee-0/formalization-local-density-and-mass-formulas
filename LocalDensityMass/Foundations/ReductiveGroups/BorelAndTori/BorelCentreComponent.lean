@@ -1,7 +1,6 @@
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.NilpotentBorelInduction
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.BorelTorusComparison
 import LocalDensityMass.Foundations.ReductiveGroups.CentresAndRadicals.CentreIdeal
-import LocalDensityMass.Foundations.ReductiveGroups.CentresAndRadicals.SpecHopfGroup
 import LocalDensityMass.Foundations.GroupCentres.ZeroCenterCommutator
 import TauCeti.Algebra.AlgebraicGroup.Center.Reduced
 import TauCeti.Algebra.AlgebraicGroup.HopfIdeal.IdentityComponent

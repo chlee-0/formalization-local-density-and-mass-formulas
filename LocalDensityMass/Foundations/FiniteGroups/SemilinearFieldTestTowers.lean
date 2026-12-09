@@ -1,4 +1,6 @@
-import LocalDensityMass.Foundations.FiniteGroups.SemilinearTestAssociativityScheme
+import LocalDensityMass.Foundations.FiniteGroups.SemilinearTestGroups
+import LocalDensityMass.Foundations.FlatDescent.SemilinearTensorTowers
+import LocalDensityMass.Geometry.Components.RationalDescent.ComponentFieldTowerGroup
 
 /-! Field restriction and scalar twists on every test. Whole point groups
 are compared through test isomorphisms and entire projections. -/

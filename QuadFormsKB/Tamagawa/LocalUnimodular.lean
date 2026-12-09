@@ -19,7 +19,7 @@ Artin, *Geometric Algebra*, Ch. III [unverified]).
 * `modRatio_mul`, `modRatio_eq_one_of_involution`, **`modRatio_eq_one`** ($\Delta \equiv 1$ on $O(Q')(F_\mathfrak p)$);
 * **`locWeightInvariant_local`**: `LocWeightInvariant` at every prime, with no global hypothesis.
 -/
-import QuadFormsKB.Tamagawa.LocalOrbitalBad
+import QuadFormsKB.Tamagawa.OrbitOpenness
 
 open Matrix MulAction
 

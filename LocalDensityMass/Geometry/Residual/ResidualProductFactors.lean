@@ -1,5 +1,3 @@
-import LocalDensityMass.LocalDensity.Dyadic.DensityResidualNormalized
-import LocalDensityMass.Geometry.Residual.ResidualProductBasic
 import LocalDensityMass.Geometry.Residual.FiniteQuadraticOrdersCriterion
 
 noncomputable section

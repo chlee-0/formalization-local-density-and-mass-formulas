@@ -1,4 +1,3 @@
-import LocalDensityMass.Lattice.LocalLattice
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.WholeRhoFibre
 
 /-! The first congruence quotient and its Cho residue points. -/

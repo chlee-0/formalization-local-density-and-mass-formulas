@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.GroupCentres.CenterScalarBaseChange
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGroupUnitDimension
+import LocalDensityMass.Foundations.GroupCentres.AffineGroupCenterGroup
 
 /-! Dimension of the whole centre under field scalar extension.
 The group point supplies the rational anchor. No smoothness,

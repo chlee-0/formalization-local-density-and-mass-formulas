@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.FlatDescent.OpenPullbackCoherence
+import LocalDensityMass.Foundations.FlagVarieties.GraphSheafChartCocycle
 
 /-! The same whole carrier square discharges the old atlas localization tests. -/
 noncomputable section

@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Residual.EvenResidualIdentityActors
+import LocalDensityMass.Foundations.OrthogonalGroups.UnitQuadraticSymmetry
 
 /-! The H0 kills normal unitriangular images. Even normality
 uses only constructed two-symmetry actor lifts; odd projections retain their

@@ -1,8 +1,8 @@
 import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.AmbientCoordinateHaar
 import LocalDensityMass.Invariants.ScalarHaarModulus
-import LocalDensityMass.Foundations.LocalFields.FiniteExtension
 import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.GramDensityStabilization
 import LocalDensityMass.LocalDensity.Odd.GramTransverseProductIndex
+import LocalDensityMass.LocalDensity.Dyadic.Density
 import Mathlib.LinearAlgebra.Matrix.StdBasis
 import Mathlib.Topology.Algebra.Module.Equiv.Pi
 

@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.Unipotence.AffineVerschiebungNaturality
 import LocalDensityMass.Foundations.Unipotence.WittTwoAdditiveSubgroup
+import LocalDensityMass.Foundations.HopfAlgebras.AffinePrimitiveAdditiveMap
 
 /-! Witt comultiplication and its canonical diagonal obstruction.
 Only the BASE is perfect of characteristic two. No reducedness, exponent,

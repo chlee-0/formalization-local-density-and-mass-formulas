@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Families.AffineQuotientFrames
 import LocalDensityMass.Geometry.Kernel.Quotients.QuotientPivotKernel
+import LocalDensityMass.Foundations.FlagVarieties.Charts.FlagGraphChart
 
 /-! Quotient kernel pivots and source-frame converse at every rank. -/
 noncomputable section

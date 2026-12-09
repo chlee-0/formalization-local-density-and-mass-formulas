@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.GroupSchemes.ProjectiveDomainOverlap
 import LocalDensityMass.Foundations.FlagVarieties.Charts.ChartOpen
+import LocalDensityMass.Foundations.FlagVarieties.Charts.ChartTransition
 
 /-! Exact same Borel source-overlap restrictions and transition. -/
 noncomputable section

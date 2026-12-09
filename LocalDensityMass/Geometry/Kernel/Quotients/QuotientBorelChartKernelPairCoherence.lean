@@ -1,8 +1,5 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.ProjectiveChartKernelPairCoherence
 import LocalDensityMass.Geometry.Kernel.Quotients.QuotientBorelChartKernelPairOverlap
-import LocalDensityMass.Geometry.Kernel.Quotients.QuotientBorelChartKernelPair
-import LocalDensityMass.Foundations.FlagVarieties.Charts.DomainOverlap
-import LocalDensityMass.Foundations.FlagVarieties.Families.LineCharacter
 
 /-! Coherence on the triple intersection of same source opens.
 The Away/Proj and semisimplicity gates are unchanged. -/

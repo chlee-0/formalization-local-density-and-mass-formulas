@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.AffineAugmentationKernel
 import LocalDensityMass.Geometry.Kernel.Quotients.KernelIdentityInvariantFinitePieces
+import LocalDensityMass.Geometry.Kernel.Quotients.KernelIdentityInvariantKernel
 
 /-! Entire invariant projection fibre ideal and its finite Hopf
 piece stabilization. This is ideal/kernel stabilization, not finite

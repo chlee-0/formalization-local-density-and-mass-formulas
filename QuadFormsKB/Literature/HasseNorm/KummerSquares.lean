@@ -11,6 +11,7 @@
 
 -/
 import QuadFormsKB.Literature.HasseNorm.TChoice
+import QuadFormsKB.Literature.HasseNorm.Infinite
 
 open Module NumberField IsDedekindDomain WithZero
 open scoped nonZeroDivisors TensorProduct

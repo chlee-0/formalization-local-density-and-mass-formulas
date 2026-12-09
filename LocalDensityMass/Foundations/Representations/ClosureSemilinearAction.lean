@@ -1,4 +1,5 @@
-import LocalDensityMass.Foundations.AffineGeometry.Points.FixedIntegralPoints
+import LocalDensityMass.Foundations.FiniteGroups.IntegralSemilinearPoints
+import LocalDensityMass.Foundations.Representations.SemilinearPointAction
 
 /-! Whole semilinear points agree with the old-closure action.
 Compatible field scalars give class equivariance and finite restriction. -/

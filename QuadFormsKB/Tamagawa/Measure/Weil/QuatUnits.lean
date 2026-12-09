@@ -1,4 +1,5 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.Ideles
+import QuadFormsKB.Tamagawa.Measure.Weil.GLScaling
 
 /-!
 # The unit group $(\mathbb H\otimes\mathbb A)^\times$

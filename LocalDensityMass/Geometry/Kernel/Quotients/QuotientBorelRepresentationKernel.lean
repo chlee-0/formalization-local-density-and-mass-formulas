@@ -1,6 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Families.FlagStabilizer
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelLift
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.SolvableRepresentationKernel
+import LocalDensityMass.Foundations.FlagVarieties.Families.Line
 
 /-! The same Chevalley representation need not be faithful. Its
 entire kernel is a closed subgroup of same Borel; its point

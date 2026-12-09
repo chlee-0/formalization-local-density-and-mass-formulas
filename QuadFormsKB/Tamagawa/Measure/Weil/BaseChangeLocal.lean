@@ -1,5 +1,4 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.BaseChangeQuat
-import QuadFormsKB.Tamagawa.Measure.Weil.SL2Approx
 /-!
 # Place-by-place base change for finite adeles
 For a finite extension $K/k$ of number fields, the idempotents $e_v\in\mathbb A_{k,f}$ ($1$ at $v$, $0$ elsewhere) are

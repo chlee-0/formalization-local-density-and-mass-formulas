@@ -1,5 +1,4 @@
 import LocalDensityMass.LocalDensity.Dyadic.VolumeComparison.CylinderAlgebraicChart
-import LocalDensityMass.Foundations.AffineGeometry.Points.UniversalPointEvaluation
 
 /-! Forward coordinates in the localized Cho cylinder. -/
 

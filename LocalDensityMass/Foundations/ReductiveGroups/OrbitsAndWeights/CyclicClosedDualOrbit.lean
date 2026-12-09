@@ -242,29 +242,28 @@ theorem exists_cyclic_projected_covector_closedOrbit
     (hBT : B ≤ HopfIdeal.kerOfSurjective π hπ)
     (m : M) (hm : Module.IsUnimodular k m)
     (hline : (k ∙ m).stabilizerHopfIdeal G = B) :
-    let W := cyclicSubcomodule (k := k) (H := G) m
-    let _ : AddCommGroup W := Module.addCommMonoidToAddCommGroup k
-    let _ : Module.Finite k W := cyclicSubcomodule_finite (H := G) m
-    let w := cyclicVector (k := k) (H := G) m
-    let hw := cyclicVector_isUnimodular (H := G) m hm
-    ∃ (σ : X →* Multiplicative ℤ) (i : X) (a : W) (ha : Module.IsUnimodular k a)
-        (x : closedPoints (projectiveOrbitScheme (H := G) w hw))
-        (θ : Module.Dual k W) (hf : Module.IsUnimodular k (θ.comp (proj i))),
-      Set.InjOn (fun χ => (σ χ).toAdd) (activeWeights (V := W) π.toCoalgHom : Set X) ∧
-      a ∈ DiagonalizableGroup.weightSpace W π.toCoalgHom i ∧
-      x ∈ fixedClosedPoints G w hw (HopfIdeal.kerOfSurjective π hπ) ∧
-      projectiveOrbitι (H := G) w hw x.val = orbit a ha unitPoint ∧
+    ∃ (σ : X →* Multiplicative ℤ) (i : X) (a : cyclicSubcomodule (k := k) (H := G) m)
+        (ha : Module.IsUnimodular k a)
+        (x : closedPoints (projectiveOrbitScheme (H := G) (cyclicVector (k := k) (H := G) m)
+          (cyclicVector_isUnimodular (H := G) m hm)))
+        (θ : Module.Dual k (cyclicSubcomodule (k := k) (H := G) m))
+        (hf : Module.IsUnimodular k (θ.comp (proj i))),
+      Set.InjOn (fun χ => (σ χ).toAdd)
+        (activeWeights (V := cyclicSubcomodule (k := k) (H := G) m) π.toCoalgHom : Set X) ∧
+      a ∈ DiagonalizableGroup.weightSpace (cyclicSubcomodule (k := k) (H := G) m)
+        π.toCoalgHom i ∧
+      x ∈ fixedClosedPoints G (cyclicVector (k := k) (H := G) m)
+        (cyclicVector_isUnimodular (H := G) m hm) (HopfIdeal.kerOfSurjective π hπ) ∧
+      projectiveOrbitι (H := G) (cyclicVector (k := k) (H := G) m)
+        (cyclicVector_isUnimodular (H := G) m hm) x.val = orbit a ha unitPoint ∧
       θ a ≠ 0 ∧ IsClosed (Set.range (orbit (θ.comp (proj i)) hf)) := by
-  let W := cyclicSubcomodule (k := k) (H := G) m
-  letI : AddCommGroup W := Module.addCommMonoidToAddCommGroup k
-  letI : Module.Finite k W := cyclicSubcomodule_finite (H := G) m
-  let w : W := cyclicVector (k := k) (H := G) m
-  let hw : Module.IsUnimodular k w := cyclicVector_isUnimodular (H := G) m hm
-  have hWline : (k ∙ w).stabilizerHopfIdeal G = B :=
+  have hWline : (k ∙ (cyclicVector (k := k) (H := G) m)).stabilizerHopfIdeal G = B :=
     (cyclicVector_stabilizer (H := G) m).trans hline
   have hWspan : Submodule.span k (Set.range fun g : P =>
-      basePointsRepresentation (R := k) (H := G) W g w) = ⊤ :=
+      basePointsRepresentation (R := k) (H := G) (cyclicSubcomodule (k := k) (H := G) m) g
+        (cyclicVector (k := k) (H := G) m)) = ⊤ :=
     cyclicVector_spans (H := G) m
-  exact exists_projected_covector_closedOrbit_of_span G π hπ hG hT B hB hBT w hw hWline hWspan
+  exact exists_projected_covector_closedOrbit_of_span G π hπ hG hT B hB hBT
+    (cyclicVector (k := k) (H := G) m) (cyclicVector_isUnimodular (H := G) m hm) hWline hWspan
 
 end LocalDensityMass.Foundations.ReductiveGroups.Milne1761.CyclicClosedDualOrbit

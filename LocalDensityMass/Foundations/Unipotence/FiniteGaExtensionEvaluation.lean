@@ -1,6 +1,7 @@
 import LocalDensityMass.Foundations.Unipotence.AffineCocycleGlobalEvaluation
 import LocalDensityMass.Foundations.Unipotence.FiniteGaExtensionCocycle
-import LocalDensityMass.Foundations.Unipotence.PolynomialCocycleWittPullback
+import LocalDensityMass.Foundations.Unipotence.PolynomialCocycleEvaluation
+import LocalDensityMass.Foundations.Unipotence.WittTwoAdditiveSubgroup
 
 /-! Finite-H section cocycle evaluation on every scheme. The negative
 polynomial matches the law y+w-f, without a receiving field premise. -/

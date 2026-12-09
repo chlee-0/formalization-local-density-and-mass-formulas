@@ -1,4 +1,5 @@
 import LocalDensityMass.Invariants.PolynomialLeadingExponents
+import LocalDensityMass.Foundations.CommutativeAlgebra.GenericPolynomialRelations
 
 /-! Leading-relation cancellation and finite whole-generic-ideal witnesses
 for the same polynomial presentation. One scalar clears all selected coefficients

@@ -12,7 +12,9 @@
 
 See Weil 1982, §2.3 (measures on $F_\infty^\times$) [unverified page].
 -/
-import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqPD
+import QuadFormsKB.Tamagawa.Measure.Weil.IdeleClassVolume
+import QuadFormsKB.Tamagawa.TernaryCovolNF
+import QuadFormsKB.Tamagawa.TernarySOMassNF
 
 open MeasureTheory Measure Set Function Topology NumberField NumberField.InfinitePlace NumberField.mixedEmbedding
   IsDedekindDomain

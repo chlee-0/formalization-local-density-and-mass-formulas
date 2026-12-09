@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.GroupSchemes.ProjectiveSaturatedTranslations
 import LocalDensityMass.Foundations.FlatDescent.ProjectiveScalarGeometry
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ConstructibleOrbitOpen
 import Mathlib.AlgebraicGeometry.Geometrically.Reduced
 
 /-! Whole regular restriction of the same saturated cone action to its locally closed image. No flatness or quotient premise is supplied. -/

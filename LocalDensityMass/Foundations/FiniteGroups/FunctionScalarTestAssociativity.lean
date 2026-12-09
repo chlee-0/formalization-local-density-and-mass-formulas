@@ -1,4 +1,6 @@
 import LocalDensityMass.Foundations.FiniteGroups.ScalarTestAssociativityInstances
+import LocalDensityMass.Foundations.FiniteGroups.SemilinearTestAssociativity
+import LocalDensityMass.Foundations.FiniteGroups.SemilinearTestCoherenceScheme
 
 noncomputable section
 open CategoryTheory AlgebraicGeometry MonoidalCategory CartesianMonoidalCategory

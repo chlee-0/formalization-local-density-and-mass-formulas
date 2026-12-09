@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.GraphAtlasQuotient
+import LocalDensityMass.Foundations.FlagVarieties.SubspaceGraphSheaf
 
 /-! Families in one affine pivot chart. The pivot hypothesis is explicit;
 this file does not assert that these charts cover every locally split family. -/

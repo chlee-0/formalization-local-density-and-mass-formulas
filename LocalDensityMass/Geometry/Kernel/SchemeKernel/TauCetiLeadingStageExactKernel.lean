@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Kernel.SchemeKernel.TauCetiSubgroupKernel
-import LocalDensityMass.Foundations.HopfAlgebras.TauCetiGammaPointsInitial
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.ClosedFieldInvariantQuotient
 
 /-! The same whole stage supplies the normal ideal and coinvariants.

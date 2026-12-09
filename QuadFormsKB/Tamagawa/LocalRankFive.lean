@@ -29,7 +29,7 @@ Indices are 0-based. Over $\mathbb Q_p$ the same theorem is `RankFive.isotropic_
 -/
 import QuadFormsKB.Tamagawa.EichlerNorm
 import QuadFormsKB.Tamagawa.SquareClassDuality
-import QuadFormsKB.Literature.LocalGlobal.FieldGeneral
+import QuadFormsKB.Literature.LocalGlobal.HasseMinkowskiFour
 
 open NumberField IsDedekindDomain Quaternion
 

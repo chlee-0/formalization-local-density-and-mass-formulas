@@ -1,4 +1,5 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.QuatTamagawa
+import QuadFormsKB.Tamagawa.Measure.Weil.IdeleChart
 
 /-!
 # Chart lemmas without finiteness hypotheses, and as equalities of measures

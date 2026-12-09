@@ -1,5 +1,4 @@
-import LocalDensityMass.Lattice.UnramifiedLatticeBasic
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionOpen
+import LocalDensityMass.Lattice.UnramifiedLatticeBaseChange
 
 /-! Complete basis matrix and exact unsaturated tensor-image formulation. -/
 noncomputable section

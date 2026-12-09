@@ -1,4 +1,3 @@
-import LocalDensityMass.Geometry.Components.RationalDescent.AffineCenterElementaryFrobenius
 import LocalDensityMass.Foundations.Representations.CharacterImageClosed
 import LocalDensityMass.Foundations.GroupCentres.AffineCenterElementaryCharacterProduct
 

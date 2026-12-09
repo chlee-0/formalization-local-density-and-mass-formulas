@@ -1,4 +1,6 @@
 import LocalDensityMass.Foundations.CommutativeAlgebra.PolynomialVariableFiltration
+import LocalDensityMass.Foundations.LocalFields.AdicParameterComparison
+import Mathlib.Algebra.MvPolynomial.CommRing
 
 /-! Polynomial coefficients descend to finite variable-power quotients,
 and stabilize in the adic completion. -/

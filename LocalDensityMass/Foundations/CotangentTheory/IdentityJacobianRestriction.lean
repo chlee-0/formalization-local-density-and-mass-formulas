@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Smoothening.IdentityJacobianCotangent
+import LocalDensityMass.Foundations.CotangentTheory.IdentityJacobianChart
+import LocalDensityMass.Geometry.Smoothening.AffineCotangentSheaf
 import Mathlib.RingTheory.OrzechProperty
 
 /-! Differential restriction along the same minor-localized center.

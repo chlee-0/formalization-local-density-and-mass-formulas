@@ -1,6 +1,3 @@
-import LocalDensityMass.Foundations.FlagVarieties.Families.FlagDiagonal
-import LocalDensityMass.Geometry.Kernel.Quotients.QuotientBorelKernelSeries
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.SchemeFlagJointKernel
 import LocalDensityMass.Foundations.Unipotence.UnitriangularPreimageSeries
 import LocalDensityMass.Geometry.Kernel.Quotients.QuotientBorelFlagJointKernel
 

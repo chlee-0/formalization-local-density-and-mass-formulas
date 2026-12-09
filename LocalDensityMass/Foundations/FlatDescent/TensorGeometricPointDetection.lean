@@ -1,4 +1,4 @@
-import LocalDensityMass.Geometry.Components.RationalDescent.ComponentFieldBaseChange
+import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGeometricPointDetection
 
 /-! Rational points of a finite-type algebra over an algebraically closed base
 field detect nilpotence even after arbitrary field extension. Receiving algebras

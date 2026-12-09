@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FlagVarieties.GraphSheafTestIdentity
+import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineTildeCoherence
 
 /-! Composition for the same affine tilde adjunction comparison. -/
 noncomputable section

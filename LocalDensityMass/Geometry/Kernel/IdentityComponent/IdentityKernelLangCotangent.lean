@@ -1,4 +1,5 @@
-import LocalDensityMass.Geometry.Kernel.IdentityComponent.LangCotangent
+import LocalDensityMass.Geometry.Kernel.IdentityComponent.IdentityKernelSchemeLang
+import LocalDensityMass.Geometry.Kernel.IdentityComponent.LangCotangentCore
 
 /-! Lang and twisted orbit cotangent invertibility for the Pi identity kernel over every further field. All maps use the scalar
 pullback group; old-closure Lang values agree with the retained map.

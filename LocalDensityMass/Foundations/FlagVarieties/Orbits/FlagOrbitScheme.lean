@@ -1,5 +1,6 @@
 import LocalDensityMass.Geometry.Kernel.Quotients.QuotientBorelFlagOrbitKernelPair
 import LocalDensityMass.Foundations.GroupSchemes.ReducedOrbitClosure
+import LocalDensityMass.Foundations.FlagVarieties.Orbits.FlagOrbitLocallyClosed
 import Mathlib.AlgebraicGeometry.Morphisms.Immersion
 
 /-! The locally closed whole orbit image as a reduced Scheme.

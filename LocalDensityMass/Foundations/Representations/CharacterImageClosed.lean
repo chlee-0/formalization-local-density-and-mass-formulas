@@ -1,6 +1,7 @@
 import LocalDensityMass.Foundations.HopfAlgebras.PrimitiveFamilyImageScheme
 import LocalDensityMass.Foundations.Representations.FiniteCharacterProduct
-import LocalDensityMass.Foundations.FlatDescent.AffineRegularFunctionDescent
+import LocalDensityMass.Geometry.Smoothening.FiniteFieldReducedGroupSmooth
+import LocalDensityMass.Geometry.Smoothening.InjectiveSmoothTargetGroupFlat
 import Mathlib.AlgebraicGeometry.Morphisms.FlatMono
 
 /-! The same finite character map is a closed immersion for a reduced

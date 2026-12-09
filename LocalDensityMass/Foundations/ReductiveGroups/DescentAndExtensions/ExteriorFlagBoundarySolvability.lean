@@ -1,5 +1,3 @@
-import LocalDensityMass.Lattice.CompleteFlagBasis
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.SolvableRepresentationKernel
 import LocalDensityMass.Foundations.ReductiveGroups.OrbitsAndWeights.ExteriorFlagBoundaryStabilizer
 import LocalDensityMass.Foundations.ReductiveGroups.BorelAndTori.StabilizerBorel
 import Mathlib.Algebra.Group.Units.Hom

@@ -27,9 +27,9 @@ every totally real $F$:
 See Weil 1982, §3.7, Thm. 3.7.1, p. 65 ($m = 3, 4$), and §4.5, p. 100 (Siegel's theorem and the induction).
 -/
 import QuadFormsKB.Tamagawa.LatticeChangeNF
-import QuadFormsKB.Tamagawa.NonPIDEuler
 import QuadFormsKB.Tamagawa.TernaryReduction
 import QuadFormsKB.Tamagawa.TauFour
+import QuadFormsKB.Tamagawa.SiegelAllRanks
 
 open Matrix NumberField
 

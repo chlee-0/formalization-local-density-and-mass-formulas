@@ -30,9 +30,6 @@ $x = x_0 + x_1 i + x_2 j + x_3 k$ with coordinates `x.re, x.imI, x.imJ, x.imK` (
 See Voight, *Quaternion Algebras* (2021), Ch. 2–5 and 14; Vignéras, *Arithmétique des algèbres de
 quaternions* (1980), Ch. I–III; Weil 1982, §3.7(a).
 -/
-import QuadFormsKB.Equiv.Hilbert
-import QuadFormsKB.Equiv.Mathlib
-import QuadFormsKB.Witt.Represents
 import QuadFormsKB.Literature.LocalGlobal.NumberFieldMain
 import Mathlib.Algebra.QuaternionBasis
 import Mathlib.LinearAlgebra.Matrix.FiniteDimensional

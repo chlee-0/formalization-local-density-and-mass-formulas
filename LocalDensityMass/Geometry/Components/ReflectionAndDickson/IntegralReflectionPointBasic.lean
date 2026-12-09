@@ -1,5 +1,4 @@
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.IntegralReflection
-import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonalGroup
+import LocalDensityMass.Geometry.Smoothening.NaiveOrthogonal
 
 /-! The unary Wall block is the retained integral reflection.
 Whole point/inverse/scalar laws are obtained from coefficient equations. -/

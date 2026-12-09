@@ -2,6 +2,8 @@ import LocalDensityMass.Geometry.Kernel.Unipotence.AffineUnipotentIso
 import LocalDensityMass.Foundations.FlatDescent.AffineFieldFlatness
 import LocalDensityMass.Foundations.Unipotence.AffineVerschiebungNaturality
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.AffineClosedCoordinateSurjectivity
+import LocalDensityMass.Foundations.HopfAlgebras.FiniteCoactionCoefficients
+import LocalDensityMass.Foundations.Representations.AffineRepresentationCoaction
 
 /-! Whole coaction fixed vectors from an exhaustive augmentation-slice filtration.
 This is the filtered-comodule step in Milne14.5. No point detection or reducedness

@@ -15,6 +15,7 @@ with moreover $s_v < m_v$.
 See Weil 1982, §2.4, Thm 2.4.4; §3.7 [unverified page].
 -/
 import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqSL1
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqPD
 
 open Matrix NumberField NumberField.InfinitePlace IsDedekindDomain WithZero MeasureTheory Set Filter Function
 open scoped ENNReal Quaternion

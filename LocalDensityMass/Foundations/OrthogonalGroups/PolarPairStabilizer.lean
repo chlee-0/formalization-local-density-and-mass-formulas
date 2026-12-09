@@ -1,5 +1,7 @@
 import LocalDensityMass.Foundations.OrthogonalGroups.GeometricRegularOrthogonal
-import LocalDensityMass.LocalDensity.Dyadic.DensityResidualSplitHyperbolic
+import LocalDensityMass.Foundations.OrthogonalGroups.EvenPolarNondegeneracyBasic
+import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticComplementExtension
+import LocalDensityMass.Lattice.GeometricHyperbolicSplitting
 import Mathlib.GroupTheory.GroupAction.Basic
 
 /-! The point-pair stabilizer in the full quadratic group.

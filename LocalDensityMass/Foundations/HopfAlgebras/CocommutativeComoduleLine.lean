@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.GroupSchemes.CommutingEndomorphismLine
-import LocalDensityMass.Foundations.FiniteGroups.FiniteCoordinateSubcomodule
+import LocalDensityMass.Foundations.FlatDescent.TensorFunctionalSlice
 
 /-! Whole character lines from cocommutative coactions over a closed field.
 ALL coefficient functionals act;no field-point detection or eigenbasis input. -/

@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.GroupSchemes.SupportedGroupRange
 import LocalDensityMass.Foundations.OrthogonalGroups.ReducedOddTransvectionCoordinates
+import LocalDensityMass.Geometry.Residual.GeometricResidualSymmetryImage
 
 /-! Every same product point supported at an odd factor lies in the
 source phi range. All other factor values stay the identity. -/

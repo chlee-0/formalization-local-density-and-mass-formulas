@@ -1,5 +1,5 @@
 import LocalDensityMass.Foundations.Representations.ProjectiveConeAction
-import LocalDensityMass.Foundations.FlagVarieties.Families.SymmetricActionGrading
+import LocalDensityMass.Foundations.FlagVarieties.Families.SymmetricAction
 
 /-! True Q_K regular action on the same affine cone.
 The Away/Proj and semisimplicity gates are unchanged. -/

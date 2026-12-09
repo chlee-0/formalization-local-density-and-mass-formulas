@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Charts.AffineGraphUniversalPullback
 import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGraphClassification
+import LocalDensityMass.Foundations.FlagVarieties.Charts.FlagGraphChart
 
 /-! Exact affine chart classification for every rank and basis. -/
 noncomputable section

@@ -1,6 +1,6 @@
 import LocalDensityMass.Geometry.Residual.ResidualProduct
-import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelLift
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentResidueGeometryBasic
+import LocalDensityMass.Geometry.Kernel.SchemeKernel.GroupSchemeKernelBasic
 
 /-! Kernel of same residual phi, rather than the old Pi kernel.
 Its true unit fibre/whole projections/all scheme points/reduction are retained. -/

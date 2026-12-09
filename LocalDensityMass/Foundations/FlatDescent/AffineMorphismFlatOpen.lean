@@ -1,5 +1,6 @@
-import LocalDensityMass.Foundations.FlatDescent.AffineGroupFlatNeighborhood
-import LocalDensityMass.Foundations.FlatDescent.HomogeneousOrbitFlatOpen
+import LocalDensityMass.Foundations.AffineGeometry.Coordinates.IntegralAffineTargetCharts
+import LocalDensityMass.Foundations.FlatDescent.AffineBasicOpenFlatness
+import LocalDensityMass.Lattice.LocalizedStandardBasis
 import Mathlib.AlgebraicGeometry.Morphisms.Separated
 
 /-! An nonempty flat target open for an affine finite-type morphism.

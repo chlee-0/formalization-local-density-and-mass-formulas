@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Charts.AffineGraphFamily
 import LocalDensityMass.Foundations.FlatDescent.AffineGraphUniversalPullback
+import LocalDensityMass.Foundations.FlagVarieties.Charts.FlagGraphChart
 
 /-! Exact affine universal pullback for every rank and basis. -/
 noncomputable section

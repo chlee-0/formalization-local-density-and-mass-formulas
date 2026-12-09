@@ -1,9 +1,8 @@
 import QuadFormsKB.Analysis.GaussianSchwartz
 import QuadFormsKB.Citation
-import Mathlib.Algebra.Module.ZLattice.Covolume
 import QuadFormsKB.Analysis.SPLPoisson.FourierLinearEquiv
-import QuadFormsKB.Analysis.SPLPoisson.SchwartzBasic
 import QuadFormsKB.Analysis.SPLPoisson.Standard
+import Mathlib.Algebra.Module.ZLattice.Covolume
 
 /-!
 # Poisson summation for lattices, and for Gaussian quadratic forms

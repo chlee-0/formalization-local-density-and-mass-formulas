@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.AffineGeometry.Coordinates.GeometricCoordinatePointHom
+import LocalDensityMass.Foundations.Unipotence.UnitriangularScheme
 
 /-! Whole categorical group laws of the same geometric coordinate factor,
 reflected from universal tensor points, including zero/nonreduced tests. -/

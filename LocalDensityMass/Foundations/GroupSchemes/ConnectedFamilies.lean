@@ -1,5 +1,5 @@
-import LocalDensityMass.Geometry.Smoothening.SmootheningGenericFiber
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionOpenBaseChange
+import LocalDensityMass.Geometry.Smoothening.SmootheningGroup
 
 /-! Connected-component classes of the geometric source fibre and
 connected-family constancy for the same constructed smoothening. These are

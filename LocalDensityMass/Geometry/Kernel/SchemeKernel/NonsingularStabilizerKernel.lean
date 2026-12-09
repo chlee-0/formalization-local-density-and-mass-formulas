@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.OrthogonalGroups.OddQuadraticGeneration
+import LocalDensityMass.Foundations.GroupSchemes.NonsingularPerp
 
 /-! Whole kernel of restriction to the r-perpendicular hyperplane.
 The two possible maps are identity and the symmetry in r. -/

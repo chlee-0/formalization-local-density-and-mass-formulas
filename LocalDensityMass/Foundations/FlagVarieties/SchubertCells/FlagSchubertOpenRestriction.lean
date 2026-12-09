@@ -1,4 +1,4 @@
-import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertPointCover
+import LocalDensityMass.Foundations.FlagVarieties.SchubertCells.FlagSchubertUnion
 
 /-! Whole union restriction off the entire preceding union.
 No ideal is radicalized. This identifies receiver restrictions, not yet the cells. -/

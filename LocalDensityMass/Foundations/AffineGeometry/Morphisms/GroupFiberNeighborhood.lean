@@ -1,4 +1,6 @@
 import LocalDensityMass.Geometry.Smoothening.GroupSmoothFromNeighborhood
+import LocalDensityMass.Foundations.Smoothness.AffineEtaleReduction
+import Mathlib.AlgebraicGeometry.Morphisms.Etale
 
 /-! Pullback group, open neighborhood and entire base-valued point in
 every scalar fibre. All projections and maps remain literal. -/

@@ -16,10 +16,10 @@
 See Voight, *Quaternion Algebras* (2021), Thm. 17.5.? / Lemma 17.7.? (finiteness of the class set via a Minkowski bound, there via
 Minkowski's convex body theorem; here via O'Meara's pigeonhole, 103:2); locators checked in the author's PDF.
 -/
+import QuadFormsKB.Tamagawa.QuatUnitsFinite
 import Mathlib.NumberTheory.NumberField.ClassNumber
 import Mathlib.LinearAlgebra.FreeModule.Finite.CardQuotient
 import Mathlib.RingTheory.Norm.Transitivity
-import QuadFormsKB.Tamagawa.QuatIdealIndex
 
 open NumberField IsDedekindDomain Quaternion IsLocalization
 

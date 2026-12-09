@@ -1,5 +1,6 @@
 import QuadFormsKB.Tamagawa.Measure.Weil.BasisPoisson
-import QuadFormsKB.Tamagawa.Measure.Weil.SL2Approx
+import QuadFormsKB.Analysis.NFEulerProduct
+import QuadFormsKB.Tamagawa.Measure.Weil.LinearScaling
 import Mathlib.Topology.Compactification.OnePoint.ProjectiveLine
 
 /-!

@@ -1,5 +1,6 @@
 import LocalDensityMass.Foundations.Representations.ProjectiveLineCharacter
-import LocalDensityMass.Foundations.FlagVarieties.Orbits.ConeChartRecovery
+import LocalDensityMass.Foundations.FlagVarieties.Charts.ChartOpen
+import LocalDensityMass.Foundations.FlagVarieties.Orbits.ConeNormalization
 
 /-! Same Borel line character and whole right-translation compatibility.
 The Away/Proj and semisimplicity gates are unchanged. -/

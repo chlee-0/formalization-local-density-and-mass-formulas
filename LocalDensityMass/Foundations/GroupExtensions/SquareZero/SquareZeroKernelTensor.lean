@@ -1,4 +1,5 @@
 import LocalDensityMass.Foundations.GroupExtensions.SquareZero.SquareZeroKernelCotangent
+import LocalDensityMass.Foundations.GroupExtensions.SquareZero.SquareZeroComparison
 
 /-! The kernel of reduction on a flat affine test, as in Conrad B.2.6. -/
 

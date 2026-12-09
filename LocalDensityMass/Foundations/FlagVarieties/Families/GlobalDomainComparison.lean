@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlagVarieties.Charts.AffineOverlapClassifiers
 import LocalDensityMass.Foundations.GroupSchemes.GlobalDomainComparison
+import LocalDensityMass.Foundations.FlagVarieties.Charts.FlagGraphChart
 
 /-! Entire global comparison for every rank and basis. -/
 noncomputable section

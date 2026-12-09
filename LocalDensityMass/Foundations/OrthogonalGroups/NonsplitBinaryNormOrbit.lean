@@ -1,4 +1,3 @@
-import LocalDensityMass.Foundations.OrthogonalGroups.QuadraticSymmetryCorrections
 import LocalDensityMass.Foundations.FiniteGroups.FiniteTraceNonsplitCount
 import Mathlib.Algebra.CharP.Reduced
 import Mathlib.Algebra.GroupWithZero.Units.Fintype

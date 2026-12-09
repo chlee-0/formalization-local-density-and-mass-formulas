@@ -17,6 +17,9 @@ $\mu^{(3)}_\infty(G^{(3)}_\infty)^2 = \mu^{(4)}_\infty(G_\infty)\prod_w|\sigma_w
 \ldots = 1$ is the product formula (`finprod_norm_eq`).
 -/
 import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqLocalRatio
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqArch
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqBox
+import QuadFormsKB.Tamagawa.Measure.Weil.GnatSqCombine
 
 open MeasureTheory Set Filter NumberField NumberField.InfinitePlace IsDedekindDomain WithZero
 open scoped ENNReal Classical

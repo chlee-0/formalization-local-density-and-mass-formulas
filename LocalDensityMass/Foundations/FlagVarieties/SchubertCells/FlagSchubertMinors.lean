@@ -1,5 +1,4 @@
-import LocalDensityMass.Foundations.FlagVarieties.Families.FlagAffineSlice
-import LocalDensityMass.Foundations.FlagVarieties.SubspaceGraphPivotCover
+import LocalDensityMass.Foundations.FlagVarieties.Families.FlagRationalSubspaces
 import Mathlib.LinearAlgebra.Matrix.Rank
 
 /-! Determinantal receivers in the graph charts.

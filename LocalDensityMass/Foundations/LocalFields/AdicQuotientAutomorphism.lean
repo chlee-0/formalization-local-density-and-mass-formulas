@@ -1,4 +1,5 @@
 import LocalDensityMass.Geometry.Smoothening.NilpotentCotangentAutomorphism
+import Mathlib.RingTheory.Ideal.Quotient.Operations
 
 /-! Compatible quotient endomorphisms with identity square quotient are
 automorphisms at every power, including zero. -/

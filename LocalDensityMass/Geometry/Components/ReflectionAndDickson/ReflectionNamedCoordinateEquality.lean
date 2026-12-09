@@ -1,5 +1,4 @@
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionFullCoordinatePoints
-import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionIdentityCoordinateConversion
 import LocalDensityMass.Geometry.Components.ReflectionAndDickson.ReflectionReducedIdentityCoordinates
 import LocalDensityMass.Geometry.Components.ComponentSchemes.ComponentGeometricPointDetection
 

@@ -1,5 +1,4 @@
 import LocalDensityMass.Foundations.GroupSchemes.GroupCommutatorFamily
-import LocalDensityMass.Foundations.AffineGeometry.Morphisms.AffineGlobalMapBasic
 
 /-! Finite products of commutators and their tensor coordinate
 sources. Padding retains the entire morphism, not only field points. -/

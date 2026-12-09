@@ -1,5 +1,5 @@
-import LocalDensityMass.Foundations.FlatDescent.AffineGroupFlatNeighborhood
 import LocalDensityMass.Foundations.FlatDescent.AffineRegularFunctionDescent
+import LocalDensityMass.Foundations.FlatDescent.AffineFieldFlatness
 
 /-! Whole injective field-tensor coordinate maps and dense affine
 scheme images. Injection is not used as a surjectivity/flatness certificate. -/
